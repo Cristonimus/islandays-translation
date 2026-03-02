@@ -1,0 +1,11827 @@
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; 『IslandDays』
+; ev_pr000　プロローグ
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション０
+
+playse se029
+;
+; 背景差分設定：日中・晴れ
+var bgtime = 0
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+; ☆誠
+setname 1
+settext 1
+bwait
+
+playbgm bgm04
+
+settext 2
+bwait
+
+settext 3
+bwait
+
+; 背景：フライングデッキ
+setbg bg120,wipe,1,50
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,30
+
+; ☆誠
+setname 1
+settext 4
+bwait
+
+; キャラ：伊藤誠・泣き
+setchr 1,ch00_04,1,0,0,10
+
+; ☆誠
+setname 1
+settext 5
+bwait
+
+settext 6
+bwait
+
+settext 7
+bwait
+
+wait 90
+
+; 誠　目をつぶる表情
+
+; ☆誠
+setname 1
+settext 8
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+; ☆誠
+setname 1
+settext 9
+bwait
+
+wait 45
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 10
+bwait
+
+; 以下選択肢
+; 選択肢０１　「誰かに話しかけよう」
+; 選択肢０２　「面倒だし、寝よう」
+selection 2,12,ev_pr000_01,13,ev_pr000_02
+
+; ●選択肢０１ルート　「誰かに話しかけよう」
+*ev_pr000_01
+
+; ☆誠
+setname 1
+settext 15
+bwait
+
+settext 16
+bwait
+
+settext 17
+bwait
+
+settext 18
+bwait
+
+settext 19
+bwait
+
+; 以下選択肢
+; 選択肢０３　「話しかける」
+; 選択肢０４　「他を探す」
+selection 2,21,ev_pr000_03,22,ev_pr000_04
+
+; ●選択肢０２ルート　「面倒だし、寝よう」
+*ev_pr000_02
+
+; ☆誠
+setname 1
+
+; キャラ：伊藤誠・悲しみ
+setchr 1,ch00_03,1,0,0,10
+
+settext 24
+bwait
+
+;キャラ消去
+delchr 1,1,30
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：黒
+setbg bg000,wipe,0,50
+
+; テキストウインドウ表示
+texton
+
+; ☆誠
+setname 1
+settext 25
+bwait
+
+settext 26
+bwait
+
+settext 27
+bwait
+
+settext 28
+bwait
+
+playse se011
+
+; （世界）
+; ☆女の子
+setname 10
+playvoice pr_0059
+settext 29
+bwait
+
+; （言葉）
+playvoice pr_0061
+settext 30
+bwait
+
+; ☆誠
+setname 1
+settext 31
+bwait
+
+; 以下選択肢
+; 選択肢０５　「起きる」
+; 選択肢０６　「起きない」
+selection 2,33,ev_pr000_05,34,ev_pr000_06
+
+; ●選択肢０３ルート　「話しかける」
+*ev_pr000_03
+
+; キャラ消去
+delchr 1,1,30
+
+; キャラ　世界
+; キャラ　言葉
+
+; キャラ：西園寺世界・笑い
+; キャラ：桂言葉・笑い
+setchr 2,ch01_01,1,3,0,40,ch02_01,2,0,0,40
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,6,0,10
+
+playse se013
+
+; キャラ移動:伊藤誠
+movchr 1,3,4,40
+
+wait 40
+
+; ☆誠
+setname 1
+settext 36
+bwait
+
+
+
+; （言葉）
+; ☆女の子
+setname 10
+playvoice pr_0077
+settext 37
+bwait
+
+; （世界）
+playvoice pr_0079
+settext 38
+bwait
+
+; ☆誠
+setname 1
+settext 39
+bwait
+
+settext 40
+bwait
+
+; 合流０１へジャンプ
+jump ev_pr000_14
+
+; ●選択肢０４ルート　「他を探す」
+*ev_pr000_04
+
+; ☆誠
+setname 1
+settext 42
+bwait
+
+settext 43
+bwait
+
+settext 44
+bwait
+
+settext 45
+bwait
+
+settext 46
+bwait
+
+; 以下選択肢
+; 選択肢０７　「船首へ行く」
+; 選択肢０８　「船尾へ行く」
+; 選択肢０９　「どちらにも行かない」
+selection 3,48,ev_pr000_07,49,ev_pr000_08,50,ev_pr000_09
+
+; ●選択肢０５ルート　「起きる」
+*ev_pr000_05
+
+; ☆誠
+setname 1
+settext 52
+bwait
+
+; 背景：フライングデッキ
+setbg bg120,fade,0,40
+
+wait 30
+
+; キャラ　世界
+; キャラ　言葉
+
+; キャラ：桂言葉・笑い
+; キャラ：西園寺世界・笑い
+setchr 2,ch01_01,1,3,0,10,ch02_01,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0113
+settext 53
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0115
+settext 54
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 55
+bwait
+
+settext 56
+bwait
+
+; 合流０１へジャンプ
+jump ev_pr000_14
+
+; ●選択肢０６ルート　「起きない」
+*ev_pr000_06
+
+; ☆誠
+setname 1
+settext 58
+bwait
+
+; （世界）
+; ☆女の子
+setname 10
+playvoice pr_0129
+settext 59
+bwait
+
+; （言葉）
+playvoice pr_0131
+settext 60
+bwait
+
+; （世界）
+playvoice pr_0133
+settext 61
+bwait
+
+playse se012
+
+wait 45
+
+; ☆誠
+setname 1
+settext 62
+bwait
+
+settext 63
+bwait
+
+settext 64
+bwait
+
+playse se011
+
+wait 30
+
+; （心）
+; ☆女の子
+setname 10
+playvoice pr_0141
+settext 65
+bwait
+
+; （可憐）
+playvoice pr_0143
+settext 66
+bwait
+
+; （心）
+playvoice pr_0145
+settext 67
+bwait
+
+; ☆誠
+setname 1
+settext 68
+bwait
+
+; 以下選択肢
+; 選択肢１０　「起きる」
+; 選択肢１１　「起きない」
+selection 2,70,ev_pr000_10,71,ev_pr000_11
+
+; ●選択肢０７ルート　「船首へ行く」
+*ev_pr000_07
+
+; ☆誠
+setname 1
+settext 73
+bwait
+
+playse se013
+
+;キャラ消去
+delchr 1,1,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：デッキ
+setbg bg110,fade,1,60
+
+; テキストウインドウ表示
+texton
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,4,0,10
+
+; キャラ：桂心・通常
+; キャラ：加藤可憐・笑い
+setchr 2,ch03_00,2,0,0,30,ch07_01,3,3,0,30
+
+; ☆可憐
+setname 8
+playvoice pr_0162
+settext 74
+bwait
+
+; ☆誠
+setname 1
+settext 75
+bwait
+
+settext 76
+bwait
+
+; 合流０２へジャンプ
+jump ev_pr000_15
+
+; ●選択肢０８ルート　「船尾へ行く」
+*ev_pr000_08
+
+; ☆誠
+setname 1
+settext 78
+bwait
+
+playse se013
+
+; キャラ消去
+delchr 1,1,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：デッキ
+setbg bg110,fade,1,60
+
+; テキストウインドウ表示
+texton
+
+; キャラ　光
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,0,0,10
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,5,0,10
+
+; ☆光
+setname 7
+playvoice pr_0177
+settext 79
+bwait
+
+; キャラ移動
+movchr 1,1,2,10
+
+; キャラ移動
+movchr 1,2,1,30
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,2,1,0,10
+
+; ☆誠
+setname 1
+settext 80
+bwait
+
+settext 81
+bwait
+
+; ☆光
+setname 7
+playvoice pr_0183
+settext 82
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,1,0,10
+
+; ☆誠
+setname 1
+settext 83
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0187
+settext 84
+bwait
+
+; ☆誠
+setname 1
+settext 85
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0191
+settext 86
+bwait
+
+; 音声停止
+stopsound
+
+; キャラ：伊藤誠・特殊１（ダメージ）
+; キャラ：黒田光・驚き
+setchr 2,ch00_09,2,1,0,10,ch06_05,1,2,0,10
+
+; 画面ゆれ
+shake 8,8,30
+
+; ☆誠
+setname 1
+settext 87
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,2,0,10
+
+playbgm bgm04
+
+; ☆光
+setname 7
+playvoice pr_0195
+settext 88
+bwait
+
+; ☆誠
+setname 1
+settext 89
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0199
+settext 90
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,1,0,10
+
+; ☆誠
+setname 1
+settext 91
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0203
+settext 92
+bwait
+
+;キャラ移動
+movchr 2,2,0,30,1,4,30
+
+; キャラ　刹那
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,5,0,10
+
+playse se011
+
+;キャラ移動
+movchr 1,3,3,50
+
+; キャラ：清浦刹那・驚き
+setchr 1,ch04_05,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_0207
+settext 93
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,2,0,0,10
+
+; ☆誠
+setname 1
+settext 94
+bwait
+
+settext 95
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_0213
+settext 96
+bwait
+
+; ☆誠
+setname 1
+settext 97
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0217
+settext 98
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_0219
+settext 99
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,2,0,0,10
+
+; ☆誠
+setname 1
+settext 100
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_0223
+settext 101
+bwait
+
+; 音声停止
+stopsound
+
+wait 30
+
+playbgm bgm05
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,2,0,0,10
+
+; ☆誠
+setname 1
+settext 102
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0227
+settext 103
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,0,0,10
+
+; ☆誠
+setname 1
+settext 104
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_0231
+settext 105
+bwait
+
+playse se011
+
+; キャラ　刹那　消去
+delchr 1,3,30
+
+wait 45
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,4,0,10
+
+;キャラ移動
+movchr 2,1,2,30,2,1,30
+
+; ☆誠
+setname 1
+settext 106
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,1,2,0,10
+
+; 画面ゆれ
+shake 8,8,15
+
+; ☆光
+setname 7
+playvoice pr_0237
+settext 107
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,2,1,0,10
+
+; ☆誠
+setname 1
+settext 108
+bwait
+
+; 合流０３へジャンプ
+jump ev_pr000_16
+
+; ●選択肢０９ルート　「どちらにも行かない」
+*ev_pr000_09
+
+; ☆誠
+setname 1
+settext 110
+bwait
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：フライングデッキ
+setbg bg120,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+playse se011
+
+; ☆乙女
+setname 6
+playvoice pr_0250
+settext 111
+bwait
+
+; キャラ　乙女
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,6,0,10
+
+; キャラ移動
+movchr 2,1,1,30,2,2,30
+
+; ☆誠
+setname 1
+settext 112
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0254
+settext 113
+bwait
+
+; 合流０４へジャンプ
+jump ev_pr000_17
+
+; ●選択肢１０ルート　「起きる」
+*ev_pr000_10
+
+; ☆誠
+setname 1
+settext 115
+bwait
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：フライングデッキ
+setbg bg120,fade,2,60
+
+; テキストウインドウ表示
+texton
+
+; キャラ　心
+; キャラ　可憐
+setchr 2,ch03_00,2,0,0,10,ch07_00,3,3,0,10
+
+wait 30
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,4,0,50
+
+; ☆可憐
+setname 8
+playvoice pr_0266
+settext 116
+bwait
+
+; ☆心
+setname 4
+playvoice pr_0268
+settext 117
+bwait
+
+; ☆誠
+setname 1
+settext 118
+bwait
+
+; 合流０２へジャンプ
+jump ev_pr000_15
+
+; ●選択肢１１ルート　「起きない」
+*ev_pr000_11
+
+; ☆誠
+setname 1
+settext 120
+bwait
+
+; （心）
+; ☆女の子
+setname 10
+playvoice pr_0279
+settext 121
+bwait
+
+; （可憐）
+settext 122
+playvoice pr_0281
+bwait
+
+; （心）
+settext 123
+playvoice pr_0283
+bwait
+
+; ☆誠
+setname 1
+settext 124
+bwait
+
+settext 125
+bwait
+
+; （光）
+; ☆女の子
+setname 10
+playvoice pr_0289
+settext 126
+bwait
+
+; （刹那）
+playvoice pr_0291
+settext 127
+bwait
+
+; （光）
+playvoice pr_0293
+settext 128
+bwait
+
+; ☆誠
+setname 1
+settext 129
+bwait
+
+; （光）
+; ☆女の子
+setname 10
+playvoice pr_0297
+settext 130
+bwait
+
+; 以下選択肢
+
+; 選択肢１２　「起きる」
+; 選択肢１３　「起きない」
+selection 2,132,ev_pr000_12, 133,ev_pr000_13
+
+; ●選択肢１２ルート　「起きる」
+*ev_pr000_12
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：フライングデッキ
+setbg bg120,fade,2,60
+
+; テキストウインドウ表示
+texton
+
+
+;ID1光,ID2:誠,ID3:刹那
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,0,0,50
+
+; ☆誠
+setname 1
+settext 135
+bwait
+
+setchr 2,ch04_00,3,3,0,30,ch06_00,1,4,0,30
+
+; ☆光
+setname 7
+playvoice pr_0309
+settext 136
+bwait
+
+; ☆誠
+setname 1
+settext 137
+bwait
+
+settext 138
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0315
+settext 139
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_0317
+settext 140
+bwait
+
+playse se011
+
+delchr 1,3,50
+
+wait 30
+
+movchr 2,1,2,30,2,1,30
+
+; ☆誠
+setname 1
+settext 141
+bwait
+
+; キャラ：黒田光・驚き
+setchr 1,ch06_05,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0321
+settext 142
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,2,1,0,10
+
+; ☆誠
+setname 1
+settext 143
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0325
+settext 144
+bwait
+
+; ☆誠
+setname 1
+settext 145
+bwait
+
+; 合流０３へ
+jump ev_pr000_16
+
+; ●選択肢１３ルート　「起きない」
+*ev_pr000_13
+
+; ☆誠
+setname 1
+settext 147
+bwait
+
+; （刹那）
+; ☆女の子
+setname 10
+playvoice pr_0335
+settext 148
+bwait
+
+; （光）
+playvoice pr_0337
+settext 149
+bwait
+
+; （刹那）
+playvoice pr_0339
+settext 150
+bwait
+
+; （光）
+playvoice pr_0341
+settext 151
+bwait
+
+; （刹那）
+playvoice pr_0343
+settext 152
+bwait
+
+playse se011
+
+; ☆誠
+setname 1
+settext 153
+bwait
+
+; （刹那）
+; ☆女の子
+setname 10
+playvoice pr_0347
+settext 154
+bwait
+
+; ☆誠
+setname 1
+settext 155
+bwait
+
+; （刹那）
+; ☆女の子
+setname 10
+playvoice pr_0351
+settext 156
+bwait
+
+; ☆誠
+setname 1
+settext 157
+bwait
+
+; （刹那）
+; ☆女の子
+setname 10
+wait 60
+settext 158
+playvoice pr_0355
+bwait
+
+playse se020
+
+wait 60
+
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：フライングデッキ
+setbg bg120,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 159
+bwait
+
+; キャラ：伊藤誠・恥じらい
+setchr 1,ch00_08,1,0,0,10
+
+settext 160
+bwait
+
+wait 45
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+settext 161
+bwait
+
+settext 162
+bwait
+
+playse se011
+
+settext 163
+bwait
+
+movchr 1,1,1,30
+
+; キャラ　乙女
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,6,0,10
+
+movchr 1,2,2,30
+
+; ☆乙女
+setname 6
+playvoice pr_0373
+settext 164
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,1,0,10
+
+; ☆誠
+setname 1
+settext 165
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0377
+settext 166
+bwait
+
+; ☆誠
+setname 1
+settext 167
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0381
+settext 168
+bwait
+
+; 合流０４へジャンプ
+jump ev_pr000_17
+
+; ●合流０１
+*ev_pr000_14
+
+;ID1:世界,ID2:言葉,ID3誠
+
+; ☆誠
+setname 1
+settext 170
+bwait
+
+; キャラ：西園寺世界・怒り
+setchr 1,ch01_02,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0388
+settext 171
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,3,4,0,10
+
+; ☆誠
+setname 1
+settext 172
+bwait
+
+settext 173
+bwait
+
+; キャラ：伊藤誠・笑い
+; キャラ：西園寺世界・笑い
+; キャラ：桂言葉・笑い
+setchr 3,ch00_01,3,4,0,10,ch01_01,1,3,0,10,ch02_01,2,0,0,10
+
+; ☆誠
+setname 1
+settext 174
+bwait
+
+settext 175
+bwait
+
+; キャラ：伊藤誠・泣き
+setchr 1,ch00_04,3,4,0,10
+
+
+; ☆言葉
+setname 3
+playvoice pr_0398
+settext 176
+bwait
+
+; ☆誠
+setname 1
+settext 177
+bwait
+
+; キャラ：西園寺世界・驚き
+; キャラ：桂言葉・驚き
+setchr 2,ch01_05,1,3,0,10,ch02_05,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0402
+settext 178
+bwait
+
+; キャラ：伊藤誠・泣き
+setchr 1,ch00_03,3,4,0,10
+
+; ☆誠
+setname 1
+settext 179
+bwait
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0406
+settext 180
+bwait
+
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 181
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0410
+settext 182
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0412
+settext 183
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0414
+settext 184
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0416
+settext 185
+bwait
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0418
+settext 186
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,30
+
+; ☆誠
+setname 1
+settext 187
+bwait
+
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0422
+settext 188
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,3,4,0,30
+
+; 音声停止
+stopsound
+
+wait 30
+
+playbgm bgm05
+
+; ☆誠
+setname 1
+settext 189
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0426
+settext 190
+bwait
+
+; キャラ：伊藤誠・恥じらい
+setchr 1,ch00_08,3,4,0,30
+
+; ☆誠
+setname 1
+settext 191
+bwait
+
+; キャラ：西園寺世界・怒り
+setchr 1,ch01_02,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0430
+settext 192
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,3,4,0,10
+
+; ☆誠
+setname 1
+settext 193
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0434
+settext 194
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,2,0,0,10
+
+; キャラ：伊藤誠・恥じらい
+setchr 1,ch00_08,3,4,0,10
+
+; ☆誠
+setname 1
+settext 195
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0438
+settext 196
+bwait
+
+; キャラ：伊藤誠・特殊2（にやけ）
+setchr 1,ch00_10,3,4,0,10
+
+; ☆誠
+setname 1
+settext 197
+bwait
+
+; 音声停止
+stopsound
+
+; キャラ：桂言葉・怒り
+setchr 1,ch02_02,2,0,0,10
+
+; 画面ゆれ
+shake 8,8,15
+
+; ☆言葉
+setname 3
+playvoice pr_0442
+settext 198
+bwait
+
+wait 45
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 199
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0446
+settext 200
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0448
+settext 201
+bwait
+
+playbgm bgm04
+
+; ☆誠
+setname 1
+settext 202
+bwait
+
+; キャラ：西園寺世界・通常
+; キャラ：桂言葉・通常
+setchr 2,ch01_00,1,3,0,10,ch02_00,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0452
+settext 203
+bwait
+
+; ☆誠
+setname 1
+settext 204
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0456
+settext 205
+bwait
+
+; ☆誠
+setname 1
+settext 206
+bwait
+
+; キャラ：西園寺世界・驚き
+setchr 1,ch01_05,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0460
+settext 207
+bwait
+
+; ☆誠
+setname 1
+settext 208
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0464
+settext 209
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,3,4,0,10
+
+; ☆誠
+setname 1
+settext 210
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0468
+settext 211
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,2,0,0,10
+
+; ☆誠
+setname 1
+settext 212
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0472
+settext 213
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0474
+settext 214
+bwait
+
+; キャラ：伊藤誠・通常
+; キャラ：西園寺世界・通常
+setchr 2,ch00_00,3,4,0,10,ch01_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 215
+bwait
+
+; キャラ：桂言葉・困り
+setchr 1,ch02_06,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0478
+settext 216
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0480
+settext 217
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0482
+settext 218
+bwait
+
+; ☆誠
+setname 1
+settext 219
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0486
+settext 220
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0488
+settext 221
+bwait
+
+; ☆誠
+setname 1
+settext 222
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0492
+settext 223
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,3,4,0,10
+
+; ☆誠
+setname 1
+settext 224
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0496
+settext 225
+bwait
+
+; ☆誠
+setname 1
+settext 226
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0500
+settext 227
+bwait
+
+; 音声停止
+stopsound
+
+; 画面ゆれ
+shake 8,8,15
+
+; キャラ：桂言葉・怒り
+setchr 1,ch02_02,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0502
+settext 228
+bwait
+
+; キャラ：伊藤誠・驚き
+; キャラ：西園寺世界・驚き
+setchr 2,ch00_05,3,4,0,10,ch01_05,1,3,0,10
+
+; ☆誠
+setname 1
+settext 229
+bwait
+
+playbgm bgm06
+
+; ☆言葉
+setname 3
+playvoice pr_0506
+settext 230
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0508
+settext 231
+bwait
+
+; キャラ：桂言葉・困り
+setchr 1,ch02_06,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0510
+settext 232
+bwait
+
+; ☆誠
+setname 1
+settext 233
+bwait
+
+; 画面ゆれ
+shake 25,25,40
+
+playse se036
+
+wait 120
+
+delchr 3,1,30,2,30,3,30
+
+playse se032
+
+; 名前欄消去
+delname
+
+wait 60
+
+; 音声停止
+stopsound
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ｉｎｔｒｏ０１へジャンプ
+jump ev_pr000_18
+
+; ●合流０２
+*ev_pr000_15
+
+;ID1:誠,ID2:心,ID3;可憐
+
+; ☆可憐
+setname 8
+playvoice pr_0522
+settext 235
+bwait
+
+; ☆誠
+setname 1
+settext 236
+bwait
+
+; キャラ：加藤可憐・驚き
+setchr 1,ch07_05,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0526
+settext 237
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,4,0,10
+
+; ☆誠
+setname 1
+settext 238
+bwait
+
+; キャラ：加藤可憐・通常
+setchr 1,ch07_00,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0530
+settext 239
+bwait
+
+; キャラ：桂心・驚き
+setchr 1,ch03_05,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0532
+settext 240
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0534
+settext 241
+bwait
+
+; キャラ：伊藤誠・困り
+; キャラ：桂心・通常
+setchr 2,ch03_00,2,0,0,10,ch00_06,1,4,0,10
+
+; ☆誠
+setname 1
+settext 242
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0538
+settext 243
+bwait
+
+; ☆心
+setname 4
+playvoice pr_0540
+settext 244
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,4,0,10
+
+; ☆誠
+setname 1
+settext 245
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0544
+settext 246
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,4,0,10
+
+; ☆誠
+setname 1
+settext 247
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0548
+settext 248
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0550
+settext 249
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,4,0,10
+
+; ☆誠
+setname 1
+settext 250
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0534
+settext 251
+bwait
+
+; ☆誠
+setname 1
+settext 252
+bwait
+
+settext 253
+bwait
+
+; キャラ：加藤可憐・通常
+setchr 1,ch07_00,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0560
+settext 254
+bwait
+
+; ☆誠
+setname 1
+settext 255
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0564
+settext 256
+bwait
+
+wait 30
+
+
+playbgm bgm05
+
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,4,0,10
+
+; ☆誠
+setname 1
+settext 257
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0568
+settext 258
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,4,0,10
+
+; ☆誠
+setname 1
+settext 259
+bwait
+
+; ☆心
+setname 4
+playvoice pr_0572
+settext 260
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,4,0,10
+
+; ☆誠
+setname 1
+settext 261
+bwait
+
+; キャラ：桂心・困り
+setchr 1,ch03_06,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0576
+settext 262
+bwait
+
+; ※セリフ削除
+; ☆誠
+; setname 1
+; settext 263
+; bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0580
+settext 264
+bwait
+
+; ☆誠
+setname 1
+settext 265
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0584
+settext 266
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0586
+settext 267
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,4,0,10
+
+; ☆誠
+setname 1
+settext 268
+bwait
+
+; キャラ：桂心・驚き
+; キャラ：加藤可憐・驚き
+setchr 2,ch03_05,2,0,0,10,ch07_05,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0590
+settext 269
+bwait
+
+; ☆誠
+setname 1
+settext 270
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0594
+settext 271
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0596
+settext 272
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,4,0,10
+
+; ☆誠
+setname 1
+settext 273
+bwait
+
+; 音声停止
+stopsound
+
+; ☆可憐
+setname 8
+playvoice pr_0600
+settext 274
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,4,0,10
+
+; ☆誠
+setname 1
+settext 275
+bwait
+
+; キャラ：加藤可憐・通常
+setchr 1,ch07_00,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0604
+settext 276
+bwait
+
+; ☆誠
+setname 1
+settext 277
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0608
+settext 278
+bwait
+
+; ☆誠
+setname 1
+settext 279
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_0612
+settext 280
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0614
+settext 281
+bwait
+
+; ☆誠
+setname 1
+settext 282
+bwait
+
+; キャラ移動
+movchr 1,1,6,30
+
+playse se017
+
+; キャラ消去
+delchr 1,1,1,30
+
+wait 90
+
+; キャラ消去
+delchr 2,2,30,3,30
+
+; 背景：黒
+setbg bg000,fade,1,45
+
+; ☆可憐
+setname 8
+playvoice pr_0620
+settext 283
+bwait
+
+; 背景：Pro_otaiＢＧのみ使用
+setbg cg442,fade,1,10
+
+; ギャラリーアンロック
+var sf144 = 1
+
+playbgm bgm06
+
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,0,0,10
+
+; ☆誠
+setname 1
+settext 284
+bwait
+
+settext 285
+bwait
+
+; SE　甲板を走る
+; SE　甲板を走る
+
+wait 90
+
+; キャラ：加藤可憐・通常
+; キャラ：桂心・通常
+setchr 2,ch03_00,2,4,0,10,ch07_00,3,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_0628
+settext 286
+bwait
+
+; ☆心
+setname 4
+playvoice pr_0630
+settext 287
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,0,0,10
+
+; ☆誠
+setname 1
+settext 288
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0634
+settext 289
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+; ☆誠
+setname 1
+settext 290
+bwait
+
+;★台詞削除
+; ☆心
+;setname 4
+;playvoice pr_638
+;settext 291
+;bwait
+
+; キャラ：伊藤誠・怒り
+setchr 1,ch00_02,1,0,0,10
+
+; ☆誠
+setname 1
+settext 292
+bwait
+
+; 音声停止
+stopsound
+
+; キャラ：桂心・特殊２（てへぺろ）
+setchr 1,ch03_10,2,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_0642
+settext 293
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,0,0,10
+
+; ☆誠
+setname 1
+settext 294
+bwait
+
+; 画面ゆれ
+shake 25,25,40
+
+playse se036
+
+wait 120
+
+delchr 3,1,30,2,30,3,30
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ｉｎｔｒｏ０２へジャンプ
+jump ev_pr000_19
+
+; ●合流０３
+*ev_pr000_16
+
+;ID1光,ID2:誠,ID3:刹那
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0654
+settext 296
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,2,1,0,10
+
+; ☆誠
+setname 1
+settext 297
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0658
+settext 298
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,2,1,0,10
+
+; ☆誠
+setname 1
+settext 299
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,1,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_0662
+settext 300
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,2,1,0,10
+
+; ☆誠
+setname 1
+settext 301
+bwait
+
+; ☆光
+setname 7
+playvoice pr_0666
+settext 302
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,1,0,10
+
+; ☆誠
+setname 1
+settext 303
+bwait
+
+; SE：堅い床を歩く（一人）コツコツ
+playse se011
+
+wait 20
+
+; キャラ消去
+; delchr 1,3,10
+
+; キャラ移動
+movchr 2,1,4,30,2,0,30
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,3,0,30
+
+; ☆刹那
+setname 5
+playvoice pr_0672
+settext 304
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,2,0,0,10
+
+; ☆誠
+setname 1
+settext 305
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,3,3,0,10
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0676
+settext 306
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_0678
+settext 307
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0680
+settext 308
+bwait
+
+; キャラ：清浦刹那・恥じらい
+setchr 1,ch04_08,3,3,0,10
+
+
+; ☆刹那
+setname 5
+playvoice pr_0682
+settext 309
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,0,0,10
+
+; ☆誠
+setname 1
+settext 310
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0686
+settext 311
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_0688
+settext 312
+bwait
+
+; ☆光
+setname 7
+playvoice pr_0690
+settext 313
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,2,0,0,10
+
+; ☆誠
+setname 1
+settext 314
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0694
+settext 315
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_0696
+settext 316
+bwait
+
+; ☆誠
+setname 1
+settext 317
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_0700
+settext 318
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,2,0,0,10
+
+; ☆誠
+setname 1
+settext 319
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0704
+settext 320
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,2,0,0,10
+
+; ☆誠
+setname 1
+settext 321
+bwait
+
+; ☆光
+setname 7
+playvoice pr_0708
+settext 322
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_0710
+settext 323
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,2,0,0,10
+
+; ☆誠
+setname 1
+settext 324
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0714
+settext 325
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,2,0,0,10
+
+; ☆誠
+setname 1
+settext 326
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0718
+settext 327
+bwait
+
+; 音声停止
+stopsound
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,2,0,0,10
+
+; ☆誠
+setname 1
+settext 328
+bwait
+
+; ☆光
+setname 7
+playvoice pr_0722
+settext 329
+bwait
+
+; 音声停止
+stopsound
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,2,0,0,10
+
+wait 60
+
+; ☆誠
+setname 1
+settext 330
+bwait
+
+; キャラ：黒田光・驚き
+setchr 1,ch06_05,1,4,0,10
+
+playbgm bgm06
+
+; ☆光
+setname 7
+playvoice pr_0726
+settext 331
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_0728
+settext 332
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,2,0,0,10
+
+; ☆誠
+setname 1
+settext 333
+bwait
+
+; キャラ：清浦刹那・真顔
+setchr 1,ch04_07,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_0732
+settext 334
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,2,0,0,10
+
+; ☆誠
+setname 1
+settext 335
+bwait
+
+; キャラ：黒田光・特殊２（激怒）
+setchr 1,ch06_10,1,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_0736
+settext 336
+bwait
+
+; キャラ：伊藤誠・特殊１（ダメージ）
+setchr 1,ch00_09,2,0,0,10
+
+; ☆誠
+setname 1
+settext 337
+bwait
+
+; キャラ：清浦刹那・困り
+setchr 1,ch04_06,3,3,0,10
+
+; キャラ移動
+movchr 1,3,1,30
+
+; ☆刹那
+setname 5
+playvoice pr_0740
+settext 338
+bwait
+
+; キャラ：黒田光・困り
+setchr 1,ch06_06,1,4,0,10
+
+; キャラ移動
+movchr 1,1,2,30
+
+; 画面ゆれ
+shake 25,25,40
+
+playse se036
+
+; エフェクト：揺れる
+
+wait 120
+
+delchr 3,1,30,2,30,3,30
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+playse se032
+
+wait 90
+
+; 音声停止
+stopsound
+
+; ｉｎｔｒｏ０３へジャンプ
+jump ev_pr000_20
+
+; ●合流０４
+*ev_pr000_17
+
+; ☆誠
+setname 1
+settext 340
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0752
+settext 341
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,1,0,10
+
+; ☆誠
+setname 1
+settext 342
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0756
+settext 343
+bwait
+
+; ☆誠
+setname 1
+settext 344
+bwait
+
+; キャラ：加藤乙女・驚き
+setchr 1,ch05_05,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0760
+settext 345
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,1,0,10
+
+; ☆誠
+setname 1
+settext 346
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0764
+settext 347
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,1,0,10
+
+; ☆誠
+setname 1
+settext 348
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0768
+settext 349
+bwait
+
+; ☆誠
+setname 1
+settext 350
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0772
+settext 351
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,1,0,10
+
+; ☆誠
+setname 1
+settext 352
+bwait
+
+; キャラ：加藤乙女・困り
+setchr 1,ch05_06,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0776
+settext 353
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,1,0,10
+
+; ☆誠
+setname 1
+settext 354
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0780
+settext 355
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,1,0,10
+
+; ☆誠
+setname 1
+settext 356
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0784
+settext 357
+bwait
+
+; ☆誠
+setname 1
+settext 358
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0788
+settext 359
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,1,0,10
+
+; ☆誠
+setname 1
+settext 360
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0792
+settext 361
+bwait
+
+; ☆誠
+setname 1
+settext 362
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0796
+settext 363
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,1,0,10
+
+; ☆誠
+setname 1
+settext 364
+bwait
+
+wait 45
+
+playse se011
+
+movchr 2,1,3,30,2,0,30
+
+; キャラ　愛
+; キャラ：山県愛・通常
+setchr 1,ch08_00,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_0802
+settext 365
+bwait
+
+; キャラ：加藤乙女・真顔
+setchr 1,ch05_07,2,0,0,10
+
+; ☆誠
+setname 1
+settext 366
+bwait
+
+settext 367
+bwait
+
+; キャラ：山県愛・笑い
+setchr 1,ch08_01,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_0808
+settext 368
+bwait
+
+; ☆誠
+setname 1
+settext 369
+bwait
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_0812
+settext 370
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0814
+settext 371
+bwait
+
+; ☆誠
+setname 1
+settext 372
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0818
+settext 373
+bwait
+
+; ☆誠
+setname 1
+settext 374
+bwait
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_0822
+settext 375
+bwait
+
+; キャラ：加藤乙女・怒り
+setchr 1,ch05_02,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_0824
+settext 376
+bwait
+
+; 音声停止
+stopsound
+
+; ☆愛
+setname 9
+playvoice pr_0826
+settext 377
+bwait
+
+; キャラ：伊藤誠・驚き
+; キャラ：加藤乙女・通常
+setchr 2,ch00_05,1,3,0,10,ch05_00,2,0,0,10
+
+; ☆誠
+setname 1
+settext 378
+bwait
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_0830
+settext 379
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 380
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0834
+settext 381
+bwait
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_0836
+settext 382
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 383
+bwait
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_0840
+settext 384
+bwait
+
+; ☆誠
+setname 1
+settext 385
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_0844
+settext 386
+bwait
+
+; ☆誠
+setname 1
+settext 387
+bwait
+
+playse se014
+
+; キャラ消去:伊藤誠、加藤乙女、山県愛
+delchr 3,1,10,2,10,3,10
+
+wait 30
+
+; 背景：黒
+setbg bg000,fade,1,45
+
+; 背景：Pro_otaiＢＧのみ使用
+setbg cg442,fade,1,10
+
+; ギャラリーアンロック
+var sf144 = 1
+
+; 音声停止
+stopsound
+
+playbgm bgm17
+
+
+; ☆誠
+setname 1
+settext 388
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0852
+settext 389
+bwait
+
+
+; ☆誠
+setname 1
+settext 390
+bwait
+
+; 画面ゆれ
+shake 8,8,15
+
+playse se035
+
+playse se019
+
+wait 30
+
+
+; ☆愛
+setname 9
+playvoice pr_0858
+settext 391
+bwait
+
+; ☆誠
+setname 1
+settext 392
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_0862
+settext 393
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_0864
+settext 394
+bwait
+
+; ☆誠
+setname 1
+settext 395
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_0868
+settext 396
+bwait
+
+
+; ☆誠
+setname 1
+settext 397
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_0872
+settext 398
+bwait
+
+
+; ☆乙女
+setname 6
+playvoice pr_0874
+settext 399
+bwait
+
+
+; ☆誠
+setname 1
+settext 400
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_0878
+settext 401
+bwait
+
+playse se035
+
+playse se019
+
+
+; 画面ゆれ
+shake 10,10,15
+
+wait 40
+
+; ☆乙女
+setname 6
+playvoice pr_0882
+settext 402
+bwait
+
+; ☆誠
+setname 1
+settext 403
+bwait
+
+; 画面ゆれ
+shake 25,25,40
+
+playse se036
+
+wait 120
+
+delchr 3,1,30,2,30,3,30
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ｉｎｔｒｏ０４へジャンプ
+jump ev_pr000_28
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１
+; 内容：イントロダクション（世界・言葉）
+
+*ev_pr000_18
+
+; ★パラメータ変動
+; 進行度加算
+var sk04 = 1
+var kt04 = 1
+
+; 愛情度加算
+var sk02 = 10
+var kt02 = 10
+
+; 食糧70スタート
+var food = 70
+
+; フラグ（世界・言葉ルート）
+var fl554 = 1
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; SE：波の音　ザーッザーッ（ループあり）
+playse se029
+
+; テキストウインドウ表示
+texton
+
+wait 60
+
+; ☆誠
+setname 1
+settext 451
+bwait
+
+; 背景：砂浜
+setbg bg01,fade,2,60
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,60
+
+settext 452
+bwait
+
+settext 453
+bwait
+
+settext 454
+bwait
+
+settext 455
+bwait
+
+; BGMのみ停止
+stopbgm
+
+playse se015
+
+delchr 1,1,30
+
+wait 60
+
+;画面遷移
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,wipe,1,30
+
+; 時間待ち
+wait 30
+
+;アイテム入手・イベントシーンの前
+stopskip
+
+; 背景：Ｐｒ＿ｓｅｋｔ（プロローグ　世界・言葉が砂浜に倒れている）
+setbg cg410,fade,1,10
+
+; ギャラリーアンロック
+var sf141 = 1
+
+; テキストウインドウ表示
+texton
+
+
+
+; ☆誠
+setname 1
+settext 456
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0914
+settext 457
+bwait
+
+; ☆誠
+setname 1
+settext 458
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0918
+settext 459
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0921
+settext 460
+bwait
+
+; ☆誠
+setname 1
+settext 461
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0925
+settext 462
+bwait
+
+
+
+;画面遷移
+
+; 音声停止
+stopsound
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：海岸
+setbg bg01,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+
+
+; BGM：ADVテーマ（ノーマル）
+playbgm bgm04
+
+; キャラ：伊藤誠・通常
+; キャラ：西園寺世界・通常
+; キャラ：桂言葉・通常
+setchr 3,ch00_00,1,3,3,10,ch01_00,2,0,0,10,ch02_00,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0932
+settext 463
+bwait
+
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,3,0,10
+
+; ☆誠
+setname 1
+settext 464
+bwait
+
+; キャラ：西園寺世界・困り
+setchr 1,ch01_06,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0936
+settext 465
+bwait
+
+; キャラ：桂言葉・困り
+setchr 1,ch02_06,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0938
+settext 466
+bwait
+
+; ☆誠
+setname 1
+settext 467
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_0942
+settext 468
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0944
+settext 469
+bwait
+
+; ☆誠
+setname 1
+settext 470
+bwait
+
+; ※セリフ削除
+; ☆世界
+; setname 2
+; playvoice pr_0948
+; settext 471
+; bwait
+
+; ☆言葉
+setname 3
+playvoice pr_0950
+settext 472
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 473
+bwait
+
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_0954
+settext 474
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_0956
+settext 475
+bwait
+
+
+; 地形選択へジャンプ
+jump ev_pr000_100
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション２
+; 内容：イントロダクション（心・可憐）
+
+*ev_pr000_19
+
+; ★パラメータ変動
+; 進行度加算
+var kk04 = 1
+var kr04 = 1
+
+; 愛情度加算
+var kk02 = 10
+var kr02 = 10
+
+; 食糧90スタート
+var food = 90
+
+; フラグ（心・可憐ルート）
+var fl555 = 1
+
+playbgm bgm14
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ☆誠
+setname 1
+settext 501
+bwait
+
+; 背景：ｐｒｏ＿ｋｋｋｒ（ボートに乗り込む心と可憐）
+setbg cg420,fade,1,10
+
+; ギャラリーアンロック
+var sf142 = 1
+
+; ☆心
+setname 4
+playvoice pr_0972
+settext 502
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0974
+settext 503
+bwait
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ☆誠
+setname 1
+settext 504
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0980
+settext 505
+bwait
+
+; ☆誠
+setname 1
+settext 506
+bwait
+
+; 背景：ｐｒｏ＿ｋｋｋｒ（ボートに乗り込む心と可憐）
+setbg cg420,fade,1,10
+
+playse se029
+
+wait 90
+
+; ☆心
+setname 4
+playvoice pr_0986
+settext 507
+bwait
+
+; ☆誠
+setname 1
+settext 508
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0990
+settext 509
+bwait
+
+playbgm bgm04
+
+
+; ☆誠
+setname 1
+settext 510
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_0996
+settext 511
+bwait
+
+; ☆誠
+setname 1
+settext 512
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1000
+settext 513
+bwait
+
+; ☆誠
+setname 1
+settext 514
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1004
+settext 515
+bwait
+
+; ☆誠
+setname 1
+settext 516
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1008
+settext 517
+bwait
+
+; ☆誠
+setname 1
+settext 518
+bwait
+
+
+; ☆可憐
+setname 8
+playvoice pr_1012
+settext 519
+bwait
+
+; ☆誠
+setname 1
+settext 520
+bwait
+
+; ☆心
+setname 4
+playvoice pr_1016
+settext 521
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1018
+settext 522
+bwait
+
+; ☆誠
+setname 1
+settext 523
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1022
+settext 524
+bwait
+
+delchr 3,1,10,2,10,3,10
+
+; 地形選択へジャンプ
+jump ev_pr000_200
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション３
+; 内容：イントロダクション（刹那・光）
+
+*ev_pr000_20
+
+; ★パラメータ変動
+; 進行度加算
+var st04 = 1
+var hk04 = 1
+
+; 愛情度加算
+var st02 = 10
+var hk02 = 10
+
+; 食糧80スタート
+var food = 80
+
+; フラグ（刹那・光ルート）
+var fl556 = 1
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ☆誠
+setname 1
+settext 551
+bwait
+
+playse se029
+
+wait 30
+
+; 背景：砂浜
+setbg bg01,fade,1,30
+
+; キャラ：伊藤誠・特殊１（ダメージ）
+setchr 1,ch00_09,1,0,0,10
+
+; ☆誠
+setname 1
+settext 552
+bwait
+
+playbgm bgm04
+
+settext 553
+bwait
+
+settext 554
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,0,0,10
+
+settext 555
+bwait
+
+; キャラ消去
+delchr 1,1,10
+
+; 背景：Ｐｒｏ＿ｓｔｈｋ（プロローグ刹那と光）
+setbg cg430,fade,1,30
+
+; ギャラリーアンロック
+var sf143 = 1
+
+; ☆誠
+setname 1
+settext 556
+bwait
+
+settext 557
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1055
+settext 558
+bwait
+
+; ☆誠
+setname 1
+settext 559
+bwait
+
+; 以下選択肢
+; 選択肢０１　ゆすってみる
+; 選択肢０２　さすってみる
+; 選択肢０３　人工呼吸
+selection 3,561,ev_pr000_21,562,ev_pr000_22,563,ev_pr000_23
+
+; ●選択肢０１ルート　ゆすってみる
+*ev_pr000_21
+
+; ☆誠
+setname 1
+settext 565
+bwait
+
+settext 566
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1071
+settext 567
+bwait
+
+; ☆誠
+setname 1
+settext 568
+bwait
+
+; 以下選択肢
+; 選択肢０４　それでもゆすってみる
+; 選択肢０２　さすってみる
+; 選択肢０３　人工呼吸
+selection 3,570,ev_pr000_24,571,ev_pr000_22,572,ev_pr000_23
+
+; ●選択肢０２ルート　さすってみる
+*ev_pr000_22
+
+; ☆誠
+setname 1
+settext 574
+bwait
+
+settext 575
+bwait
+
+settext 576
+bwait
+
+settext 577
+bwait
+
+settext 578
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1094
+settext 579
+bwait
+
+; ☆誠
+setname 1
+settext 580
+bwait
+
+settext 581
+bwait
+
+settext 582
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1102
+settext 583
+bwait
+
+; ☆誠
+setname 1
+settext 584
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1106
+settext 585
+bwait
+
+; ☆誠
+setname 1
+settext 586
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1110
+settext 587
+bwait
+
+; ☆誠
+setname 1
+settext 588
+bwait
+
+settext 589
+bwait
+
+; フラグ　さする
+var fl553 = 1
+
+; 合流０１へジャンプ
+jump ev_pr000_25
+
+; ●選択肢０３ルート　人工呼吸
+*ev_pr000_23
+
+; ☆誠
+setname 1
+settext 591
+bwait
+
+settext 592
+bwait
+
+; 合流０１へジャンプ
+jump ev_pr000_25
+
+; ●選択肢０４　それでもゆすってみる
+*ev_pr000_24
+
+; ☆誠
+setname 1
+settext 594
+bwait
+
+settext 595
+bwait
+
+settext 596
+bwait
+
+settext 597
+bwait
+
+; 合流０１へジャンプ
+jump ev_pr000_25
+
+; ●合流０１
+*ev_pr000_25
+
+;ID1:誠,ID2:光,ID3:刹那
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; 背景：砂浜
+setbg bg01,fade,1,30
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,0,0,10
+
+; 音声停止
+stopsound
+
+; ☆光
+setname 7
+playvoice pr_1143
+settext 599
+bwait
+
+; キャラ：黒田光・特殊２（激怒）
+setchr 1,ch06_10,2,6,0,10
+
+; キャラ移動
+movchr 1,2,2,10
+
+playse se033
+
+; 画面ゆれ
+shake 8,8,15
+
+; ☆誠
+setname 1
+settext 600
+
+; キャラ消去
+delchr 1,1,30
+
+bwait
+
+; キャラ移動
+movchr 1,2,0,20
+
+; ☆刹那
+setname 5
+playvoice pr_1149
+settext 601
+bwait
+
+; キャラ移動
+movchr 1,2,2,30
+
+; キャラ：清浦刹那・驚き
+; キャラ：黒田光・怒り
+setchr 2,ch04_05,3,1,0,60,ch06_02,2,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_1151
+settext 602
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1153
+settext 603
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,2,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_1155
+settext 604
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,3,1,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1157
+settext 605
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,2,2,0,10
+
+playbgm bgm05
+
+
+; ☆光
+setname 7
+playvoice pr_1159
+settext 606
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,1,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1161
+settext 607
+bwait
+
+; キャラ：黒田光・困り
+setchr 1,ch06_06,2,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_1163
+settext 608
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1165
+settext 609
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,2,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_1167
+settext 610
+bwait
+
+; キャラ移動
+movchr 2,2,4,45,3,3,45
+
+; キャラ：伊藤誠・特殊１（ダメージ）
+setchr 1,ch00_09,1,0,0,10
+
+; ☆誠
+setname 1
+settext 611
+bwait
+
+; キャラ：黒田光・特殊２（激怒）
+setchr 1,ch06_10,2,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1171
+settext 612
+bwait
+
+; キャラ：伊藤誠・怒り
+setchr 1,ch00_02,1,0,0,10
+
+; ☆誠
+setname 1
+settext 613
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1175
+settext 614
+bwait
+
+; キャラ：黒田光・驚き
+setchr 1,ch06_05,2,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1177
+settext 615
+bwait
+
+; ☆誠
+setname 1
+settext 616
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,2,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1181
+settext 617
+bwait
+
+; キャラ：清浦刹那・真顔
+setchr 1,ch04_07,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1183
+settext 618
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,2,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1185
+settext 619
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 620
+bwait
+
+; ☆光
+setname 7
+playvoice pr_1189
+settext 621
+bwait
+
+; ☆誠
+setname 1
+settext 622
+bwait
+
+; ☆光
+setname 7
+playvoice pr_1193
+settext 623
+bwait
+
+; キャラ：清浦刹那・困り
+setchr 1,ch04_06,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1195
+settext 624
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,2,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1197
+settext 625
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1199
+settext 626
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,2,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1201
+settext 627
+bwait
+
+; ☆誠
+setname 1
+settext 628
+bwait
+
+; 以下フラグ分岐
+; フラグ　さする　がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl553 = 0
+	jump ev_pr000_27
+endif
+
+; ●分岐０１　ある
+*ev_pr000_26
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,0,0,10
+
+; ☆誠
+setname 1
+settext 630
+bwait
+
+; 刹那赤面
+; キャラ：清浦刹那・恥じらい
+setchr 1,ch04_08,3,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1215
+settext 631
+bwait
+
+; キャラ：黒田光・特殊２（激怒）
+setchr 1,ch06_10,2,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1219
+settext 632
+bwait
+
+; キャラ移動
+movchr 1,2,2,10
+
+playse se033
+
+; 画面ゆれ
+shake 8,8,15
+
+; キャラ：伊藤誠・特殊１（ダメージ）
+setchr 1,ch00_09,1,0,0,10
+
+; ☆誠
+setname 1
+settext 633
+bwait
+
+; キャラ移動
+movchr 1,2,4,10
+
+; キャラ消去
+delchr 1,1,30
+
+; 地形選択へジャンプ
+jump ev_pr000_300
+
+; ●分岐０２　ない
+*ev_pr000_27
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+; ☆誠
+setname 1
+settext 635
+bwait
+
+
+; 地形選択へジャンプ
+jump ev_pr000_300
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション４
+; 内容：イントロダクション（乙女・愛）
+
+*ev_pr000_28
+
+; ★パラメータ変動
+; 進行度加算
+var ot04 = 1
+var ai04 = 1
+
+; 愛情度加算
+var ot02 = 10
+var ai02 = 10
+
+; 食糧100スタート
+var food = 100
+
+; フラグ（乙女・愛ルート）
+var fl557 = 1
+
+; 音声停止
+stopsound
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ☆誠
+setname 1
+settext 651
+bwait
+
+;アイテム入手・イベントシーンの前
+stopskip
+
+; 背景：ｐｒｏ＿ｏｔａｉ（操縦席に座る乙女と愛）
+setbg cg440,fade,1,10
+
+; ギャラリーアンロック
+var sf144 = 1
+
+playbgm bgm04
+
+; ☆乙女
+setname 6
+playvoice pr_1243
+settext 652
+bwait
+
+; ☆誠
+setname 1
+settext 653
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1247
+settext 654
+bwait
+
+; ☆誠
+setname 1
+settext 655
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1251
+settext 656
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1253
+settext 657
+bwait
+
+; ☆誠
+setname 1
+settext 658
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1257
+settext 659
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1259
+settext 660
+bwait
+
+; ☆誠
+setname 1
+settext 661
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1263
+settext 662
+bwait
+
+; ☆誠
+setname 1
+settext 663
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1267
+settext 664
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1269
+settext 665
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1271
+settext 666
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1273
+settext 667
+bwait
+
+; ☆誠
+setname 1
+settext 668
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1277
+settext 669
+bwait
+
+; ☆誠
+setname 1
+settext 670
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1281
+settext 671
+bwait
+
+; ☆誠
+setname 1
+settext 672
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1285
+settext 673
+bwait
+
+; ☆誠
+setname 1
+settext 674
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1289
+settext 675
+bwait
+
+; ☆誠
+setname 1
+settext 676
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1293
+settext 677
+bwait
+
+playse se019
+
+wait 45
+
+; ☆誠
+setname 1
+settext 678
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1299
+settext 679
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1301
+settext 680
+bwait
+
+;アイテム入手・イベントシーンの前
+stopskip
+
+; 背景：差分　愛消し
+setbg cg441,fade,1,10
+
+
+; ☆誠
+setname 1
+settext 681
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1307
+settext 682
+bwait
+
+; ☆誠
+setname 1
+settext 683
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1311
+settext 684
+bwait
+
+; ☆誠
+setname 1
+settext 685
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1315
+settext 686
+bwait
+
+; ☆誠
+setname 1
+settext 687
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1319
+settext 688
+bwait
+
+; ☆誠
+setname 1
+settext 689
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1323
+settext 690
+bwait
+
+; ☆誠
+setname 1
+settext 691
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1327
+settext 692
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1329
+settext 693
+bwait
+
+;アイテム入手・イベントシーンの前
+stopskip
+
+; 背景：差分　愛戻る
+setbg cg440,fade,1,10
+
+; ☆愛
+setname 9
+playvoice pr_1333
+settext 694
+bwait
+
+; ☆誠
+setname 1
+settext 695
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1337
+settext 696
+bwait
+
+; ☆誠
+setname 1
+settext 697
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1341
+settext 698
+bwait
+
+; ☆誠
+setname 1
+settext 699
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1345
+settext 700
+bwait
+
+; ☆誠
+setname 1
+settext 701
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1349
+settext 702
+bwait
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+playse se022
+
+; ☆誠
+setname 1
+settext 703
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_1355
+settext 704
+bwait
+
+; SEのみ停止
+stopse
+
+wait 30
+
+; 背景：砂浜
+setbg bg01,fade,1,30
+
+;ID1:伊藤,ID2:愛,ID3:乙女
+
+; キャラ：伊藤誠・通常
+; キャラ：山県愛・通常
+setchr 2,ch00_00,1,1,0,10,ch08_00,2,2,0,10
+
+; ☆愛
+setname 9
+playvoice pr_1360
+settext 705
+bwait
+
+; ☆誠
+setname 1
+settext 706
+bwait
+
+; SE:砂浜を走る
+
+; キャラ移動
+movchr 2,1,3,20,2,4,20
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,3,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1366
+settext 707
+bwait
+
+; ☆誠
+setname 1
+settext 708
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1370
+settext 709
+bwait
+
+; ☆誠
+setname 1
+settext 710
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1374
+settext 711
+bwait
+
+; ☆誠
+setname 1
+settext 712
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1378
+settext 713
+bwait
+
+; ☆誠
+setname 1
+settext 714
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1382
+settext 715
+bwait
+
+; ☆誠
+setname 1
+settext 716
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 地形選択へジャンプ
+jump ev_pr000_400
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション５
+; 内容：世界・言葉と漂着後、刹那と光を発見
+
+*ev_pr000_29
+
+; 音声停止
+stopsound
+
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,wipe,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：崖・岬
+setbg bg02,fade,1,30
+
+; BGM: ADV・ノーマル
+playbgm bgm04
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:世界,ID3:言葉
+
+; キャラ：伊藤誠・通常
+; キャラ：西園寺世界・通常
+; キャラ：桂言葉・通常
+setchr 3,ch00_00,1,3,0,10,ch01_00,2,0,0,10,ch02_00,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1396
+settext 751
+bwait
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1398
+settext 752
+bwait
+
+; ☆誠
+setname 1
+settext 753
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_1402
+settext 754
+bwait
+
+
+; ☆誠
+setname 1
+settext 755
+bwait
+
+; キャラ：西園寺世界・驚き
+setchr 1,ch01_05,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1406
+settext 756
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 757
+bwait
+
+; キャラ　言葉　消し
+; キャラ　世界　消し
+; キャラ消去
+delchr 2,2,10,3,10
+
+;ID1:誠,ID3:光
+
+; 音声停止
+stopsound
+
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,3,0,10
+
+; ☆光
+setname 7
+playvoice pr_1413
+settext 758
+bwait
+
+; キャラ：黒田光・特殊２（激怒）
+setchr 1,ch06_10,3,6,0,10
+
+; キャラ移動：黒田光
+movchr 1,3,1,10
+
+playse se033
+
+; 画面ゆれ
+shake 8,8,15
+
+wait 30
+
+; ☆誠
+setname 1
+settext 759
+bwait
+
+; キャラ移動
+movchr 1,1,5,20
+
+wait 20
+
+; キャラ移動
+movchr 1,3,0,30
+
+; キャラ　光
+; キャラ：黒田光・通常
+setchr 1,ch06_00,3,0,0,10
+
+
+; ☆光
+setname 7
+playvoice pr_1421
+settext 760
+bwait
+
+; キャラ移動
+movchr 1,3,4,20
+
+wait 30
+
+; キャラ移動
+movchr 1,1,3,30
+
+; ☆誠
+setname 1
+settext 761
+bwait
+
+; BGM: ADV・ノーマル
+playbgm bgm04
+
+;ID1:誠,ID2:世界,ID3:光
+
+; キャラ　世界
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,2,0,0,10
+
+
+; ☆世界
+setname 2
+playvoice pr_1427
+settext 762
+bwait
+
+; キャラ：黒田光・笑い
+setchr 1,ch06_01,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1429
+settext 763
+bwait
+
+; キャラ　光　消し
+delchr 1,3,10
+
+;ID1:誠,ID2:世界,ID3:刹那
+
+; キャラ　刹那
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1434
+settext 764
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1436
+settext 765
+bwait
+
+; キャラ：清浦刹那・驚き
+setchr 1,ch04_05,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1438
+settext 766
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1440
+settext 767
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1442
+settext 768
+bwait
+
+; キャラ　世界　消し
+delchr 1,2,10
+
+;ID1:誠,ID2:言葉,ID3:刹那
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1446
+settext 769
+bwait
+
+; ☆誠
+setname 1
+settext 770
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_1450
+settext 771
+bwait
+
+; キャラ　清浦刹那　消し
+delchr 1,3,10
+
+;ID3 光
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 772
+bwait
+
+; キャラ：黒田光・特殊２（激怒）
+setchr 1,ch06_10,3,4,0,10
+
+; 画面ゆれ
+shake 2,2,60
+
+; ☆光
+setname 7
+playvoice pr_1454
+settext 773
+bwait
+
+; フラグ　刹那と光を見つけた
+var fl561 = 1
+
+; 以下分岐
+
+; フラグ　心と可憐を見つけた
+; フラグ　乙女と愛を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl559 = 0
+	jump ev_pr000_31
+endif
+
+if fl558 = 0
+	jump ev_pr000_31
+endif
+
+; ●分岐０１　ある
+*ev_pr000_30
+
+;ID1:誠,ID2:言葉,ID3:光
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,3,0,10
+
+; ☆誠
+setname 1
+settext 775
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1471
+settext 776
+bwait
+
+; ☆誠
+setname 1
+settext 777
+bwait
+
+; Ｉｎｔｒｏ０１７へジャンプ
+jump ev_pr000_65
+
+; ●分岐０２　ない
+*ev_pr000_31
+
+;ID1:誠,ID2:言葉,ID3:光
+
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,3,0,10
+
+; ☆誠
+setname 1
+settext 779
+bwait
+
+; キャラ移動
+movchr 1,1,6,45
+
+; SE 走り
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_1481
+settext 780
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_100
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション６
+; 内容：世界・言葉と漂着後、心と可憐を発見
+
+*ev_pr000_32
+
+; 音声停止
+stopsound
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：砂浜
+setbg bg01,fade,1,30
+
+; BGM: ADV・ノーマル
+playbgm bgm04
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:世界,ID3:言葉
+
+; キャラ：伊藤誠・通常
+; キャラ：西園寺世界・通常
+; キャラ：桂言葉・通常
+setchr 3,ch00_00,1,3,0,10,ch01_00,2,0,0,10,ch02_00,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1494
+settext 801
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1496
+settext 802
+bwait
+
+; ☆誠
+setname 1
+settext 803
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,2,0,0,10
+
+
+; ☆世界
+setname 2
+playvoice pr_1500
+settext 804
+bwait
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,3,4,0,10
+
+; ☆誠
+setname 1
+settext 805
+bwait
+
+playse se016
+
+wait 45
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; 背景：砂浜
+setbg bg01,fade,1,30
+
+;ID1:誠,ID2:世界,ID3:言葉
+
+; キャラ：伊藤誠・困り
+; キャラ：西園寺世界・困り
+; キャラ：桂言葉・困り
+setchr 3,ch00_06,1,3,0,45,ch01_06,2,0,0,45,ch02_06,3,4,0,45
+
+; ☆世界
+setname 2
+playvoice pr_1512
+settext 806
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_1514
+settext 807
+bwait
+
+; ☆誠
+setname 1
+settext 808
+bwait
+
+; キャラ：西園寺世界・驚き
+setchr 1,ch01_05,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1518
+settext 809
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+wait 60
+
+playse se020
+
+wait 30
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,2,6,0,10
+
+; ☆心
+setname 4
+playvoice pr_1522
+settext 810
+bwait
+
+; キャラ移動
+movchr 1,2,0,30
+
+;ID1:桂言葉　ID2:桂心
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,1,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1526
+settext 811
+bwait
+
+; キャラ　心
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_1528
+settext 812
+bwait
+
+;ID1:言葉,ID2:心,ID3:誠
+
+; キャラ移動
+movchr 2,1,3,20,2,0,30
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 813
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,1,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1532
+settext 814
+bwait
+
+; ☆心
+setname 4
+playvoice pr_1534
+settext 815
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,3,4,0,10
+
+; ☆誠
+setname 1
+settext 816
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_1538
+settext 817
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_1540
+settext 818
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,2,0,0,10
+
+playse se017
+
+wait 30
+
+; ☆心
+setname 4
+playvoice pr_1542
+settext 819
+bwait
+
+; キャラ　心　消し
+delchr 1,2,10
+
+;ID1:言葉,ID2:可憐,ID3:誠
+
+; キャラ　可憐
+; キャラ：加藤可憐・通常
+; キャラ：桂言葉・驚き
+setchr 2,ch07_00,2,0,0,30,ch02_05,1,3,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1547
+settext 820
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 821
+bwait
+
+
+; ☆可憐
+setname 8
+playvoice pr_1551
+settext 822
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_1553
+settext 823
+bwait
+
+; ☆誠
+setname 1
+settext 824
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1557
+settext 825
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,1,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1559
+settext 826
+bwait
+
+; フラグ　心と可憐を見つけた
+var fl559 = 1
+
+; 以下分岐
+
+; フラグ　刹那と光を見つけた
+; フラグ　乙女と愛を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl561 = 0
+	jump ev_pr000_34
+endif
+
+if fl558 = 0
+	jump ev_pr000_34
+endif
+
+; ●分岐０１　ある
+*ev_pr000_33
+
+; ☆言葉
+setname 3
+playvoice pr_1574
+settext 828
+bwait
+
+; ☆誠
+setname 1
+settext 829
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1578
+settext 830
+bwait
+
+; Ｉｎｔｒｏ０１７へジャンプ
+jump ev_pr000_65
+
+; ●分岐０２　ない
+*ev_pr000_34
+
+; ☆言葉
+setname 3
+playvoice pr_1584
+settext 832
+bwait
+
+; ☆誠
+setname 1
+settext 833
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_1588
+settext 834
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_100
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション７
+; 内容：世界・言葉と漂着後、乙女と愛を発見
+
+*ev_pr000_35
+
+; 音声停止
+stopsound
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：コテージ
+setbg bg03,fade,1,30
+
+; BGM: ADV・ノーマル
+playbgm bgm04
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:世界,ID3:言葉
+
+; キャラ：伊藤誠・通常
+; キャラ：西園寺世界・通常
+; キャラ：桂言葉・通常
+setchr 3,ch00_00,1,3,0,10,ch01_00,2,0,0,10,ch02_00,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1599
+settext 851
+bwait
+
+
+; ☆誠
+setname 1
+settext 852
+bwait
+
+; キャラ：西園寺世界・困り
+setchr 1,ch01_06,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1603
+settext 853
+bwait
+
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,3,0,10
+
+; ☆誠
+setname 1
+settext 854
+bwait
+
+; キャラ：桂言葉・困り
+setchr 1,ch02_06,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1607
+settext 855
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 856
+bwait
+
+; キャラ：西園寺世界・笑い
+; キャラ：桂言葉・驚き
+setchr 2,ch01_01,2,0,0,10,ch02_05,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1611
+settext 857
+bwait
+
+; ☆誠
+setname 1
+settext 858
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_1615
+settext 859
+bwait
+
+; キャラ　世界　消し
+; キャラ　言葉　消し
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 音声停止
+stopsound
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+wait 30
+
+playse se021
+
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 860
+bwait
+
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+settext 861
+bwait
+
+settext 862
+bwait
+
+playse se022
+
+wait 20
+
+; キャラ移動
+movchr 1,1,1,10
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,1,0,10
+
+settext 863
+bwait
+
+; （愛）
+; ☆女の子
+setname 10
+playvoice pr_1631
+settext 864
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1633
+settext 865
+bwait
+
+; 背景：コテージ内
+setbg bg04,fade,1,30
+
+;ID1:誠,ID2:乙女
+
+;キャラ：加藤乙女・驚き
+setchr 1,ch05_05,2,2,0,10
+
+wait 45
+
+playbgm bgm05
+
+; ☆乙女
+setname 6
+playvoice pr_1638
+settext 866
+bwait
+
+; ☆誠
+setname 1
+settext 867
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1642
+settext 868
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,1,0,10
+
+; ☆誠
+setname 1
+settext 869
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_1646
+settext 870
+bwait
+
+;ID1:誠,ID2:乙女,ID3:愛
+
+; キャラ移動
+movchr 2,1,3,30,2,0,30
+
+; キャラ　愛
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_1650
+settext 871
+bwait
+
+; ☆誠
+setname 1
+settext 872
+bwait
+
+; キャラ：山県愛・笑い
+setchr 1,ch08_01,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_1654
+settext 873
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+; ☆誠
+setname 1
+settext 874
+bwait
+
+; キャラ：加藤乙女・真顔
+setchr 1,ch05_07,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1658
+settext 875
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 876
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1662
+settext 877
+bwait
+
+; フラグ　乙女と愛を見つけた
+var fl558 = 1
+
+; 以下分岐
+
+; フラグ　刹那と光を見つけた
+; フラグ　心と可憐を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl561 = 0
+	jump ev_pr000_37
+endif
+
+if fl559 = 0
+	jump ev_pr000_37
+endif
+
+; ●分岐０１　ある
+*ev_pr000_36
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+; ☆誠
+setname 1
+settext 879
+bwait
+
+; キャラ：加藤乙女・驚き
+setchr 1,ch05_05,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1679
+settext 880
+bwait
+
+; ☆誠
+setname 1
+settext 881
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1683
+settext 882
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 883
+bwait
+
+; キャラ：加藤乙女・通常
+; キャラ：山県愛・通常
+setchr 2,ch05_00,2,0,0,10,ch08_00,3,4,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1687
+settext 884
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 音声停止
+stopsound
+
+; Ｉｎｔｒｏ０１７へジャンプ
+jump ev_pr000_65
+
+; ●分岐０２　ない
+*ev_pr000_37
+
+; ☆誠
+setname 1
+settext 886
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_1696
+settext 887
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_100
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション８
+; 内容：心・可憐と漂着後、言葉と世界を発見
+
+*ev_pr000_38
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：崖・岬
+setbg bg02,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:心,ID3:可憐
+
+; キャラ：桂心・通常
+; キャラ：加藤可憐・通常
+setchr 2,ch03_00,2,0,0,10,ch07_00,3,4,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1707
+settext 901
+bwait
+
+; ☆心
+setname 4
+playvoice pr_1709
+settext 902
+bwait
+
+; キャラ：伊藤誠・悲しみ
+setchr 1,ch00_03,1,5,0,10
+
+; キャラ移動
+movchr 1,1,3,60
+
+; ☆誠
+setname 1
+settext 903
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,3,4,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1713
+settext 904
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 905
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_1717
+settext 906
+bwait
+
+; キャラ移動:桂心、加藤可憐
+movchr 2,2,6,20,3,6,20
+
+playse se020
+
+playse se017
+
+; キャラ消去
+delchr 2,2,10,3,10
+
+wait 45
+
+;ID1:誠
+
+; キャラ移動
+movchr 1,1,0,30
+
+; ☆誠
+setname 1
+settext 907
+bwait
+
+settext 908
+bwait
+
+settext 909
+bwait
+
+settext 910
+bwait
+
+settext 911
+bwait
+
+; （世界）
+; ☆女の子
+setname 10
+playvoice pr_1732
+settext 912
+bwait
+
+; キャラ移動
+movchr 1,1,3,30
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1736
+settext 913
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,3,0,10
+
+
+; ☆誠
+setname 1
+settext 914
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_1740
+settext 915
+bwait
+
+;ID1:誠,ID2:世界,ID3:言葉
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1744
+settext 916
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+; ☆誠
+setname 1
+settext 917
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_1748
+settext 918
+bwait
+
+; ☆誠
+setname 1
+settext 919
+bwait
+
+
+; ☆言葉
+setname 3
+playvoice pr_1752
+settext 920
+bwait
+
+; ☆誠
+setname 1
+settext 921
+bwait
+
+; キャラ：西園寺世界・驚き
+setchr 1,ch01_05,2,0,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1756
+settext 922
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_1758
+settext 923
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 924
+bwait
+
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1762
+settext 925
+bwait
+
+; フラグ　世界と言葉を見つけた
+var fl560 = 1
+
+; 以下分岐
+
+; フラグ　刹那と光を見つけた
+; フラグ　乙女と愛を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl561 = 0
+	jump ev_pr000_40
+endif
+
+if fl558 = 0
+	jump ev_pr000_40
+endif
+
+; ●分岐０１　ある
+*ev_pr000_39
+
+; ☆誠
+setname 1
+settext 927
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1779
+settext 928
+bwait
+
+; ☆誠
+setname 1
+settext 929
+bwait
+
+; Ｉｎｔｒｏ０１８へジャンプ
+jump ev_pr000_66
+
+; ●分岐０２　ない
+*ev_pr000_40
+
+; ☆誠
+setname 1
+settext 931
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_1789
+settext 932
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_1791
+settext 933
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_200
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション９
+; 内容：心・可憐と漂着後、刹那と光を発見
+
+*ev_pr000_41
+
+; 音声停止
+stopsound
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+playbgm bgm04
+
+
+; 背景：コテージ
+setbg bg03,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:心,ID3:可憐
+
+; キャラ：伊藤誠・通常
+; キャラ：桂心・通常
+; キャラ：加藤可憐・通常
+setchr 3,ch00_00,1,3,0,10,ch03_00,2,0,0,10,ch07_00,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_1802
+settext 951
+bwait
+
+; キャラ：加藤可憐・驚き
+setchr 1,ch07_05,3,4,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1804
+settext 952
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 953
+bwait
+
+; ☆心
+setname 4
+playvoice pr_1808
+settext 954
+bwait
+
+; ☆誠
+setname 1
+settext 955
+bwait
+
+; キャラ：桂心・特殊１（コミカル怒）
+; キャラ：加藤可憐・困り
+setchr 2,ch03_09,2,0,0,10,ch07_06,3,4,0,10
+
+
+; ☆心
+setname 4
+playvoice pr_1812
+settext 956
+bwait
+
+; ☆誠
+setname 1
+settext 957
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1816
+settext 958
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_1818
+settext 959
+bwait
+
+; キャラ：加藤可憐・驚き
+setchr 1,ch07_05,3,4,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1820
+settext 960
+bwait
+
+; キャラ：桂心・真顔
+setchr 1,ch03_07,2,0,0,10
+
+; キャラ移動
+movchr 1,2,2,60
+
+; ☆心
+setname 4
+playvoice pr_1822
+settext 961
+bwait
+
+; 画面ゆれ
+shake 8,8,15
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,3,4,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1824
+settext 962
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 963
+bwait
+
+; キャラ移動
+movchr 1,2,0,60
+
+; キャラ：桂心・特殊２（てへぺろ）
+setchr 1,ch03_10,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_1828
+settext 964
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1830
+settext 965
+bwait
+
+delchr 2,2,10,3,10
+
+; 音声停止
+stopsound
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; キャラ移動
+movchr 1,1,1,30
+
+playse se021
+
+wait 60
+
+; ☆誠
+setname 1
+settext 966
+bwait
+
+; キャラ移動
+movchr 1,1,0,30
+
+; ☆誠
+setname 1
+settext 967
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+; ☆誠
+setname 1
+settext 968
+bwait
+
+settext 969
+bwait
+
+; キャラ移動
+movchr 1,1,2,30
+
+playse se047
+
+settext 970
+bwait
+
+; （光）
+; ☆女の子
+setname 10
+playvoice pr_1848
+settext 971
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,2,0,10
+
+; ☆誠
+setname 1
+settext 972
+bwait
+
+; （光）
+; ☆女の子
+setname 10
+playvoice pr_1852
+settext 973
+bwait
+
+playse se047
+
+wait 20
+
+playse se047
+
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,2,0,10
+
+; ☆誠
+setname 1
+settext 974
+bwait
+
+; （光）
+; ☆女の子
+setname 10
+playvoice pr_1856
+settext 975
+bwait
+
+playse se033
+
+; 画面ゆれ
+shake 8,8,15
+
+; キャラ移動
+movchr 1,1,1,10
+
+; 背景：コテージ内
+setbg bg04,fade,1,60
+
+;ID1:誠,ID2:光
+
+; キャラ：伊藤誠・驚き,黒田光・怒り
+setchr 2,ch00_05,1,1,0,10,ch06_02,2,2,0,10
+
+; ☆誠
+setname 1
+settext 976
+bwait
+
+; ☆光
+setname 7
+playvoice pr_1865
+settext 977
+bwait
+
+playbgm bgm05
+
+
+; ☆誠
+setname 1
+settext 978
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,2,2,0,10
+
+; ☆光
+setname 7
+playvoice pr_1869
+settext 979
+bwait
+
+;ID1:誠,ID2:光,ID3:刹那
+
+movchr 2,1,3,30,2,0,30
+
+; キャラ　刹那
+setchr 1,ch04_00,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_1873
+settext 980
+bwait
+
+; ☆誠
+setname 1
+settext 981
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_1877
+settext 982
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 983
+bwait
+
+; ☆光
+setname 7
+playvoice pr_1881
+settext 984
+bwait
+
+; ☆誠
+setname 1
+settext 985
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_1885
+settext 986
+bwait
+
+playse se033
+
+; 画面ゆれ
+shake 8,8,15
+
+; フラッシュ
+flash
+
+; キャラ：伊藤誠・特殊１（ダメージ）
+setchr 1,ch00_09,1,3,0,10
+
+; ☆誠
+setname 1
+settext 987
+bwait
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_1891
+settext 988
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,3,0,10
+
+; ☆誠
+setname 1
+settext 989
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_1895
+settext 990
+bwait
+
+; 音声停止
+stopsound
+
+
+;画面遷移
+
+delchr 3,1,10,2,10,3,10
+
+playbgm bgm04
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,wipe,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：コテージ
+setbg bg03,wipe,1,60
+
+; テキストウインドウ表示
+texton
+
+; キャラ：伊藤誠・通常,加藤可憐・通常,桂心・通常
+setchr 3,ch00_00,1,3,0,10,ch07_00,2,0,0,10,ch03_00,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_1901
+settext 991
+bwait
+
+; フラグ　刹那と光を見つけた
+var fl561 = 1
+
+; 以下分岐
+
+; フラグ　世界と言葉を見つけた
+; フラグ　乙女と愛を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl560 = 0
+	jump ev_pr000_43
+endif
+
+if fl558 = 0
+	jump ev_pr000_43
+endif
+
+; ●分岐０１　ある
+*ev_pr000_42
+
+; ☆誠
+setname 1
+settext 993
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1918
+settext 994
+bwait
+
+; ☆誠
+setname 1
+settext 995
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_1922
+settext 996
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０１８へジャンプ
+jump ev_pr000_66
+
+; ●分岐０２　ない
+*ev_pr000_43
+
+; ☆誠
+setname 1
+settext 998
+bwait
+
+; キャラ：加藤可憐・驚き
+setchr 1,ch07_05,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1930
+settext 999
+bwait
+
+; ☆誠
+setname 1
+settext 1000
+bwait
+
+; ☆心
+setname 4
+playvoice pr_1934
+settext 1001
+bwait
+
+; ☆誠
+setname 1
+settext 1002
+bwait
+
+; ☆心
+setname 4
+playvoice pr_1938
+settext 1003
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_200
+
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１０
+; 内容：心・可憐と漂着後、乙女と愛を発見
+
+*ev_pr000_44
+
+; 音声停止
+stopsound
+
+
+playbgm bgm04
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：海岸
+setbg bg01,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+;ID1:心,ID2:可憐,ID3:誠
+
+; キャラ：桂心・笑い
+; キャラ：加藤可憐・通常
+; キャラ：伊藤誠・通常
+setchr 3,ch03_01,1,3,0,10,ch07_00,2,0,0,10,ch00_00,3,4,0,10
+
+
+; ☆心
+setname 4
+playvoice pr_1959
+settext 1051
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1961
+settext 1052
+bwait
+
+; ☆誠
+setname 1
+settext 1053
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,1,3,0,10
+
+; ☆心
+setname 4
+playvoice pr_1965
+settext 1054
+bwait
+
+playse se016
+
+wait 45
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+; ☆誠
+setname 1
+settext 1055
+bwait
+
+; 背景：海岸
+setbg bg01,fade,1,30
+
+;ID1:心,ID2:可憐,ID3:誠
+
+; キャラ：桂心・困り
+; キャラ：加藤可憐・困り
+; キャラ：伊藤誠・困り
+setchr 3,ch03_06,1,3,0,10,ch07_06,2,0,0,10,ch00_06,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_1977
+settext 1056
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_1979
+settext 1057
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,1,3,0,10
+
+; ☆心
+setname 4
+playvoice pr_1981
+settext 1058
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_1983
+settext 1059
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,1,3,0,10
+
+; ☆心
+setname 4
+playvoice pr_1985
+settext 1060
+bwait
+
+playse se020
+
+; キャラ移動
+movchr 1,1,5,45
+
+
+; キャラ　心　消し
+delchr 1,1,10
+
+; ☆可憐
+setname 8
+playvoice pr_1989
+settext 1061
+bwait
+
+; キャラ移動
+movchr 1,2,5,30
+
+; キャラ　可憐　消し
+delchr 1,2,10
+
+playse se017
+
+; キャラ移動
+movchr 1,1,5,30
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1062
+bwait
+
+settext 1063
+bwait
+
+delchr 1,3,10
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+;ID1:乙女,ID2:愛,ID3:誠
+
+; （愛）
+; ☆女の子
+setname 10
+playvoice pr_2001
+settext 1064
+bwait
+
+; （乙女）
+playvoice pr_2003
+settext 1065
+bwait
+
+; （愛）
+playvoice pr_2005
+settext 1066
+bwait
+
+; （乙女）
+playvoice pr_2007
+settext 1067
+bwait
+
+; ☆誠
+setname 1
+settext 1068
+bwait
+
+; 背景：海岸
+setbg bg01,fade,1,60
+
+; キャラ：加藤乙女・通常
+; キャラ：山県愛・通常
+; キャラ：伊藤誠・通常
+setchr 3,ch05_00,1,3,0,10,ch08_00,2,0,0,10,ch00_00,3,4,0,60
+
+wait 45
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1069
+bwait
+
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,1,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2017
+settext 1070
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,60
+
+; ☆誠
+setname 1
+settext 1071
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2021
+settext 1072
+bwait
+
+playse se017
+
+wait 45
+
+; キャラ　愛　消し
+delchr 1,2,30
+
+wait 30
+
+;ID1:乙女,ID2:可憐,ID3:誠
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,6,0,30
+
+; キャラ移動
+movchr 1,2,0,20
+
+; ☆可憐
+setname 8
+playvoice pr_2025
+settext 1073
+bwait
+
+; キャラ：加藤乙女・通常
+; キャラ：加藤可憐・驚き
+setchr 2,ch05_00,1,3,0,10,ch07_05,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2027
+settext 1074
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_2029
+settext 1075
+bwait
+
+; キャラ：加藤乙女・怒り
+setchr 1,ch05_02,1,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2031
+settext 1076
+bwait
+
+; キャラ：加藤可憐・困り
+setchr 1,ch07_06,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_2033
+settext 1077
+bwait
+
+; ☆誠
+setname 1
+settext 1078
+bwait
+
+; キャラ：加藤乙女・通常
+; キャラ：加藤可憐・笑い
+setchr 2,ch05_00,1,3,0,10,ch07_01,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2037
+settext 1079
+bwait
+
+; フラグ　乙女と愛を見つけた
+var fl558 = 1
+
+; 以下分岐
+
+; フラグ　世界と言葉を見つけた
+; フラグ　刹那と光を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl560 = 0
+	jump ev_pr000_46
+endif
+
+if fl561 = 0
+	jump ev_pr000_46
+endif
+
+; ●分岐０１　ある
+*ev_pr000_45
+
+;ID1:乙女,ID2:可憐,ID3:誠
+
+; ☆誠
+setname 1
+settext 1081
+bwait
+
+; キャラ：加藤可憐・通常
+setchr 1,ch07_00,2,0,0,10
+
+; ☆可憐
+setname 8
+settext 1082
+playvoice pr_2054
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1083
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_2058
+settext 1084
+bwait
+
+; キャラ　可憐　消し
+delchr 1,2,10
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,2,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2063
+settext 1085
+bwait
+
+; ☆誠
+setname 1
+settext 1086
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2067
+settext 1087
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_2069
+settext 1088
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０１８へジャンプ
+jump ev_pr000_66
+
+; ●分岐０２　ない
+*ev_pr000_46
+
+;ID1:乙女,ID2:可憐,ID3:誠
+
+; ☆誠
+setname 1
+settext 1090
+bwait
+
+; キャラ：加藤乙女・真顔
+setchr 1,ch05_07,1,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2077
+settext 1091
+bwait
+
+; キャラ：加藤可憐・通常
+setchr 1,ch07_00,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_2079
+settext 1092
+bwait
+
+; ☆誠
+setname 1
+settext 1093
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,1,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2083
+settext 1094
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_200
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１１
+; 内容：刹那・光と漂着後、心と可憐を発見
+
+*ev_pr000_47
+
+; 音声停止
+stopsound
+
+playbgm bgm04
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：海岸
+setbg bg01,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:光,ID3:刹那
+
+; キャラ：清浦刹那・通常,黒田光・通常,伊藤誠・通常
+setchr 3,ch04_00,3,0,0,10,ch06_00,2,4,0,10,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1101
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2098
+settext 1102
+bwait
+
+; ☆誠
+setname 1
+settext 1103
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2102
+settext 1104
+bwait
+
+playse se016
+
+wait 45
+
+;全キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+
+; 背景：砂浜
+setbg bg01,wipe,1,30
+
+;ID1:刹那,ID2:光,ID3:誠
+
+; キャラ：清浦刹那・困り,黒田光・困り,伊藤誠・困り
+setchr 3,ch04_06,1,3,0,10,ch06_06,2,0,0,10,ch00_06,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_2112
+settext 1105
+bwait
+
+; ☆誠
+setname 1
+settext 1106
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2116
+settext 1107
+bwait
+
+; ☆誠
+setname 1
+settext 1108
+bwait
+
+; キャラ：清浦刹那・驚き
+setchr 1,ch04_05,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2120
+settext 1109
+bwait
+
+; キャラ：伊藤誠・通常
+; キャラ：黒田光・通常
+setchr 2,ch00_00,3,4,0,10,ch06_00,2,0,0,10
+
+; ☆誠
+setname 1
+settext 1110
+bwait
+
+; キャラ消去
+delchr 1,2,10
+
+playse se020
+
+wait 30
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,5,0,10
+
+; キャラ移動
+movchr 1,2,0,10
+
+; ☆心
+setname 4
+playvoice pr_2127
+settext 1111
+bwait
+
+; キャラ：清浦刹那・驚き,伊藤誠・驚き,
+setchr 2,ch04_05,1,3,0,10,ch00_05,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1112
+bwait
+
+; キャラ：桂心・特殊１（コミカル怒）
+setchr 1,ch03_09,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_2131
+settext 1113
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2133
+settext 1114
+bwait
+
+; キャラ：桂心・笑い,伊藤誠・通常,
+setchr 2,ch03_01,2,0,0,10,ch00_00,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_2135
+settext 1115
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2137
+settext 1116
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,2,0,0,10
+
+; ☆心
+setname 4
+playvoice pr_2139
+settext 1117
+bwait
+
+; キャラ　刹那　消し
+; キャラ　可憐
+
+;ID1:可憐 ID2:心 ID3:誠
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,1,5,0,10
+
+; キャラ移動
+movchr 1,1,3,30
+
+; ☆可憐
+setname 8
+playvoice pr_2144
+settext 1118
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1119
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,2,0,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2148
+settext 1120
+bwait
+
+; フラグ　心と可憐を見つけた
+var fl559 = 1
+
+; 以下分岐
+
+; フラグ　世界と言葉を見つけた
+; フラグ　乙女と愛を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl560 = 0
+	jump ev_pr000_49
+endif
+
+if fl558 = 0
+	jump ev_pr000_49
+endif
+
+; ●分岐０１　ある
+*ev_pr000_48
+
+; ☆誠
+setname 1
+settext 1122
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2165
+settext 1123
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1124
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,3,0,10
+
+; ☆光
+setname 7
+playvoice pr_2169
+settext 1125
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０１９へジャンプ
+jump ev_pr000_67
+
+; ●分岐０２　ない
+*ev_pr000_49
+
+; ☆誠
+setname 1
+settext 1127
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2178
+settext 1128
+bwait
+
+; ☆誠
+setname 1
+settext 1129
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,1,3,0,10
+
+; ☆光
+setname 7
+playvoice pr_2182
+settext 1130
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 地形選択へジャンプ
+jump ev_pr000_300
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１２
+; 内容：刹那・光と漂着後、乙女と愛を発見
+
+*ev_pr000_50
+
+; 音声停止
+stopsound
+
+playbgm bgm04
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,wipe,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：崖・岬
+setbg bg02,fade,1,50
+
+; テキストウインドウ表示
+texton
+
+;ID1:刹那,ID2:光,ID3:誠
+
+; キャラ：清浦刹那・通常,黒田光・通常,伊藤誠・通常
+setchr 3,ch04_00,1,3,0,10,ch06_00,2,0,0,10,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1151
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2196
+settext 1152
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2198
+settext 1153
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2200
+settext 1154
+bwait
+
+playse se016
+
+wait 60
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,3,4,0,10
+
+
+; ☆誠
+setname 1
+settext 1155
+bwait
+
+wait 30
+
+; キャラ：黒田光・困り
+setchr 1,ch06_06,2,0,0,10
+
+
+; ☆光
+setname 7
+playvoice pr_2204
+settext 1156
+bwait
+
+; ☆誠
+setname 1
+settext 1157
+bwait
+
+; キャラ：清浦刹那・驚き,黒田光・真顔
+setchr 2,ch04_05,1,3,0,10,ch06_07,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2207
+settext 1158
+bwait
+
+; キャラ：清浦刹那・困り
+setchr 1,ch04_06,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2209
+settext 1159
+bwait
+
+; キャラ：黒田光・困り
+setchr 1,ch06_06,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2211
+settext 1160
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1161
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2215
+settext 1162
+bwait
+
+; ☆誠
+setname 1
+settext 1163
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2219
+settext 1164
+bwait
+
+; ☆誠
+setname 1
+settext 1165
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2223
+settext 1166
+bwait
+
+; キャラ：黒田光・驚き, キャラ：伊藤誠・驚き
+setchr 2,ch06_05,2,0,0,10,ch00_05,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1167
+bwait
+
+; キャラ　光　消し
+delchr 1,2,10
+
+;ID1:刹那,ID2:乙女,ID3:誠
+
+playse se015
+
+wait 60
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,0,0,45
+
+; ☆乙女
+setname 6
+playvoice pr_2230
+settext 1168
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1169
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2234
+settext 1170
+bwait
+
+; ☆誠
+setname 1
+settext 1171
+bwait
+
+; キャラ：加藤乙女・驚き
+setchr 1,ch05_05,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2238
+settext 1172
+bwait
+
+; ☆誠
+setname 1
+settext 1173
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2242
+settext 1174
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2244
+settext 1175
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2246
+settext 1176
+bwait
+
+; ☆誠
+setname 1
+settext 1177
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2250
+settext 1178
+bwait
+
+; キャラ　乙女　消し
+delchr 1,2,30
+
+playse se015
+
+wait 45
+
+;ID1:刹那,ID2:愛,ID3:誠
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,2,0,0,45
+
+; ☆愛
+setname 9
+playvoice pr_2255
+settext 1179
+bwait
+
+; ☆誠
+setname 1
+settext 1180
+bwait
+
+; キャラ：山県愛・笑い
+setchr 1,ch08_01,2,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2259
+settext 1181
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2261
+settext 1182
+bwait
+
+; フラグ　乙女と愛を見つけた
+var fl558 = 1
+
+; 以下分岐
+
+; フラグ　世界と言葉を見つけた
+; フラグ　心と可憐を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl560 = 0
+	jump ev_pr000_52
+endif
+
+if fl559 = 0
+	jump ev_pr000_52
+endif
+
+; ●分岐０１　ある
+*ev_pr000_51
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1184
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2278
+settext 1185
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０１９へジャンプ
+jump ev_pr000_67
+
+; ●分岐０２　ない
+*ev_pr000_52
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+
+; ☆誠
+setname 1
+settext 1187
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2287
+settext 1188
+bwait
+
+; ☆誠
+setname 1
+settext 1189
+bwait
+
+; キャラ　愛　消し
+delchr 1,2,10
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2294
+settext 1190
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_300
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１３
+; 内容：刹那・光と漂着後、世界と言葉を発見
+
+*ev_pr000_53
+
+; 音声停止
+stopsound
+
+playbgm bgm04
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：コテージ
+setbg bg03,wipe,1,30
+
+; テキストウインドウ表示
+texton
+
+;ID1:刹那,ID2:光,ID3:誠
+
+; キャラ：清浦刹那・通常,黒田光・通常,伊藤誠・驚き
+setchr 3,ch04_00,1,3,0,10,ch06_00,2,0,0,10,ch00_05,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1201
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2308
+settext 1202
+bwait
+
+; キャラ：黒田光・笑い
+setchr 1,ch06_01,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2310
+settext 1203
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1204
+bwait
+
+; キャラ：黒田光・怒り
+setchr 1,ch06_02,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2314
+settext 1205
+bwait
+
+; ☆誠
+setname 1
+settext 1206
+bwait
+
+; キャラ：清浦刹那・困り,黒田光・通常
+setchr 2,ch04_06,1,3,0,10,ch06_00,2,0,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2318
+settext 1207
+bwait
+
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1208
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2322
+settext 1209
+bwait
+
+; 音声停止
+stopsound
+
+;全キャラ消去
+delchr 2,1,10,2,10
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+playse se021
+
+wait 30
+
+; ☆誠
+setname 1
+settext 1210
+bwait
+
+; キャラ移動
+movchr 1,3,2,30
+
+; ☆誠
+setname 1
+settext 1211
+bwait
+
+settext 1212
+bwait
+
+; キャラ移動
+movchr 1,3,0,30
+
+; ☆誠
+setname 1
+settext 1213
+bwait
+
+playse se047
+
+wait 30
+
+
+settext 1214
+bwait
+
+; （言葉）
+; ☆女の子
+setname 10
+playvoice pr_2340
+settext 1215
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,3,0,0,10
+
+; ☆誠
+setname 1
+settext 1216
+bwait
+
+; （言葉）
+; ☆女の子
+playvoice pr_2344
+setname 10
+settext 1217
+bwait
+
+; キャラ移動
+movchr 1,3,1,10
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,3,1,0,10
+
+playse se047
+
+wait 30
+
+playse se047
+
+
+; ☆誠
+setname 1
+settext 1218
+bwait
+
+; （言葉）
+; ☆女の子
+playvoice pr_2348
+setname 10
+settext 1219
+bwait
+
+; 背景：コテージ内
+setbg bg04,fade,1,30
+
+;ID1:世界,ID2:言葉,ID3:誠
+
+; キャラ：桂言葉・泣き
+setchr 1,ch02_04,2,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_2353
+settext 1220
+bwait
+
+wait 30
+
+; キャラ：西園寺世界・怒り
+setchr 1,ch01_02,1,4,0,10
+
+; キャラ　世界
+; ☆世界
+setname 2
+playvoice pr_2356
+settext 1221
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,3,1,0,5
+
+; キャラ移動
+movchr 1,3,0,15
+
+; ☆誠
+setname 1
+settext 1222
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,2,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_2360
+settext 1223
+bwait
+
+; キャラ：西園寺世界・驚き
+setchr 1,ch01_05,1,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_2362
+settext 1224
+bwait
+
+wait 30
+
+; キャラ移動
+movchr 1,3,0,10
+
+playbgm bgm05
+
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,0,0,10
+
+
+; ☆誠
+setname 1
+settext 1225
+bwait
+
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,1,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_2366
+settext 1226
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,3,0,0,10
+
+; ☆誠
+setname 1
+settext 1227
+bwait
+
+; キャラ：西園寺世界・笑い,桂言葉・笑い
+setchr 2,ch01_01,1,4,0,10,ch02_01,2,3,0,10
+
+
+; ☆世界
+setname 2
+playvoice pr_2370
+settext 1228
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,3,0,0,10
+
+; ☆誠
+setname 1
+settext 1229
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_2374
+settext 1230
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,0,0,10
+
+; ☆誠
+setname 1
+settext 1231
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_2378
+settext 1232
+bwait
+
+; 音声停止
+stopsound
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,wipe,1,30
+
+; 時間待ち
+wait 30
+
+; テキストウインドウ表示
+texton
+
+; 背景：コテージ
+setbg bg03,wipe,1,30
+
+;ID1:刹那,ID2:光,ID3:誠
+
+; キャラ：清浦刹那・通常,
+; キャラ：黒田光・通常
+; キャラ：伊藤誠・通常
+setchr 3,ch04_00,1,3,0,10,ch06_00,2,0,0,10,ch00_00,3,4,0,10
+
+
+playbgm bgm04
+
+; ☆誠
+setname 1
+settext 1233
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2386
+settext 1234
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1235
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2390
+settext 1236
+bwait
+
+; フラグ　世界と言葉を見つけた
+var fl560 = 1
+
+; 以下分岐
+
+; フラグ　乙女と愛を見つけた
+; フラグ　心と可憐を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl558 = 0
+	jump ev_pr000_55
+endif
+
+if fl559 = 0
+	jump ev_pr000_55
+endif
+
+; ●分岐０１　ある
+*ev_pr000_54
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1238
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2407
+settext 1239
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,3,4,0,10
+
+; ☆誠
+setname 1
+settext 1240
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2411
+settext 1241
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０１９へジャンプ
+jump ev_pr000_67
+
+; ●分岐０２　ない
+*ev_pr000_55
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,3,4,0,10
+
+
+; ☆誠
+setname 1
+settext 1243
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2419
+settext 1244
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2421
+settext 1245
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_300
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１４
+; 内容：乙女・愛と漂着後、世界と言葉を発見
+
+*ev_pr000_56
+
+; 音声停止
+stopsound
+
+playbgm bgm04
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：崖・岬
+setbg bg02,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:乙女,ID3:愛
+
+; キャラ：伊藤誠・通常,加藤乙女・通常,山県愛・笑い
+setchr 3,ch00_00,1,3,0,10,ch05_00,2,0,0,10,ch08_01,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2435
+settext 1251
+bwait
+
+; キャラ：加藤乙女・怒り
+setchr 1,ch05_02,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2437
+settext 1252
+bwait
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2439
+settext 1253
+bwait
+
+; ☆誠
+setname 1
+settext 1254
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2443
+settext 1255
+bwait
+
+; ☆誠
+setname 1
+settext 1256
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2447
+settext 1257
+bwait
+
+; キャラ：山県愛・驚き
+setchr 1,ch08_05,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2449
+settext 1258
+bwait
+
+; キャラ：加藤乙女・真顔
+setchr 1,ch05_07,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2451
+settext 1259
+bwait
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2453
+settext 1260
+bwait
+
+; SE 歩き
+
+wait 20
+
+; キャラ　乙女　消し
+; キャラ　愛　消し
+delchr 2,2,30,3,30
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1261
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+settext 1262
+bwait
+
+;ID1:誠,ID2:世界,ID3:言葉
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,2,6,0,10
+
+; （世界）
+; ☆女の子
+setname 10
+playvoice pr_2462
+settext 1263
+bwait
+
+playse se017
+
+; キャラ移動
+movchr 1,2,0,30
+
+wait 30
+
+
+; ☆世界
+setname 2
+playvoice pr_2466
+settext 1264
+bwait
+
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+
+; ☆誠
+setname 1
+settext 1265
+bwait
+
+
+; ☆世界
+setname 2
+playvoice pr_2470
+settext 1266
+bwait
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,3,4,0,30
+
+; ☆言葉
+setname 3
+playvoice pr_2474
+settext 1267
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1268
+bwait
+
+; キャラ：西園寺世界・通常,桂言葉・通常
+setchr 2,ch01_00,2,0,0,10,ch02_00,3,4,0,10
+
+
+
+; ☆言葉
+setname 3
+playvoice pr_2478
+settext 1269
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_2480
+settext 1270
+bwait
+
+; フラグ　世界と言葉を見つけた
+var fl560 = 1
+
+; 以下分岐
+
+; フラグ　心と可憐を見つけた
+; フラグ　刹那と光を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl559 = 0
+	jump ev_pr000_58
+endif
+
+if fl561 = 0
+	jump ev_pr000_58
+endif
+
+; ●分岐０１　ある
+*ev_pr000_57
+
+; ☆誠
+setname 1
+settext 1272
+bwait
+
+; キャラ　言葉　消し
+delchr 1,3,10
+
+;ID1:誠,ID2:世界,ID3:愛
+
+; キャラ：山県愛・驚き
+setchr 1,ch08_05,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2500
+settext 1273
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_2502
+settext 1274
+bwait
+
+; キャラ：山県愛・笑い
+setchr 1,ch08_01,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2504
+settext 1275
+bwait
+
+; キャラ　世界　消し
+delchr 1,2,10
+
+;ID1:誠,ID2:乙女,ID3:愛
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2509
+settext 1276
+bwait
+
+; ☆誠
+setname 1
+settext 1277
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０２０へジャンプ
+jump ev_pr000_68
+
+; ●分岐０２　ない
+*ev_pr000_58
+
+; ☆誠
+setname 1
+settext 1279
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_2519
+settext 1280
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1281
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_2523
+settext 1282
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1283
+bwait
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,3,4,0,10
+
+
+; ☆言葉
+setname 3
+playvoice pr_2527
+settext 1284
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_400
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１５
+; 内容：乙女・愛と漂着後、心と可憐を発見
+
+*ev_pr000_59
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 音声停止
+stopsound
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+playbgm bgm04
+
+
+; 背景：コテージ
+setbg bg03,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:乙女,ID3:愛
+
+; キャラ：伊藤誠・通常,加藤乙女・驚き,山県愛・驚き
+setchr 3,ch00_00,1,3,0,10,ch05_05,2,0,0,10,ch08_05,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2540
+settext 1301
+bwait
+
+; キャラ：加藤乙女・通常,山県愛・通常
+setchr 2,ch05_00,2,0,0,10,ch08_00,3,4,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2542
+settext 1302
+bwait
+
+; ☆誠
+setname 1
+settext 1303
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2546
+settext 1304
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1305
+bwait
+
+; ※セリフ削除
+; ☆乙女
+; setname 6
+; playvoice pr_2550
+; settext 1306
+; bwait
+
+; ※セリフ削除
+; ☆誠
+; setname 1
+; settext 1307
+; bwait
+
+; キャラ：山県愛・笑い
+setchr 1,ch08_01,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2554
+settext 1308
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1309
+bwait
+
+; キャラ：山県愛・真顔
+setchr 1,ch08_07,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2558
+settext 1310
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2560
+settext 1311
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_2562
+settext 1312
+bwait
+
+; ☆誠
+setname 1
+settext 1313
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_2566
+settext 1314
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1315
+bwait
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2570
+settext 1316
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1317
+bwait
+
+; キャラ：加藤乙女・悲しみ
+setchr 1,ch05_03,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2574
+settext 1318
+bwait
+
+; ☆誠
+setname 1
+settext 1319
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2578
+settext 1320
+bwait
+
+; 音声停止
+stopsound
+
+; ☆誠
+setname 1
+settext 1321
+bwait
+
+; キャラ消去
+delchr 2,2,10,3,10
+
+; 背景：黒
+setbg bg000,fade,1,30
+
+playse se021
+
+wait 30
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1322
+bwait
+
+; ☆誠
+setname 1
+settext 1323
+bwait
+
+; キャラ移動
+movchr 1,1,0,30
+
+; ☆誠
+setname 1
+settext 1324
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1325
+bwait
+
+; （可憐）
+; ☆声
+setname 12
+playvoice pr_2594
+settext 1326
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1327
+bwait
+
+; （可憐）
+; ☆声
+setname 12
+playvoice pr_2599
+settext 1328
+bwait
+
+; ☆誠
+setname 1
+settext 1329
+bwait
+
+; （可憐）
+; ☆声
+setname 12
+playvoice pr_2604
+settext 1330
+bwait
+
+; キャラ：伊藤誠・特殊１（ダメージ）
+setchr 1,ch00_09,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1331
+bwait
+
+; SE：手を振り回す
+
+
+wait 30
+
+; ☆誠
+setname 1
+settext 1332
+bwait
+
+; キャラ移動
+movchr 1,1,2,30
+
+playse se047
+
+wait 20
+
+
+; （可憐）
+; ☆声
+setname 12
+playvoice pr_2617
+settext 1333
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,2,0,10
+
+; ☆誠
+setname 1
+settext 1334
+bwait
+
+; （可憐）
+; ☆声
+setname 12
+playvoice pr_2622
+settext 1335
+bwait
+
+; キャラ：伊藤誠・怒り
+setchr 1,ch00_02,1,2,0,10
+
+playse se047
+
+; ☆誠
+setname 1
+settext 1336
+bwait
+
+; （可憐）
+; ☆声
+setname 12
+playvoice pr_2627
+settext 1337
+bwait
+
+; SE：倒れる音
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,2,0,10
+
+; ☆誠
+setname 1
+settext 1338
+bwait
+
+; 背景：コテージ内
+setbg bg04,fade,1,30
+
+;ID1:誠,ID2:可憐,ID3:心
+
+; キャラ：加藤可憐・困り
+setchr 1,ch07_06,2,4,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_2637
+settext 1339
+bwait
+
+; キャラ移動
+movchr 1,1,3,10
+
+; 画面ゆれ
+shake 8,8,15
+
+; ☆誠
+setname 1
+settext 1340
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,4,0,10
+
+; キャラ移動
+movchr 1,2,0,30
+
+playbgm bgm05
+
+
+; ☆可憐
+setname 8
+playvoice pr_2641
+settext 1341
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1342
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_2647
+settext 1343
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_2649
+settext 1344
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1345
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_2653
+settext 1346
+bwait
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_2655
+settext 1347
+bwait
+
+; ☆誠
+setname 1
+settext 1348
+bwait
+
+; キャラ：桂心・驚き
+setchr 1,ch03_05,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_2659
+settext 1349
+bwait
+
+; キャラ：加藤可憐・驚き
+setchr 1,ch07_05,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_2661
+settext 1350
+bwait
+
+; ☆心
+setname 4
+playvoice pr_2663
+settext 1351
+bwait
+
+; ※セリフ削除
+; ☆誠
+; setname 1
+; settext 1352
+; bwait
+
+; ※セリフ削除
+; ☆可憐
+; setname 8
+; playvoice pr_2667
+; settext 1353
+; bwait
+
+; ※セリフ削除
+; ☆誠
+; setname 1
+; settext 1354
+; bwait
+
+; ※セリフ削除
+; ☆可憐
+; setname 8
+; playvoice pr_2671
+; settext 1355
+; bwait
+
+; フラグ　心と可憐を見つけた
+var fl559 = 1
+
+; 以下分岐
+
+; フラグ　世界と言葉を見つけた
+; フラグ　刹那と光を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl560 = 0
+	jump ev_pr000_61
+endif
+
+if fl561 = 0
+	jump ev_pr000_61
+endif
+
+; ●分岐０１　ある
+*ev_pr000_60
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1357
+bwait
+
+; キャラ：加藤可憐・驚き
+setchr 1,ch07_05,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_2688
+settext 1358
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1359
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,0,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_2692
+settext 1360
+bwait
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０２０へジャンプ
+jump ev_pr000_68
+
+; ●分岐０２　ない
+*ev_pr000_61
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1362
+bwait
+
+; キャラ：桂心・驚き
+setchr 1,ch03_05,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_2700
+settext 1363
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1364
+bwait
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_2704
+settext 1365
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1366
+bwait
+
+
+; 地形選択へジャンプ
+jump ev_pr000_400
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１６
+; 内容：乙女・愛と漂着後、刹那と光を発見
+
+*ev_pr000_62
+
+; 音声停止
+stopsound
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+; 背景：海岸
+setbg bg01,fade,1,30
+
+playbgm bgm04
+
+; テキストウインドウ表示
+texton
+
+;ID1:誠,ID2:愛,ID3:乙女
+
+; キャラ：伊藤誠・通常,加藤乙女・通常,山県愛・通常
+setchr 3,ch00_00,1,3,0,10,ch05_00,2,0,0,10,ch08_00,3,4,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2718
+settext 1401
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_2720
+settext 1402
+bwait
+
+; キャラ：加藤乙女・怒り
+setchr 1,ch05_02,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2722
+settext 1403
+bwait
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2724
+settext 1404
+bwait
+
+; ☆誠
+setname 1
+settext 1405
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2728
+settext 1406
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_2730
+settext 1407
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2732
+settext 1408
+bwait
+
+; キャラ：山県愛・驚き
+setchr 1,ch08_05,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2734
+settext 1409
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2736
+settext 1410
+bwait
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2738
+settext 1411
+bwait
+
+; キャラ：加藤乙女・真顔
+setchr 1,ch05_07,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2740
+settext 1412
+bwait
+
+; キャラ：山県愛・悲しみ
+setchr 1,ch08_03,3,4,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2742
+settext 1413
+bwait
+
+playse se017
+
+
+wait 30
+
+; キャラ　愛　消し
+delchr 1,3,30
+
+; キャラ移動
+movchr 2,1,1,30,2,2,30
+
+; ☆誠
+setname 1
+settext 1414
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2748
+settext 1415
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,1,0,10
+
+; ☆誠
+setname 1
+settext 1416
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2752
+settext 1417
+bwait
+
+;ID1:誠,ID2:乙女,ID3:光
+
+; （光）
+; ☆女の子
+setname 10
+playvoice pr_2754
+settext 1418
+bwait
+
+; キャラ移動：
+movchr 2,1,3,30,2,0,30
+
+; キャラ：黒田光・通常,加藤乙女・通常
+setchr 2,ch06_00,3,4,0,10,ch05_00,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2758
+settext 1419
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1420
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_2762
+settext 1421
+bwait
+
+; キャラ：加藤乙女・驚き
+setchr 1,ch05_05,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2764
+settext 1422
+bwait
+
+; キャラ：伊藤誠・真顔,加藤乙女・通常
+setchr 2,ch00_07,1,3,0,10,ch05_00,2,0,0,10
+
+; ☆誠
+setname 1
+settext 1423
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2768
+settext 1424
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+
+; ☆誠
+setname 1
+settext 1425
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_2772
+settext 1426
+bwait
+
+; キャラ：伊藤誠・真顔
+; キャラ：加藤乙女・恥じらい
+setchr 2,ch00_07,1,3,0,10,ch05_08,2,0,0,10
+
+
+; ☆誠
+setname 1
+settext 1427
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2776
+settext 1428
+bwait
+
+; キャラ：伊藤誠・通常
+; キャラ：加藤乙女・通常
+setchr 2,ch00_00,1,3,0,10,ch05_00,2,0,0,10
+
+
+; ☆誠
+setname 1
+settext 1429
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2780
+settext 1430
+bwait
+
+; キャラ　乙女　消し
+delchr 1,2,10
+
+;ID1:誠,ID2:刹那,ID3:光
+
+; キャラ移動：
+movchr 1,3,0,30
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,2,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2785
+settext 1431
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2787
+settext 1432
+bwait
+
+; キャラ：清浦刹那・驚き
+setchr 1,ch04_05,2,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2789
+settext 1433
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1434
+bwait
+
+; キャラ：清浦刹那・通常,黒田光・真顔
+setchr 2,ch04_00,2,4,0,10,ch06_07,3,0,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2793
+settext 1435
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1436
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,2,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2797
+settext 1437
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1438
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,3,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_2801
+settext 1439
+bwait
+
+; フラグ　刹那と光を見つけた
+var fl561 = 1
+
+; 以下分岐
+
+; フラグ　世界と言葉を見つけた
+; フラグ　心と可憐を見つけた
+; がある
+
+; 分岐０１　ある
+; 分岐０２　ない
+if fl560 = 0
+	jump ev_pr000_64
+endif
+
+if fl559 = 0
+	jump ev_pr000_64
+endif
+
+; ●分岐０１　ある
+*ev_pr000_63
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1441
+bwait
+
+
+; ☆光
+setname 7
+playvoice pr_2818
+settext 1442
+bwait
+
+; ☆誠
+setname 1
+settext 1443
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,2,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2822
+settext 1444
+bwait
+
+; ☆誠
+setname 1
+settext 1445
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_2826
+settext 1446
+bwait
+
+playse se015
+
+wait 30
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,1,0,0,30
+
+; ☆愛
+setname 9
+playvoice pr_2830
+settext 1447
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; Ｉｎｔｒｏ０２０へジャンプ
+jump ev_pr000_68
+
+; ●分岐０２　ない
+*ev_pr000_64
+
+;ID1:誠,ID2:刹那,ID3:光
+
+; ☆誠
+setname 1
+settext 1449
+bwait
+
+; ☆光
+setname 7
+playvoice pr_2839
+settext 1450
+bwait
+
+; SE 歩く
+
+wait 30
+
+; キャラ　光　消え
+; キャラ　刹那　消え
+delchr 2,2,10,3,10
+
+;ID1:誠,ID2:乙女
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; キャラ移動
+movchr 1,1,1,30
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2845
+settext 1451
+bwait
+
+; ☆誠
+setname 1
+settext 1452
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2849
+settext 1453
+bwait
+
+; ☆誠
+setname 1
+settext 1454
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,2,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2853
+settext 1455
+bwait
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,1,0,10
+
+; ☆誠
+setname 1
+settext 1456
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2857
+settext 1457
+bwait
+
+playse se015
+
+wait 30
+
+; キャラ消去
+delchr 2,1,30,2,30
+
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,1,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2861
+settext 1458
+bwait
+
+; 地形選択へジャンプ
+jump ev_pr000_400
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１７
+; 内容：世界・言葉と漂着後、全員
+
+*ev_pr000_65
+
+; 音声停止
+stopsound
+
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+playbgm bgm06
+
+
+; 背景：コテージ
+setbg bg03,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+
+;ID1:誠
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1501
+bwait
+
+settext 1502
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+settext 1503
+bwait
+
+;ID1:誠,ID2:愛
+
+; キャラ　愛
+; キャラ：山県愛・困り
+setchr 1,ch08_06,2,3,0,10
+
+; ☆愛
+setname 9
+playvoice pr_2885
+settext 1504
+bwait
+
+;ID1:誠,ID2:愛,ID3:乙女
+
+; キャラ　乙女
+; キャラ：加藤乙女・困り
+setchr 1,ch05_06,3,4,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2889
+settext 1505
+bwait
+
+; キャラ　愛　消し
+delchr 1,2,10
+
+;ID1:誠,ID2:心,ID3:乙女
+
+; キャラ　心
+; キャラ：桂心・困り
+setchr 1,ch03_06,2,3,0,10
+
+; ☆心
+setname 4
+playvoice pr_2894
+settext 1506
+bwait
+
+; キャラ　乙女　消し
+delchr 1,3,10
+
+;ID1:誠,ID2:心,ID3:光
+
+; キャラ　光
+; キャラ：黒田光・困り
+setchr 1,ch06_06,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_2899
+settext 1507
+bwait
+
+; キャラ　心　消し
+delchr 1,2,10
+
+;ID1:誠,ID2:刹那,ID3:光
+
+; キャラ　刹那
+; キャラ：清浦刹那・困り
+setchr 1,ch04_06,2,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_2904
+settext 1508
+bwait
+
+; キャラ　光　消し
+; キャラ　刹那　消し
+delchr 2,2,10,3,10
+
+; ☆誠
+setname 1
+settext 1509
+bwait
+
+settext 1510
+bwait
+
+;ID1:誠,ID2:言葉,ID3:世界
+
+
+; キャラ：桂言葉・困り
+; キャラ：西園寺世界・困り
+setchr 2,ch02_06,2,4,0,10,ch01_06,3,3,0,10
+
+; 音声停止
+stopsound
+
+
+; ☆言葉
+setname 3
+playvoice pr_2915
+settext 1511
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_2917
+settext 1512
+bwait
+
+; キャラ：桂言葉・真顔
+setchr 1,ch02_07,2,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_2919
+settext 1513
+bwait
+
+; キャラ：西園寺世界・真顔
+setchr 1,ch01_07,3,3,0,10
+
+; ☆世界
+setname 2
+playvoice pr_2921
+settext 1514
+bwait
+
+playbgm bgm04
+
+
+; キャラ　世界　消し
+delchr 1,3,10
+
+;ID1:誠,ID2:言葉,ID3:乙女
+
+; キャラ　乙女
+; キャラ：伊藤誠・通常,加藤乙女・真顔
+setchr 2,ch00_00,1,0,0,10,ch05_07,3,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2926
+settext 1515
+bwait
+
+setchr 1,ch02_06,2,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_2928
+settext 1516
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2930
+settext 1517
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1518
+bwait
+
+; キャラ：加藤乙女・困り
+setchr 1,ch05_06,3,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2934
+settext 1519
+bwait
+
+; キャラ　言葉　消し
+delchr 1,2,10
+
+; キャラ　世界
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,2,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_2939
+settext 1520
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_2941
+settext 1521
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,2,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_2943
+settext 1522
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,3,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_2945
+settext 1523
+bwait
+
+; キャラ　乙女　消し
+delchr 1,3,10
+
+; キャラ　言葉
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,3,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_2950
+settext 1524
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1525
+bwait
+
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,2,4,0,10
+
+
+; ☆世界
+setname 2
+playvoice pr_2954
+settext 1526
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_2956
+settext 1527
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1528
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_2960
+settext 1529
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+
+; ☆誠
+setname 1
+settext 1530
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,3,3,0,10
+
+
+; ☆言葉
+setname 3
+playvoice pr_2964
+settext 1531
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_2966
+settext 1532
+bwait
+
+
+; ☆誠
+setname 1
+settext 1533
+bwait
+
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,0,0,10
+
+settext 1534
+bwait
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,2,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_2972
+settext 1535
+bwait
+
+; ☆誠
+setname 1
+settext 1536
+bwait
+
+; キャラ：桂言葉・笑い
+setchr 1,ch02_01,3,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_2976
+settext 1537
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; ジャンプ
+jump ev_pr000_69
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１８
+; 内容：心・可憐と漂着後、全員合流
+
+*ev_pr000_66
+
+; 音声停止
+stopsound
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+playbgm bgm06
+
+
+; 背景：コテージ
+setbg bg03,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1551
+bwait
+
+settext 1552
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+settext 1553
+bwait
+
+; キャラ消去
+delchr 1,1,10
+
+
+;ID1:世界,ID2:言葉
+
+; キャラ：西園寺世界・困り
+; キャラ：桂言葉・困り
+setchr 2,ch01_06,1,1,0,10,ch02_06,2,2,0,10
+
+; ☆世界
+setname 2
+playvoice pr_2995
+settext 1554
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_2999
+settext 1555
+bwait
+
+; キャラ　世界　消し
+delchr 1,1,10
+
+;ID1:乙女,ID2:言葉
+
+; キャラ　乙女
+; キャラ：加藤乙女・困り
+setchr 1,ch05_06,1,1,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3004
+settext 1556
+bwait
+
+; キャラ　言葉　消し
+delchr 1,2,10
+
+;ID1:乙女,ID2:愛
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,2,2,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3009
+settext 1557
+bwait
+
+; キャラ　乙女　消し
+delchr 1,1,10
+
+;ID1:刹那,ID2:愛
+
+; キャラ：清浦刹那・困り
+setchr 1,ch04_06,1,1,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3014
+settext 1558
+bwait
+
+; キャラ　刹那　消し
+; キャラ　愛　消し
+delchr 2,1,20,2,20
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1559
+bwait
+
+settext 1560
+bwait
+
+; キャラ消去
+delchr 1,1,10
+
+;ID1:心,ID2:誠
+
+; キャラ：桂心・困り
+setchr 1,ch03_06,1,1,0,10
+
+; ☆心
+setname 4
+playvoice pr_3025
+settext 1561
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,2,2,0,10
+
+; ☆誠
+setname 1
+settext 1562
+bwait
+
+; ☆心
+setname 4
+playvoice pr_3029
+settext 1563
+bwait
+
+; ☆心
+setname 4
+playvoice pr_3031
+settext 1564
+bwait
+
+; キャラ：桂心・真顔
+setchr 1,ch03_07,1,1,0,10
+
+
+; ☆心
+setname 4
+playvoice pr_3033
+settext 1565
+bwait
+
+delchr 1,2,10
+
+;ID1:心,ID2:世界
+
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,2,2,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3037
+settext 1566
+bwait
+
+; キャラ：桂心・困り
+setchr 1,ch03_06,1,1,0,10
+
+
+; ☆心
+setname 4
+playvoice pr_3039
+settext 1567
+bwait
+
+; キャラ　世界　消し
+delchr 1,2,10
+
+;ID1:心,ID2:刹那
+
+; キャラ：清浦刹那・困り
+setchr 1,ch04_06,2,2,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3044
+settext 1568
+bwait
+
+; キャラ：桂心・悲しい
+setchr 1,ch03_03,1,1,0,10
+
+; ☆心
+setname 4
+playvoice pr_3046
+settext 1569
+bwait
+
+; キャラ　刹那　消し
+delchr 1,2,10
+
+;ID1:心,ID2:愛
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,2,2,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3051
+settext 1570
+bwait
+
+; ☆心
+setname 4
+playvoice pr_3053
+settext 1571
+bwait
+
+; キャラ　愛　消し
+delchr 1,2,10
+
+;ID1:心,ID2:言葉
+
+; キャラ：桂言葉・困り
+setchr 1,ch02_06,2,2,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3058
+settext 1572
+bwait
+
+; ☆心
+setname 4
+playvoice pr_3060
+settext 1573
+bwait
+
+; キャラ　言葉　消し
+delchr 1,2,10
+
+;ID1:心,ID2:可憐
+
+; 音声停止
+stopsound
+
+; キャラ：加藤可憐・通常
+setchr 1,ch07_00,2,2,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_3065
+settext 1574
+bwait
+
+; キャラ：桂心・驚き
+setchr 1,ch03_05,1,1,0,10
+
+; ☆心
+setname 4
+playvoice pr_3067
+settext 1575
+bwait
+
+; キャラ：加藤可憐・真顔
+setchr 1,ch07_07,2,2,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_3069
+settext 1576
+bwait
+
+; ☆心
+setname 4
+playvoice pr_3071
+settext 1577
+bwait
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,2,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_3073
+settext 1578
+bwait
+
+; キャラ　可憐　消し
+delchr 1,2,10
+
+;ID1:心,ID2:言葉
+
+; キャラ:桂心・通常,桂言葉・通常
+setchr 2,ch03_00,1,1,0,10,ch02_00,2,2,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3078
+settext 1579
+bwait
+
+delchr 1,1,10
+
+;ID1:誠,ID2:言葉
+
+playbgm bgm04
+
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,1,0,10
+
+; ☆誠
+setname 1
+settext 1580
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,2,2,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3082
+settext 1581
+bwait
+
+; ☆誠
+setname 1
+settext 1582
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_3086
+settext 1583
+bwait
+
+; ☆誠
+setname 1
+settext 1584
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,1,0,10
+
+settext 1585
+bwait
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,2,2,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3092
+settext 1586
+bwait
+
+; ☆誠
+setname 1
+settext 1587
+bwait
+
+
+; キャラ消去
+delchr 1,2,10
+
+;ID1:誠,ID2:心
+
+; キャラ：桂心・笑い
+setchr 1,ch03_01,2,2,0,10
+
+; ☆心
+setname 4
+playvoice pr_3096
+settext 1588
+bwait
+
+
+; キャラ消去
+delchr 1,2,10
+
+;ID1:誠,ID2:可憐
+
+; キャラ：加藤可憐・笑い
+setchr 1,ch07_01,2,2,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_3101
+settext 1589
+bwait
+
+; ☆誠
+setname 1
+settext 1590
+bwait
+
+; ☆可憐
+setname 8
+playvoice pr_3105
+settext 1591
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; ジャンプ
+jump ev_pr000_69
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション１９
+; 内容：刹那・光と漂着後、全員合流
+
+*ev_pr000_67
+
+; 音声停止
+stopsound
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; 時間待ち
+wait 30
+
+playbgm bgm06
+
+
+; 背景：コテージ
+setbg bg03,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1601
+bwait
+
+settext 1602
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+settext 1603
+bwait
+
+;ID1:誠,ID2:可憐,ID3:乙女
+
+; キャラ：加藤可憐・困り
+; キャラ：加藤乙女・困り
+setchr 2,ch07_06,2,3,0,10,ch05_06,3,4,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_3122
+settext 1604
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_3126
+settext 1605
+bwait
+
+; キャラ　乙女　消し
+; キャラ　可憐　消し
+delchr 2,2,10,3,10
+
+;ID1:誠,ID2:心,ID3:愛
+
+; キャラ：桂心・泣き
+; キャラ：山県愛・困り
+setchr 2,ch03_04,2,3,0,10,ch08_06,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_3131
+settext 1606
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_3136
+settext 1607
+bwait
+
+; キャラ　心　消し
+; キャラ　愛　消し
+delchr 2,2,10,3,10
+
+;ID1:誠,ID2:世界,ID3:言葉
+
+; キャラ：桂言葉・困り
+; キャラ：西園寺世界・困り
+setchr 2,ch01_06,2,3,0,10,ch02_06,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3141
+settext 1608
+bwait
+
+; ☆言葉
+setname 3
+playvoice pr_3146
+settext 1609
+bwait
+
+; キャラ　世界　消し
+; キャラ　言葉　消し
+delchr 2,2,10,3,10
+
+; ☆誠
+setname 1
+settext 1610
+bwait
+
+settext 1611
+bwait
+
+settext 1612
+bwait
+
+
+; 音声停止
+stopsound
+
+; ID:1誠, ID2:光,ID3:刹那
+
+; ☆光
+setname 7
+playvoice pr_3161
+settext 1613
+bwait
+
+
+; キャラ移動
+movchr 1,1,3,20
+
+; キャラ：黒田光・通常,清浦刹那・通常
+setchr 2,ch06_00,2,0,0,10,ch04_00,3,4,0,10
+
+; キャラ：伊藤誠・驚き
+;setchr 1,ch00_05,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1614
+bwait
+
+; ☆光
+setname 7
+playvoice pr_3165
+settext 1615
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3169
+settext 1616
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3171
+settext 1617
+bwait
+
+; キャラ：伊藤誠・真顔
+;setchr 1,ch00_07,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3173
+settext 1618
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3175
+settext 1619
+bwait
+
+; キャラ　光　消し
+delchr 1,2,10
+
+;ID2:世界,ID3:刹那
+
+playbgm bgm06
+
+
+; キャラ：西園寺世界・困り
+setchr 1,ch01_06,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3180
+settext 1620
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3182
+settext 1621
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_3184
+settext 1622
+bwait
+
+; キャラ：清浦刹那・真顔
+setchr 1,ch04_07,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3186
+settext 1623
+bwait
+
+; キャラ：西園寺世界・怒り
+setchr 1,ch01_02,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3188
+settext 1624
+bwait
+
+
+; キャラ：清浦刹那・困り
+setchr 1,ch04_06,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3190
+settext 1625
+bwait
+
+; ☆誠
+setname 1
+settext 1626
+bwait
+
+; キャラ：西園寺世界・真顔
+setchr 1,ch01_07,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3194
+settext 1627
+bwait
+
+;ID1:誠,ID2:世界,ID3:刹那
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1628
+bwait
+
+; キャラ：清浦刹那・通常
+setchr 1,ch04_00,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3198
+settext 1629
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1630
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3202
+settext 1631
+bwait
+
+; ☆誠
+setname 1
+settext 1632
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3206
+settext 1633
+bwait
+
+; キャラ　世界　消し
+delchr 1,2,10
+
+;ID1:誠,ID2:愛,ID3:刹那
+
+; キャラ：山県愛・驚き
+setchr 1,ch08_05,2,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3211
+settext 1634
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3213
+settext 1635
+bwait
+
+; キャラ：山県愛・通常
+setchr 1,ch08_00,2,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3215
+settext 1636
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3217
+settext 1637
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_3219
+settext 1638
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3221
+settext 1639
+bwait
+
+
+;ID1:誠,ID2:乙女,ID3:刹那
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,0,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3226
+settext 1640
+bwait
+
+; 音声停止
+stopsound
+
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1641
+bwait
+
+; ☆刹那
+setname 5
+playvoice pr_3230
+settext 1642
+bwait
+
+; キャラ　乙女　消し
+delchr 1,2,10
+
+playbgm bgm04
+
+
+;ID1:誠,ID2:光,ID3:刹那
+
+; キャラ：黒田光・特殊１（勝ち誇り）
+setchr 1,ch06_09,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_3235
+settext 1643
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1644
+bwait
+
+; キャラ：黒田光・真顔
+setchr 1,ch06_07,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_3239
+settext 1645
+bwait
+
+; ☆誠
+setname 1
+settext 1646
+bwait
+
+; キャラ：黒田光・通常
+setchr 1,ch06_00,2,0,0,10
+
+; ☆光
+setname 7
+playvoice pr_3243
+settext 1647
+bwait
+
+; ☆誠
+setname 1
+settext 1648
+bwait
+
+; キャラ　光　消し
+delchr 1,2,10
+
+;ID1:誠,ID2:世界,ID3:刹那
+
+; キャラ　世界
+; キャラ：西園寺世界・通常
+setchr 1,ch01_00,2,0,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3250
+settext 1649
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+
+; ☆誠
+setname 1
+settext 1650
+bwait
+
+; ☆世界
+setname 2
+playvoice pr_3254
+settext 1651
+bwait
+
+; ☆誠
+setname 1
+settext 1652
+bwait
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3258
+settext 1653
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1654
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+; ジャンプ
+jump ev_pr000_69
+
+; ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+; セクション２０
+; 内容：乙女・愛と漂着後、全員合流
+
+*ev_pr000_68
+
+; 音声停止
+stopsound
+
+; 名前欄消去
+delname
+
+; テキストクリア
+textclear
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,wipe,1,30
+
+playbgm bgm06
+
+; 時間待ち
+wait 30
+
+; 背景：コテージ
+setbg bg03,fade,1,30
+
+; テキストウインドウ表示
+texton
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1701
+bwait
+
+settext 1702
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+
+settext 1703
+bwait
+
+; キャラ消去
+delchr 1,1,10
+
+;ID1:心,ID2:可憐
+
+; キャラ：加藤可憐・通常
+setchr 2,ch07_00,2,2,0,10,ch03_00,1,1,0,10
+
+; ☆可憐
+setname 8
+playvoice pr_3283
+settext 1704
+bwait
+
+; ☆心
+setname 4
+playvoice pr_3287
+settext 1705
+bwait
+
+;ID1:心,ID2:言葉
+
+; キャラ：桂言葉・通常
+setchr 1,ch02_00,2,2,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3292
+settext 1706
+bwait
+
+;ID1:心,ID2:言葉,ID3:世界
+
+; キャラ移動
+movchr 2,1,3,20,2,0,20
+
+; キャラ：西園寺世界・笑い
+setchr 1,ch01_01,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3297
+settext 1707
+bwait
+
+;ID1:刹那,ID2:言葉,ID3:世界
+
+; キャラ：清浦刹那・笑い
+setchr 1,ch04_01,1,3,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3302
+settext 1708
+bwait
+
+; キャラ　世界　消し
+
+;ID1:刹那,ID2:言葉,ID3:光
+
+; キャラ：黒田光・笑い
+setchr 1,ch06_01,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_3307
+settext 1709
+bwait
+
+; キャラ　刹那　消し
+; キャラ　光　消し
+
+; キャラ消去
+delchr 3,1,10,2,10,3,10
+
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1710
+bwait
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,0,0,10
+
+settext 1711
+bwait
+
+settext 1712
+bwait
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+settext 1713
+bwait
+
+settext 1714
+bwait
+
+; キャラ移動
+movchr 1,1,3,10
+
+;ID2:愛
+
+; キャラ：山県愛・真顔
+setchr 1,ch08_07,2,6,0,10
+
+; キャラ移動
+movchr 1,2,0,20
+
+wait 30
+
+; 音声停止
+stopsound
+
+
+; ☆愛
+setname 9
+playvoice pr_3324
+settext 1715
+bwait
+
+; 画面ゆれ
+shake 8,8,15
+
+; キャラ：伊藤誠・驚き
+setchr 1,ch00_05,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1716
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_3328
+settext 1717
+bwait
+
+;ID1:誠,ID2:愛,ID3:光
+
+; キャラ：黒田光・笑い
+setchr 1,ch06_01,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_3332
+settext 1718
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_3334
+settext 1719
+bwait
+
+; キャラ：黒田光・驚き
+setchr 1,ch06_05,3,4,0,10
+
+; ☆光
+setname 7
+playvoice pr_3336
+settext 1720
+bwait
+
+; キャラ：山県愛・怒り
+setchr 1,ch08_02,2,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3340
+settext 1721
+bwait
+
+; キャラ消去
+delchr 1,3,10
+
+playbgm bgm06
+
+
+;ID1:誠,ID2:愛,ID3:刹那
+
+; キャラ：清浦刹那・驚き
+setchr 1,ch04_05,3,4,0,10
+
+; ☆刹那
+setname 5
+playvoice pr_3343
+settext 1722
+bwait
+
+; キャラ：山県愛・通常,伊藤誠・困り
+setchr 2,ch00_06,1,3,0,10,ch08_00,2,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3345
+settext 1723
+bwait
+
+; キャラ　刹那　消え
+
+;ID1:誠,ID2:愛,ID3:世界
+
+; キャラ：西園寺世界・困り
+setchr 1,ch01_06,3,4,0,10
+
+; ☆世界
+setname 2
+playvoice pr_3350
+settext 1724
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_3352
+settext 1725
+bwait
+
+; キャラ　世界　消え
+
+;ID1:誠,ID2:愛,ID3:心
+
+; キャラ：桂心・通常
+setchr 1,ch03_00,3,4,0,10
+
+; ☆心
+setname 4
+playvoice pr_3357
+settext 1726
+bwait
+
+; キャラ：山県愛・困り
+setchr 1,ch08_06,2,0,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3359
+settext 1727
+bwait
+
+; キャラ：伊藤誠・真顔
+setchr 1,ch00_07,1,3,0,10
+
+; ☆誠
+setname 1
+settext 1728
+bwait
+
+wait 30
+
+; キャラ移動
+movchr 2,1,0,20,2,3,20
+
+; ☆誠
+setname 1
+settext 1729
+bwait
+
+; キャラ：山県愛・驚き
+setchr 1,ch08_05,2,3,0,10
+
+; ☆愛
+setname 9
+playvoice pr_3365
+settext 1730
+bwait
+
+; ☆誠
+setname 1
+settext 1731
+bwait
+
+; ☆愛
+setname 9
+playvoice pr_3369
+settext 1732
+bwait
+
+; ☆誠
+setname 1
+settext 1733
+bwait
+
+;ID1:誠,ID2:愛,ID3:言葉
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3376
+settext 1734
+bwait
+
+; キャラ：伊藤誠・悲しみ
+setchr 1,ch00_03,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1735
+bwait
+
+; キャラ：桂言葉・通常, 山県愛・通常
+setchr 2,ch02_00,3,4,0,10,ch08_00,2,3,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3380
+settext 1736
+bwait
+
+
+; キャラ：伊藤誠・困り
+setchr 1,ch00_06,1,0,0,10
+
+; ☆誠
+setname 1
+settext 1737
+bwait
+
+; キャラ　愛　消え
+
+;ID1:誠,ID2:乙女,ID3:言葉
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3387
+settext 1738
+bwait
+
+
+; 音声停止
+stopsound
+
+
+; ☆誠
+setname 1
+settext 1739
+bwait
+
+playbgm bgm04
+
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3391
+settext 1740
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_3393
+settext 1741
+bwait
+
+; キャラ：加藤乙女・真顔
+setchr 1,ch05_07,2,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3395
+settext 1742
+bwait
+
+; キャラ：加藤乙女・通常
+setchr 1,ch05_00,2,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3397
+settext 1743
+bwait
+
+; キャラ：桂言葉・困り
+setchr 1,ch02_06,3,4,0,10
+
+
+; ☆言葉
+setname 3
+playvoice pr_3399
+settext 1744
+bwait
+
+; キャラ：加藤乙女・真顔
+setchr 1,ch05_07,2,3,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3401
+settext 1745
+bwait
+
+; キャラ：桂言葉・驚き
+setchr 1,ch02_05,3,4,0,10
+
+; ☆言葉
+setname 3
+playvoice pr_3403
+settext 1746
+bwait
+
+; SE 歩く
+
+; キャラ　言葉　消え
+delchr 1,3,30
+
+wait 30
+
+;ID1:誠,ID2:乙女
+
+; キャラ移動
+movchr 2,1,2,30,2,1,30
+
+; キャラ：伊藤誠・通常
+setchr 1,ch00_00,1,2,0,10
+
+; ☆誠
+setname 1
+settext 1747
+bwait
+
+; キャラ：加藤乙女・笑い
+setchr 1,ch05_01,2,1,0,10
+
+; ☆乙女
+setname 6
+playvoice pr_3409
+settext 1748
+bwait
+
+; キャラ：伊藤誠・笑い
+setchr 1,ch00_01,1,2,0,10
+
+; ☆誠
+setname 1
+settext 1749
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_3413
+settext 1750
+bwait
+
+; ☆誠
+setname 1
+settext 1751
+bwait
+
+; ☆乙女
+setname 6
+playvoice pr_3417
+settext 1752
+bwait
+
+; キャラ消去
+delchr 3,1,10,2,10
+
+; 合流
+*ev_pr000_69
+
+; ここから終了処理＊＊＊＊＊＊＊＊＊＊＊
+
+; 名前欄消去
+delname
+
+; テキストウインドウ消去
+textoff
+
+; 背景：ブラック
+setbg bg000,fade,1,30
+
+; ★パラメータ変動
+
+; 既読フラグ
+var fl445 = 1
+
+; フリーバトルアンロック
+var sf200 = 1
+
+; BGM停止
+stopsound
+
+; イベント終了
+end
+
+; 地形選択肢表示＊＊＊＊＊＊＊＊＊＊＊
+
+; fl558	乙女と愛を見つけた
+; fl559	心と可憐を見つけた
+; fl560	世界と言葉を見つけた
+; fl561	刹那と光を見つけた
+
+; ●世界・言葉ルート
+*ev_pr000_100
+
+; →崖：刹那・光（ev_pr000_29）
+; →海岸：心・可憐（ev_pr000_32）
+; →コテージ：乙女・愛（ev_pr000_35）
+
+if fl561 = 1
+	jump ev_pr000_101
+endif
+
+if fl559 = 1
+	jump ev_pr000_102
+endif
+
+if fl558 = 1
+	jump ev_pr000_103
+endif
+
+; 地形選択：崖/海岸/コテージ
+selection 3,1801,ev_pr000_29,1802,ev_pr000_32,1803,ev_pr000_35
+
+; 崖探索済み
+*ev_pr000_101
+
+if fl559 = 1
+	jump ev_pr000_104
+endif
+
+if fl558 = 1
+	jump ev_pr000_105
+endif
+
+; 地形選択：海岸/コテージ
+selection 2,1805,ev_pr000_32,1806,ev_pr000_35
+
+; 海岸探索済み
+*ev_pr000_102
+
+if fl558 = 1
+	jump ev_pr000_106
+endif
+
+; 地形選択：崖/コテージ
+selection 2,1808,ev_pr000_29,1809,ev_pr000_35
+
+; コテージ探索済み
+*ev_pr000_103
+
+; 地形選択：崖/海岸
+selection 2,1811,ev_pr000_29,1812,ev_pr000_32
+
+; 崖/海岸探索済み（コテージへ）
+*ev_pr000_104
+
+jump ev_pr000_35
+
+; 崖/コテージ探索済み（海岸へ）
+*ev_pr000_105
+
+jump ev_pr000_32
+
+; 海岸/コテージ探索済み（崖へ）
+*ev_pr000_106
+
+jump ev_pr000_29
+
+; ●心・可憐ルート
+*ev_pr000_200
+
+; →崖：世界・言葉（ev_pr000_38）
+; →海岸：乙女・愛（ev_pr000_44）
+; →コテージ：刹那・光（ev_pr000_41）
+
+if fl560 = 1
+	jump ev_pr000_201
+endif
+
+if fl558 = 1
+	jump ev_pr000_202
+endif
+
+if fl561 = 1
+	jump ev_pr000_203
+endif
+
+; 地形選択：崖/海岸/コテージ
+selection 3,1801,ev_pr000_38,1802,ev_pr000_44,1803,ev_pr000_41
+
+; 崖探索済み
+*ev_pr000_201
+
+if fl558 = 1
+	jump ev_pr000_204
+endif
+
+if fl561 = 1
+	jump ev_pr000_205
+endif
+
+; 地形選択：海岸/コテージ
+selection 2,1805,ev_pr000_44,1806,ev_pr000_41
+
+; 海岸探索済み
+*ev_pr000_202
+
+if fl561 = 1
+	jump ev_pr000_206
+endif
+
+; 地形選択：崖/コテージ
+selection 2,1808,ev_pr000_38,1809,ev_pr000_41
+
+; コテージ探索済み
+*ev_pr000_203
+
+; 地形選択：崖/海岸
+selection 2,1811,ev_pr000_38,1812,ev_pr000_44
+
+; 崖/海岸探索済み（コテージへ）
+*ev_pr000_204
+
+jump ev_pr000_41
+
+; 崖/コテージ探索済み（海岸へ）
+*ev_pr000_205
+
+jump ev_pr000_44
+
+; 海岸/コテージ探索済み（崖へ）
+*ev_pr000_206
+
+jump ev_pr000_38
+
+; ●刹那・光ルート
+*ev_pr000_300
+
+; →崖：乙女・愛（ev_pr000_50）
+; →海岸：心・可憐（ev_pr000_47）
+; →コテージ：世界・言葉（ev_pr000_53）
+
+if fl558 = 1
+	jump ev_pr000_301
+endif
+
+if fl559 = 1
+	jump ev_pr000_302
+endif
+
+if fl560 = 1
+	jump ev_pr000_303
+endif
+
+; 地形選択：崖/海岸/コテージ
+selection 3,1801,ev_pr000_50,1802,ev_pr000_47,1803,ev_pr000_53
+
+; 崖探索済み
+*ev_pr000_301
+
+if fl559 = 1
+	jump ev_pr000_304
+endif
+
+if fl560 = 1
+	jump ev_pr000_305
+endif
+
+; 地形選択：海岸/コテージ
+selection 2,1805,ev_pr000_47,1806,ev_pr000_53
+
+; 海岸探索済み
+*ev_pr000_302
+
+if fl560 = 1
+	jump ev_pr000_306
+endif
+
+; 地形選択：崖/コテージ
+selection 2,1808,ev_pr000_50,1809,ev_pr000_53
+
+; コテージ探索済み
+*ev_pr000_303
+
+; 地形選択：崖/海岸
+selection 2,1811,ev_pr000_50,1812,ev_pr000_47
+
+; 崖/海岸探索済み（コテージへ）
+*ev_pr000_304
+
+jump ev_pr000_53
+
+; 崖/コテージ探索済み（海岸へ）
+*ev_pr000_305
+
+jump ev_pr000_47
+
+; 海岸/コテージ探索済み（崖へ）
+*ev_pr000_306
+
+jump ev_pr000_50
+
+; ●乙女・愛ルート
+*ev_pr000_400
+
+; →崖：世界・言葉（ev_pr000_56）
+; →海岸：刹那・光（ev_pr000_62）
+; →コテージ：心・可憐（ev_pr000_59）
+
+if fl560 = 1
+	jump ev_pr000_401
+endif
+
+if fl561 = 1
+	jump ev_pr000_402
+endif
+
+if fl559 = 1
+	jump ev_pr000_403
+endif
+
+; 地形選択：崖/海岸/コテージ
+selection 3,1801,ev_pr000_56,1802,ev_pr000_62,1803,ev_pr000_59
+
+; 崖探索済み
+*ev_pr000_401
+
+if fl561 = 1
+	jump ev_pr000_404
+endif
+
+if fl559 = 1
+	jump ev_pr000_405
+endif
+
+; 地形選択：海岸/コテージ
+selection 2,1805,ev_pr000_62,1806,ev_pr000_59
+
+; 海岸探索済み
+*ev_pr000_402
+
+if fl559 = 1
+	jump ev_pr000_406
+endif
+
+; 地形選択：崖/コテージ
+selection 2,1808,ev_pr000_56,1809,ev_pr000_59
+
+; コテージ探索済み
+*ev_pr000_403
+
+; 地形選択：崖/海岸
+selection 2,1811,ev_pr000_56,1812,ev_pr000_62
+
+; 崖/海岸探索済み（コテージへ）
+*ev_pr000_404
+
+jump ev_pr000_59
+
+; 崖/コテージ探索済み（海岸へ）
+*ev_pr000_405
+
+jump ev_pr000_62
+
+; 海岸/コテージ探索済み（崖へ）
+*ev_pr000_406
+
+jump ev_pr000_56
+
+; 地形選択肢表示ここまで＊＊＊＊＊＊＊
