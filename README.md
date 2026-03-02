@@ -77,3 +77,6 @@ If you are unsure where to help, feel free to open an issue or discussion
 
 - @nickelizoj  
   Extensive help with smaller tasks and testing.
+
+- @serekkb
+  General idea.
