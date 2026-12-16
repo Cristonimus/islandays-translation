@@ -1,0 +1,502 @@
+# Voice cues in CueSheet_VOICE.acb that no script plays. Transcripts are machine-made (Whisper large-v3) and need checking by ear.
+# kind: UNUSED-TEXT = text exists in script_j but is not wired (mostly lines marked 不使用); VOICE-ONLY = no matching text anywhere; ALT-TAKE = duplicates/alternate take of a line that is used; BROKEN-REF = a script calls a wrong cue name and this is the right one; BATTLE/MORNING/FOOD = bp_/cl_/fd_ sets
+cue	kind	between (prev used .. next used, file:text line)	best matching script line	transcript
+ai_0014	VOICE-ONLY	00Common/ev_al005.txt:20 .. 00Common/ev_al005.txt:24		まこと?
+ai_0063	ALT-TAKE	00Common/ev_al001.txt:37 .. 00Common/ev_al003.txt:40	00Common/ev_al001.txt:37 「誠は、桂さんのこと……」	まことは…ココロちゃんのこと…
+ai_0095	ALT-TAKE	00Common/ev_al005.txt:37 .. 00Common/ev_al005.txt:40	00Common/ev_al005.txt:37 「誠は、黒田さんのこと……」	まことは、カレンさんのこと。
+ai_0541	ALT-TAKE	08AI/ev_ai006.txt:158 .. 08AI/ev_ai006.txt:170	08AI/ev_ai006.txt:160 「お姉ーっ！　山県さーんっ！　どこにいるですかーっ」	おねー!山形さーん!どこにいるですかー!?
+ai_3288	UNUSED-TEXT	08AI/ev_ai003.txt:4 .. 08AI/ev_ai003.txt:9	08AI/ev_ai003.txt:6 ※不使用「じゃあ……」	じゃあ……
+ai_3653	UNUSED-TEXT	08AI/ev_ai003.txt:133 .. 08AI/ev_ai003.txt:145	08AI/ev_ai003.txt:139 ※不使用「じゃあ……心ちゃんのことなんて、何とも思ってないよね？」	じゃあ、ココロちゃんのことなんて、なんとも思ってないよね?
+ai_3693	ALT-TAKE	08AI/ev_ai003.txt:157 .. 08AI/ev_ai003.txt:170	08AI/ev_ai003.txt:133 「じゃあ……桂さんのことなんて、何とも思ってないよね？」	じゃあ、カレンさんのことなんて何とも思ってないよね?
+al_0135	VOICE-ONLY	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1		いつもなら寝てる時間だもん眠いよまことくんと二人でいられる時間を作るためだもん我慢がわ
+al_0139	VOICE-ONLY	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1		うわー!まことく遅いよー!はぁー!て、てぇー!
+al_0154	VOICE-ONLY	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1		こんなちっちゃい子に、渡さないんだから!
+al_0156	VOICE-ONLY	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1		イヤーーーーー
+al_0164	VOICE-ONLY	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1		まことは来ないよ。もう分かるでしょ?
+al_0166	VOICE-ONLY	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1		お姉ちゃん…
+al_0175	ALT-TAKE	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1	00Common/ev_al001.txt:10 「桂さんさえ居なければ、私にだって……」	こんな子さえいなければ、私にだって…
+al_0177	VOICE-ONLY	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1		この人…まことくんのこと…
+al_0186	ALT-TAKE	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1	00Common/ev_al001.txt:13 「誠をたぶらかしたりするから……」	マクト君をたぶらかしたりするから
+al_0188	ALT-TAKE	00Common/ev_al001.txt:14 .. 00Common/ev_al003.txt:1	00Common/ev_al001.txt:14 「それが、あなたの本性……」	それが……あなたの本性……
+al_0397	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		センパイ、早く来ないかなー?来たら、今日はあんなことやこんなことも!
+al_0401	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		もう、先輩遅い!罰として、今日はねーえ?
+al_0418	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		ごめんなさい。
+al_0420	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		おねえ、この人やばっ!はっ!
+al_0429	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		年下の子なんかに
+al_0431	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		おねえ!助けてー!
+al_0440	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		年下のくせに、でしゃばるから
+al_0442	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		この人、先輩と仲悪いはずじゃ。
+al_0451	VOICE-ONLY	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1		カレンさん……
+al_0453	ALT-TAKE	00Common/ev_al005.txt:14 .. 00Common/ev_al007.txt:1	00Common/ev_al007.txt:7 「山県さんのくせに……」	山縣さん…なの?
+al_0710	VOICE-ONLY	00Common/ev_al009.txt:16 .. 00Common/ev_al011.txt:6		あ、先輩、起きたんですね?
+al_0714	ALT-TAKE	00Common/ev_al009.txt:16 .. 00Common/ev_al011.txt:6	00Common/ev_al011.txt:8 「……誠くん。　夜に目を覚ましたりしませんでしたか？」	ねえ先輩、先輩は夜に目を覚ましたりしませんでした?
+al_0718	ALT-TAKE	00Common/ev_al009.txt:16 .. 00Common/ev_al011.txt:6	00Common/ev_al011.txt:10 「そうですよね……途中起きた人も、誠くんは熟睡してたっぽいって言ってたし……」	そうですよね 途中起きた人も先輩は熟睡してたっぽく見えたって言ってたし
+al_0722	ALT-TAKE	00Common/ev_al009.txt:16 .. 00Common/ev_al011.txt:6	00Common/ev_al011.txt:16 「それが、わかんないから、今みんなで捜してるの！」	それが わかんないからみんな心配で
+al_0726	ALT-TAKE	00Common/ev_al009.txt:16 .. 00Common/ev_al011.txt:6	00Common/ev_al009.txt:14 「朝起きたら、お姉ちゃんの姿がなくて……夜トイレで目が覚めた人も、みんな夜中にはお姉ちゃんはもういなかったって言ってて」	朝起きたら、ココロちゃんの姿がなくて、夜トイレで目が覚めた人も、みんな夜中にはココロちゃんはもういなかったって。
+al_0730	ALT-TAKE	00Common/ev_al009.txt:16 .. 00Common/ev_al011.txt:6	00Common/ev_al011.txt:16 「それが、わかんないから、今みんなで捜してるの！」	それがわかんないから、今みんなでココロちゃんを探してるの?
+al_0986	ALT-TAKE	00Common/ev_al013.txt:14 .. 00Common/ev_al015.txt:6	00Common/ev_al015.txt:16 「それが、わかんないから、今みんなで捜してるの！」	それがわかんないから今みんなで探してるの
+al_1054	VOICE-ONLY	00Common/ev_al013.txt:14 .. 00Common/ev_al015.txt:6		あ、伊藤、おはよう。
+al_1058	ALT-TAKE	00Common/ev_al013.txt:14 .. 00Common/ev_al015.txt:6	00Common/ev_al013.txt:8 「……あのさ、伊藤。　夜に目を覚ましたりしなかった？」	あのね、伊藤は夜に目を覚ましたりしなかった?
+al_1062	ALT-TAKE	00Common/ev_al013.txt:14 .. 00Common/ev_al015.txt:6	00Common/ev_al013.txt:10 「そうだよね……途中起きた子も、伊藤は熟睡してたっぽいって言ってたし……」	…途中で起きた子も、伊藤は熟睡してたっぽいって言ってたし…
+al_1066	ALT-TAKE	00Common/ev_al013.txt:14 .. 00Common/ev_al015.txt:6	00Common/ev_al015.txt:12 「それが……わかんないの」	それがよくわからないの
+al_1070	ALT-TAKE	00Common/ev_al013.txt:14 .. 00Common/ev_al015.txt:6	00Common/ev_al015.txt:14 「朝起きたら、山県さんの姿がなくて……夜トイレで目が覚めた子も、みんな夜中には山県さんはもういなかったって」	朝起きたら、カレンちゃんの姿がなくて。夜、トイレで目が覚めた子も、みんな夜中にはもういなかったって。
+al_1074	ALT-TAKE	00Common/ev_al013.txt:14 .. 00Common/ev_al015.txt:6	00Common/ev_al015.txt:16 「それが、わかんないから、今みんなで捜してるの！」	それがわかんないから今みんなで探してるの
+al_1984	VOICE-ONLY	00Common/ev_al017.txt:231 .. 00Common/ev_al018.txt:4		この島ってよく雨が降るよね
+al_2004	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		基本的な道具?
+al_2008	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		ナイフや切りみたいな、切ったり穴を開けたりするものだけでも揃うと、やれることって増えるよね。
+al_2010	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		んー?私そういうのここに来るまで使ったことないからイメージ湧かない
+al_2014	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		うっさいわね、ほっといてよ。それで、その便利な道具は?
+al_2018	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		そんなに日常的によく使うものなら、ここのコテージにだってどこかに備え付けられてるんじゃないの?
+al_2022	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		知らないけど。ま、せいぜい頑張って探してみれば?
+al_2030	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		なにを、倒し合って。
+al_2034	ALT-TAKE	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11	00Common/ev_al018.txt:181 「そんなので気づかれるの？」	そんなのどうするのよ
+al_2038	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		どんな形のものかわかんないんだから名前がわかるわけないじゃない
+al_2042	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		ああ、パチンコ
+al_2044	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		パチンコって、あの、日本にしかない掛け言の?
+al_2046	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		ううん、そっちじゃなくて、こう、ゴムを引っ張って打ち出すおもちゃがあるのよ。
+al_2048	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		スリングショットみたいな?
+al_2052	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		そっか、パチンコね。遠くから狙えるから便利だよね。
+al_2056	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		パイプじゃなくて木の枝でも代用できるんじゃないかな
+al_2060	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		そうなの?このコテージを最初に掃除したとき、ビニールに入った太いゴム紐見たけど。
+al_2064	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		知らない。誰も注目してなかったし、最初の掃除の時に捨てちゃってるかもよ。
+al_2074	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		伊藤の脳内彼女?
+al_2078	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		あると、狩りの時にすっごく便利だね。
+al_2080	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		そうなの?
+al_2084	ALT-TAKE	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11	00Common/ev_al018.txt:57 「じゃあ、見つけてくれば」	なるほどね、じゃあ作れば?
+al_2088	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		弓のストリングになる紐なら、森の植物で代用できるかも。
+al_2092	VOICE-ONLY	00Common/ev_al018.txt:4 .. 00Common/ev_al018.txt:11		確証は無いけど、このジャングルなら…。今度、調べておくね。
+al_2114	UNUSED-TEXT	00Common/ev_al018.txt:15 .. 00Common/ev_al018.txt:18	00Common/ev_al018.txt:17 「えっ！」	うっ
+al_2118	UNUSED-TEXT	00Common/ev_al018.txt:18 .. 00Common/ev_al018.txt:23	00Common/ev_al018.txt:19 「そ、そうだよ……」	そ、そうだよ…
+al_2242	ALT-TAKE	00Common/ev_al018.txt:73 .. 00Common/ev_al018.txt:77	00Common/ev_al018.txt:210 「そうだよね……」	斧は便利だよね
+al_2244	VOICE-ONLY	00Common/ev_al018.txt:73 .. 00Common/ev_al018.txt:77		斧なんて何に使うのよ
+al_2248	UNUSED-TEXT	00Common/ev_al018.txt:73 .. 00Common/ev_al018.txt:77	00Common/ev_al018.txt:194 「はは」	はいはい
+al_2250	VOICE-ONLY	00Common/ev_al018.txt:73 .. 00Common/ev_al018.txt:77		あのね、木を切ってきて薪を割ったり、柵を作るのにも使えるし、ここは木が多いから、あると何かにつけて使えるんだよ。
+al_2252	VOICE-ONLY	00Common/ev_al018.txt:73 .. 00Common/ev_al018.txt:77		そっか。伊藤のアホな説明聞いていらないかと思ったけど、それ聞いたら納得。
+al_2256	VOICE-ONLY	00Common/ev_al018.txt:73 .. 00Common/ev_al018.txt:77		巻き終わったりするのに使うようなものなら案外近くにありそうね
+al_2332	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		確かに海に囲まれてるんだから釣りをしない手はないわね
+al_2336	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		持ってませーん
+al_2340	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		私らみたく遭難してるならともかく、ここに来て釣りをしない人もいないだろうから、探せばどこかにあるでしょう。
+al_2350	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		あんたがもてあそんだ女に手渡して ほらここをぶっすりとやってごらんって手ほどきでもするの
+al_2354	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		はいはい。あんた、女の子たちに普段からどう言われてるか知らないから。そうやってシラを切れると思っちゃうのね。
+al_2358	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		でも包丁はご飯作るときにすごく切実だよね
+al_2362	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		本格的にコテージの中を探さないといけないかもね
+al_2372	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		ああ、みんなにぶつけてほしいのね
+al_2376	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		伊藤は存在自体が罪であり罰を受けるべきだから
+al_2380	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		そんなの無理じゃない?目立つような石は頑張って拾えばいいとしても船が見つかるとか超無理そう
+al_2384	VOICE-ONLY	00Common/ev_al018.txt:103 .. 00Common/ev_al018.txt:110		そんなことしたら、その石を投げつけてやるから
+al_2559	UNUSED-TEXT	00Common/ev_al018.txt:176 .. 00Common/ev_al018.txt:181	00Common/ev_al018.txt:179 「石をいっぱい集めてたのは、そのため？」	石をいっぱい集めてたのはそのため?
+al_2577	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		船から運び出したゴムボートなら、空気を抜いてここのコテージにしまってあるけど……
+al_2579	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		あれ?ってことは、そのゴムボートに乗って海に漕ぎ出せば、島から出られるんじゃない?
+al_2583	UNUSED-TEXT	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191	00Common/ev_al018.txt:197 「ああ。　それだ」	それはやだ
+al_2585	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		あのゴムボートは一応6人乗りだけど、ああいう救命ボートの人数ってすぐに救助されるための想定だし。
+al_2587	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		そうなの?
+al_2589	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		そうなおして漂流した人の話なんかだと、そのくらいのボートでも長い航海だと一人か二人でも手狭だろうって。
+al_2591	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		えぇー、でも長い航海って……あ、そうか、この島がどこでどう行けば船や別の島があるかわかんないのか。
+al_2595	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		ふん、最初からわかってたわよ
+al_2603	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		伊藤が乗ってきたゴムボートなら、空気を抜いてここのコテージにしまってあるけど。
+al_2605	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		ああ、逃げ出しついでにちっちゃい子をたぶらかしたときに使っていた。
+al_2613	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		せめて、ボートでもあればね。
+al_2617	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		なんだ、じゃあそれでみんなで脱出できるじゃないの
+al_2621	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		いやー私船酔いに弱くって
+al_2625	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		やめてよね、ほんとに!
+al_2629	VOICE-ONLY	00Common/ev_al018.txt:185 .. 00Common/ev_al018.txt:191		頑張りなさいよ
+al_2659	VOICE-ONLY	00Common/ev_al018.txt:196 .. 00Common/ev_al018.txt:200		ああ、山縣さんとイチャついてるときに見つけたやつね。
+al_2661	ALT-TAKE	00Common/ev_al018.txt:196 .. 00Common/ev_al018.txt:200	00Common/ev_al018.txt:185 「それがいいんじゃない？」	い、いちゃつい…
+al_2683	VOICE-ONLY	00Common/ev_al018.txt:200 .. 00Common/ev_al018.txt:204		毎日食料探しに行ったり、襲ってくる動物からここを守ったり、忙しくしてたら、脱出について考える暇なんてないわね。
+al_2689	VOICE-ONLY	00Common/ev_al018.txt:200 .. 00Common/ev_al018.txt:204		どうかしたの?
+al_2691	VOICE-ONLY	00Common/ev_al018.txt:200 .. 00Common/ev_al018.txt:204		この馬鹿が珍しく頭を使おうって言い出したのよ
+al_2695	VOICE-ONLY	00Common/ev_al018.txt:200 .. 00Common/ev_al018.txt:204		まず伊藤がアイデアを出しなさいよ そうしたら聞いてあげるわ
+al_2699	VOICE-ONLY	00Common/ev_al018.txt:200 .. 00Common/ev_al018.txt:204		そうよ、言い出しっぺなんだから、ちょっとくらいは考えてることや気になっていることくらいあるんでしょ?
+al_2785	VOICE-ONLY	00Common/ev_al018.txt:212 .. 00Common/ev_al018.txt:215		確かにね
+al_2789	VOICE-ONLY	00Common/ev_al018.txt:212 .. 00Common/ev_al018.txt:215		まだ、島全体を歩き回ったわけじゃないから、どこかに漂着しているのかもしれないね。
+bp_1002	BATTLE	09Battle/ev_bt110.txt:1		世界様に任せなさい
+bp_1004	BATTLE	09Battle/ev_bt110.txt:1		ここにいればいい?
+bp_1006	BATTLE	09Battle/ev_bt110.txt:1		行くよー!
+bp_1008	BATTLE	09Battle/ev_bt110.txt:1		と!
+bp_1010	BATTLE	09Battle/ev_bt110.txt:1		やられちゃえ!
+bp_1012	BATTLE	09Battle/ev_bt110.txt:1		えいっ!
+bp_1014	BATTLE	09Battle/ev_bt110.txt:1		覚悟しろ!
+bp_1016	BATTLE	09Battle/ev_bt110.txt:1		あれ?私強くなった?
+bp_1018	BATTLE	09Battle/ev_bt110.txt:1		やる気出てきちゃった
+bp_1020	BATTLE	09Battle/ev_bt110.txt:1		強くなっちゃった!
+bp_1022	BATTLE	09Battle/ev_bt110.txt:1		もう負ける気がしないよ
+bp_1024	BATTLE	09Battle/ev_bt110.txt:1		これで戦えばいいの?
+bp_1026	BATTLE	09Battle/ev_bt110.txt:1		こっちの方が強くなれるよね
+bp_1028	BATTLE	09Battle/ev_bt110.txt:1		みんな、テンション上げていこう!
+bp_1030	BATTLE	09Battle/ev_bt110.txt:1		マコト、私の活躍見ててくれた?
+bp_1032	BATTLE	09Battle/ev_bt110.txt:1		勝っちゃった!
+bp_1034	BATTLE	09Battle/ev_bt110.txt:1		なんとか勝てたよ
+bp_1036	BATTLE	09Battle/ev_bt110.txt:1		うへっ、まこと、どうにかしてよー!
+bp_1038	BATTLE	09Battle/ev_bt110.txt:1		もう、ダメだよー。
+bp_1040	BATTLE	09Battle/ev_bt110.txt:1		やっぱり私が一番じゃなきゃね
+bp_1042	BATTLE	09Battle/ev_bt110.txt:1		何かすることない?
+bp_1044	BATTLE	09Battle/ev_bt110.txt:1		暇だよー
+bp_1046	BATTLE	09Battle/ev_bt110.txt:1		はぁ…退屈…
+bp_1048	BATTLE	09Battle/ev_bt110.txt:1		マコト、私のこと忘れてない?
+bp_1050	BATTLE	09Battle/ev_bt110.txt:1		まことくんのために、行きます!
+bp_1052	BATTLE	09Battle/ev_bt110.txt:1		ここを守るんですね?
+bp_1054	BATTLE	09Battle/ev_bt110.txt:1		行きますよ
+bp_1056	BATTLE	09Battle/ev_bt110.txt:1		こ、来ないでください!
+bp_1058	BATTLE	09Battle/ev_bt110.txt:1		こうですよ!
+bp_1060	BATTLE	09Battle/ev_bt110.txt:1		ぱっ!
+bp_1062	BATTLE	09Battle/ev_bt110.txt:1		ぱっ!
+bp_1064	BATTLE	09Battle/ev_bt110.txt:1		もう少し、まことくんのお役に立てそう
+bp_1066	BATTLE	09Battle/ev_bt110.txt:1		自信がついてきました
+bp_1068	BATTLE	09Battle/ev_bt110.txt:1		マコト君を想う心が、また一つ力に…
+bp_1070	BATTLE	09Battle/ev_bt110.txt:1		まことくんのことを思うと、力が湧いてくるんです。
+bp_1072	BATTLE	09Battle/ev_bt110.txt:1		これに持ち帰るといいんですか?
+bp_1074	BATTLE	09Battle/ev_bt110.txt:1		はい、これならいけます
+bp_1076	BATTLE	09Battle/ev_bt110.txt:1		死んじゃえ
+bp_1078	BATTLE	09Battle/ev_bt110.txt:1		まことくんのおかげですよ
+bp_1080	BATTLE	09Battle/ev_bt110.txt:1		勝てたみたい
+bp_1082	BATTLE	09Battle/ev_bt110.txt:1		なんとかなったんでしょうか?
+bp_1084	BATTLE	09Battle/ev_bt110.txt:1		うっ、まことくん、どうしましょう。
+bp_1086	BATTLE	09Battle/ev_bt110.txt:1		もう…ダメです…
+bp_1088	BATTLE	09Battle/ev_bt110.txt:1		まことくんにこの勝利を捧げます。
+bp_1090	BATTLE	09Battle/ev_bt110.txt:1		あの、いいんですか?
+bp_1092	BATTLE	09Battle/ev_bt110.txt:1		ふぅ、いえ、平気ですよ。
+bp_1094	BATTLE	09Battle/ev_bt110.txt:1		ここだけは平和なんでしょうか。
+bp_1096	BATTLE	09Battle/ev_bt110.txt:1		まだ待つのでしょうか?
+bp_1098	BATTLE	09Battle/ev_bt110.txt:1		マジカルモードで殲滅だよ!
+bp_1100	BATTLE	09Battle/ev_bt110.txt:1		コクロはここでいいの?
+bp_1102	BATTLE	09Battle/ev_bt110.txt:1		わぁ
+bp_1104	BATTLE	09Battle/ev_bt110.txt:1		栄光だ!
+bp_1106	BATTLE	09Battle/ev_bt110.txt:1		やっつけちゃうぞ
+bp_1108	BATTLE	09Battle/ev_bt110.txt:1		アタッタ!
+bp_1110	BATTLE	09Battle/ev_bt110.txt:1		
+bp_1112	BATTLE	09Battle/ev_bt110.txt:1		ココロ、もっと戦える子だもん!
+bp_1114	BATTLE	09Battle/ev_bt110.txt:1		ここからも、もっと大人っぽくなれたかな。
+bp_1116	BATTLE	09Battle/ev_bt110.txt:1		あのね、力がみなぎってきたんだよ
+bp_1118	BATTLE	09Battle/ev_bt110.txt:1		マジカルハート、最強モードだよー!
+bp_1120	BATTLE	09Battle/ev_bt110.txt:1		これで戦うの?
+bp_1122	BATTLE	09Battle/ev_bt110.txt:1		こっちの方がいいんだね
+bp_1124	BATTLE	09Battle/ev_bt110.txt:1		マジカルジェノサイドだよ!
+bp_1126	BATTLE	09Battle/ev_bt110.txt:1		えへへ、完璧だね!
+bp_1128	BATTLE	09Battle/ev_bt110.txt:1		出ててよー
+bp_1130	BATTLE	09Battle/ev_bt110.txt:1		なんとか勝てたのかなぁ
+bp_1132	BATTLE	09Battle/ev_bt110.txt:1		ムコトくん、助けてー!
+bp_1134	BATTLE	09Battle/ev_bt110.txt:1		ああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ
+bp_1136	BATTLE	09Battle/ev_bt110.txt:1		まことくん、ココロの活躍見ててくれた?
+bp_1138	BATTLE	09Battle/ev_bt110.txt:1		今だよ
+bp_1140	BATTLE	09Battle/ev_bt110.txt:1		ココロ忘れられてない?
+bp_1142	BATTLE	09Battle/ev_bt110.txt:1		退屈だもん
+bp_1144	BATTLE	09Battle/ev_bt110.txt:1		お昼寝しちゃうから
+bp_1146	BATTLE	09Battle/ev_bt110.txt:1		ふう、かかってきなさい。
+bp_1148	BATTLE	09Battle/ev_bt110.txt:1		伊藤がここにいろと言うなら
+bp_1150	BATTLE	09Battle/ev_bt110.txt:1		せい!
+bp_1152	BATTLE	09Battle/ev_bt110.txt:1		と
+bp_1154	BATTLE	09Battle/ev_bt110.txt:1		ふっ
+bp_1156	BATTLE	09Battle/ev_bt110.txt:1		とりゃあ
+bp_1158	BATTLE	09Battle/ev_bt110.txt:1		それ以上近づいたら蹴るよ
+bp_1160	BATTLE	09Battle/ev_bt110.txt:1		戦力増強、マシマシ。
+bp_1162	BATTLE	09Battle/ev_bt110.txt:1		パワーアップ
+bp_1164	BATTLE	09Battle/ev_bt110.txt:1		絶対無敵、最強無比
+bp_1166	BATTLE	09Battle/ev_bt110.txt:1		ふっ、天上天下唯我独尊。
+bp_1168	BATTLE	09Battle/ev_bt110.txt:1		こっちの方が強い?
+bp_1170	BATTLE	09Battle/ev_bt110.txt:1		わかった。これで撃滅。
+bp_1172	BATTLE	09Battle/ev_bt110.txt:1		みんな、私についてきて。
+bp_1174	BATTLE	09Battle/ev_bt110.txt:1		ふっ、まごうことなき大勝利。
+bp_1176	BATTLE	09Battle/ev_bt110.txt:1		追い返した
+bp_1178	BATTLE	09Battle/ev_bt110.txt:1		これでなんとかしのげたのかな。
+bp_1180	BATTLE	09Battle/ev_bt110.txt:1		い、糸…まずい…
+bp_1182	BATTLE	09Battle/ev_bt110.txt:1		撤退、離脱。
+bp_1184	BATTLE	09Battle/ev_bt110.txt:1		ふっ、名誉は我が手に
+bp_1186	BATTLE	09Battle/ev_bt110.txt:1		もう、伊藤、私のこと忘れてる。
+bp_1188	BATTLE	09Battle/ev_bt110.txt:1		すねるよ
+bp_1190	BATTLE	09Battle/ev_bt110.txt:1		今してるけど
+bp_1192	BATTLE	09Battle/ev_bt110.txt:1		伊藤が休めと言ってるのなら休むけど。
+bp_1194	BATTLE	09Battle/ev_bt110.txt:1		さーて、行こうか!
+bp_1196	BATTLE	09Battle/ev_bt110.txt:1		私の出番?
+bp_1198	BATTLE	09Battle/ev_bt110.txt:1		えいっ!
+bp_1200	BATTLE	09Battle/ev_bt110.txt:1		まあ!
+bp_1202	BATTLE	09Battle/ev_bt110.txt:1		これで!
+bp_1204	BATTLE	09Battle/ev_bt110.txt:1		いい加減に!
+bp_1206	BATTLE	09Battle/ev_bt110.txt:1		いっけー!
+bp_1208	BATTLE	09Battle/ev_bt110.txt:1		ま、私も成長してるわけよ
+bp_1210	BATTLE	09Battle/ev_bt110.txt:1		これからは私に任せてよ
+bp_1212	BATTLE	09Battle/ev_bt110.txt:1		もう、力がみなぎっちゃ!
+bp_1214	BATTLE	09Battle/ev_bt110.txt:1		どんな奴でもかかってこいって気分!
+bp_1216	BATTLE	09Battle/ev_bt110.txt:1		これに持ち帰ればいいんだ
+bp_1218	BATTLE	09Battle/ev_bt110.txt:1		うん、これで戦える!
+bp_1220	BATTLE	09Battle/ev_bt110.txt:1		私が足止めするから、みんなは攻撃して!
+bp_1222	BATTLE	09Battle/ev_bt110.txt:1		アハハ!勝った勝った!勝っちゃったよ!
+bp_1224	BATTLE	09Battle/ev_bt110.txt:1		やったな!
+bp_1226	BATTLE	09Battle/ev_bt110.txt:1		助かったの?
+bp_1228	BATTLE	09Battle/ev_bt110.txt:1		ひゃー!伊藤!な、なんとかしてよー!
+bp_1230	BATTLE	09Battle/ev_bt110.txt:1		うぅ、これ以上は無理
+bp_1232	BATTLE	09Battle/ev_bt110.txt:1		私にかかればこんなもんよ
+bp_1234	BATTLE	09Battle/ev_bt110.txt:1		あぁ…暇ぁ…
+bp_1236	BATTLE	09Battle/ev_bt110.txt:1		ねえ、伊藤?やっぱ、いい?
+bp_1238	BATTLE	09Battle/ev_bt110.txt:1		はぁ、忘れられてない?
+bp_1240	BATTLE	09Battle/ev_bt110.txt:1		いつまで待てばいいんだろう。
+bp_1242	BATTLE	09Battle/ev_bt110.txt:1		さーて、いっちゃがりますか!
+bp_1244	BATTLE	09Battle/ev_bt110.txt:1		ここが私のポジションね了解
+bp_1246	BATTLE	09Battle/ev_bt110.txt:1		当たれー!
+bp_1248	BATTLE	09Battle/ev_bt110.txt:1		よーく狙ってー!
+bp_1250	BATTLE	09Battle/ev_bt110.txt:1		倒れて!
+bp_1252	BATTLE	09Battle/ev_bt110.txt:1		てーい!
+bp_1254	BATTLE	09Battle/ev_bt110.txt:1		うっちゃいのよもう!
+bp_1256	BATTLE	09Battle/ev_bt110.txt:1		ふふん、強くなっちゃったかしら?
+bp_1258	BATTLE	09Battle/ev_bt110.txt:1		うん、やる気出てきたわ
+bp_1260	BATTLE	09Battle/ev_bt110.txt:1		ガンガン行くわよ!任せてちょうだい!
+bp_1262	BATTLE	09Battle/ev_bt110.txt:1		力がみなぎってきてもう無敵って感じ
+bp_1264	BATTLE	09Battle/ev_bt110.txt:1		交換すればいいの?はい
+bp_1266	BATTLE	09Battle/ev_bt110.txt:1		これで戦えばもっと効果あるわけね
+bp_1268	BATTLE	09Battle/ev_bt110.txt:1		注意をこっちに引き付けるから今のうちに
+bp_1270	BATTLE	09Battle/ev_bt110.txt:1		よーし!撃退完了っと!
+bp_1272	BATTLE	09Battle/ev_bt110.txt:1		はぁ、勝った勝った
+bp_1274	BATTLE	09Battle/ev_bt110.txt:1		いえ追い払えたけど危なかった
+bp_1275	BATTLE	09Battle/ev_bt110.txt:1		勝ったけど、なんなのよ、もう。
+bp_1277	BATTLE	09Battle/ev_bt110.txt:1		あわわわ、いい顔!なんとかしなさいよー!
+bp_1279	BATTLE	09Battle/ev_bt110.txt:1		ないわぁ…
+bp_1281	BATTLE	09Battle/ev_bt110.txt:1		アハハ、本当に私が一番?
+bp_1283	BATTLE	09Battle/ev_bt110.txt:1		うーん、休んでていいの?
+bp_1285	BATTLE	09Battle/ev_bt110.txt:1		放置するったらいい度胸ね
+bp_1287	BATTLE	09Battle/ev_bt110.txt:1		はぁ、今だよ。
+bp_1289	BATTLE	09Battle/ev_bt110.txt:1		伊藤の馬鹿、こっちのこと忘れてるんじゃ
+bp_1291	BATTLE	09Battle/ev_bt110.txt:1		よーし、カレン行きまーす!
+bp_1293	BATTLE	09Battle/ev_bt110.txt:1		ここで待ち構えるのですな
+bp_1295	BATTLE	09Battle/ev_bt110.txt:1		当たって!
+bp_1297	BATTLE	09Battle/ev_bt110.txt:1		くらえ!
+bp_1299	BATTLE	09Battle/ev_bt110.txt:1		よく狙って、やーっ!
+bp_1301	BATTLE	09Battle/ev_bt110.txt:1		いっけー!
+bp_1303	BATTLE	09Battle/ev_bt110.txt:1		見てて、エイヤー!
+bp_1305	BATTLE	09Battle/ev_bt110.txt:1		カレン、強くなったですよ!
+bp_1307	BATTLE	09Battle/ev_bt110.txt:1		カレンもっと強くなったですよ
+bp_1309	BATTLE	09Battle/ev_bt110.txt:1		むふふ、とても力がみなぎってきました!
+bp_1311	BATTLE	09Battle/ev_bt110.txt:1		カレンはとってもとってもお役に立ててますよ
+bp_1313	BATTLE	09Battle/ev_bt110.txt:1		これに持ち帰るといいですか?
+bp_1315	BATTLE	09Battle/ev_bt110.txt:1		はーい、もっと活躍しちゃいますよ!
+bp_1317	BATTLE	09Battle/ev_bt110.txt:1		こっちこっちー!すぐには行かせないんだから!
+bp_1319	BATTLE	09Battle/ev_bt110.txt:1		やったー! 先輩、見ましたか?
+bp_1321	BATTLE	09Battle/ev_bt110.txt:1		カレンたち、勝っちゃいましたよ!
+bp_1323	BATTLE	09Battle/ev_bt110.txt:1		うわぁ、なんとか逃げ切りですかねぇ
+bp_1325	BATTLE	09Battle/ev_bt110.txt:1		せ、先輩!助けてー!
+bp_1327	BATTLE	09Battle/ev_bt110.txt:1		うえー先輩
+bp_1329	BATTLE	09Battle/ev_bt110.txt:1		カレンやりました!先輩褒めて!
+bp_1331	BATTLE	09Battle/ev_bt110.txt:1		先輩、お暇ですよー。
+bp_1333	BATTLE	09Battle/ev_bt110.txt:1		先輩誰か忘れてませんか?
+bp_1335	BATTLE	09Battle/ev_bt110.txt:1		ふーん、つまんない。
+bp_1337	BATTLE	09Battle/ev_bt110.txt:1		カレンのことも構ってよ
+bp_1339	BATTLE	09Battle/ev_bt110.txt:1		は、はい、守ります。守るから。
+bp_1341	BATTLE	09Battle/ev_bt110.txt:1		ここで待ち構えていればいいの?
+bp_1343	BATTLE	09Battle/ev_bt110.txt:1		はっ
+bp_1345	BATTLE	09Battle/ev_bt110.txt:1		そこまでよ
+bp_1347	BATTLE	09Battle/ev_bt110.txt:1		甘い!
+bp_1349	BATTLE	09Battle/ev_bt110.txt:1		そこ、見逃さないから!
+bp_1351	BATTLE	09Battle/ev_bt110.txt:1		早く倒れて!
+bp_1353	BATTLE	09Battle/ev_bt110.txt:1		もう少し本気出しちゃおうかな
+bp_1355	BATTLE	09Battle/ev_bt110.txt:1		まこ、伊藤が言うなら頑張る
+bp_1357	BATTLE	09Battle/ev_bt110.txt:1		もっと本気出したほうがいい?そうするね
+bp_1359	BATTLE	09Battle/ev_bt110.txt:1		マコトのためなら全力で頑張っちゃうから
+bp_1361	BATTLE	09Battle/ev_bt110.txt:1		取り替える?うん、これは使うのね
+bp_1363	BATTLE	09Battle/ev_bt110.txt:1		これがあればもっと戦えるね
+bp_1365	BATTLE	09Battle/ev_bt110.txt:1		みんな、私の言う通りにして、行くよ!
+bp_1367	BATTLE	09Battle/ev_bt110.txt:1		もう周囲に気配はないみたい。鑑賞ね。
+bp_1369	BATTLE	09Battle/ev_bt110.txt:1		もう大丈夫、一休みしましょ?
+bp_1371	BATTLE	09Battle/ev_bt110.txt:1		みんなが足を引っ張るから……ううん、なんでも
+bp_1373	BATTLE	09Battle/ev_bt110.txt:1		いや、ちょっと、誰か来て!
+bp_1375	BATTLE	09Battle/ev_bt110.txt:1		まっこっ…たっ…
+bp_1377	BATTLE	09Battle/ev_bt110.txt:1		あんまり目立ちたくないんだけど、嬉しいかな?
+bp_1379	BATTLE	09Battle/ev_bt110.txt:1		私、忘れられてるのかな?
+bp_1381	BATTLE	09Battle/ev_bt110.txt:1		存在感ないよね
+bp_1383	BATTLE	09Battle/ev_bt110.txt:1		まこと、私のこと気づいてほしいのに。
+bp_1385	BATTLE	09Battle/ev_bt110.txt:1		はぁ…こんなに暇してていいのかな…
+cl_1335	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あのね、マコト…
+cl_1339	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		ううん、なんでもないの。後でね。
+cl_1352	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あの…まことくん?
+cl_1356	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		ううん、なんでもないです。後でお話したいです。
+cl_1369	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		ムコトくん、ココロ、いつになったらお家に帰れるのかな?
+cl_1373	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		うぅ、ごめんね。心が弱音入っちゃダメなのに。
+cl_1386	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あのですね、先輩
+cl_1390	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		ううん、なんでもないでーす。また後で、ちょっと。
+cl_1401	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あの…伊藤…
+cl_1405	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		伊藤はこのまま待っていて助けが来ると思う?
+cl_1409	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		ううん、変なこと聞いた。忘れて。
+cl_1422	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あのさ、いと…
+cl_1426	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		うん、なんでもない。後でまた話すから。
+cl_1439	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あのさ、伊藤。
+cl_1443	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あ、あははは、あ、なんでもない
+cl_1456	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		あのね、まこと…
+cl_1460	MORNING	10morning/ev_mn019.txt:24 .. 10morning/ev_mn019.txt:102		うん。あのね、後で話があるの。じゃ。
+cl_1538	MORNING	10morning/ev_mn019.txt:114 .. 10morning/ev_mn019.txt:117		あ、まこと…
+cl_1542	MORNING	10morning/ev_mn019.txt:114 .. 10morning/ev_mn019.txt:117		うん。
+cl_1605	MORNING	10morning/ev_mn019.txt:131 .. 10morning/ev_mn019.txt:135		あ、まことくん…
+cl_1609	MORNING	10morning/ev_mn019.txt:131 .. 10morning/ev_mn019.txt:135		おはようございます
+cl_1670	MORNING	10morning/ev_mn019.txt:149 .. 10morning/ev_mn019.txt:152		まことかぁ…
+cl_1674	MORNING	10morning/ev_mn019.txt:149 .. 10morning/ev_mn019.txt:152		おやすみなさい
+cl_1739	MORNING	10morning/ev_mn019.txt:168 .. 10morning/ev_mn019.txt:171		センポイ
+cl_1743	MORNING	10morning/ev_mn019.txt:168 .. 10morning/ev_mn019.txt:171		あ、はい。
+cl_1808	MORNING	10morning/ev_mn019.txt:186 .. 10morning/ev_mn019.txt:190		はぁ…
+cl_1812	MORNING	10morning/ev_mn019.txt:186 .. 10morning/ev_mn019.txt:190		うん
+cl_1883	MORNING	10morning/ev_mn019.txt:207 .. 10morning/ev_mn019.txt:211		ご視聴ありがとうございました
+cl_1950	MORNING	10morning/ev_mn019.txt:227 .. 10morning/ev_mn019.txt:230		はぁ…
+cl_1954	MORNING	10morning/ev_mn019.txt:227 .. 10morning/ev_mn019.txt:230		あ、おはよう。
+cl_2021	MORNING	10morning/ev_mn019.txt:247		
+cl_2025	MORNING	10morning/ev_mn019.txt:247		あ、うん。
+ed_0002	BROKEN-REF	00Common/ev_ed001.txt:15	kt005 line 302 calls kt_0002 (missing)	ウコトくん!
+ed_0020	BROKEN-REF	00Common/ev_ed001.txt:15	kt005 line 309 calls kt_0020 (missing)	まことくん、頭から血が……
+ed_0028	BROKEN-REF	00Common/ev_ed001.txt:15	kt005 line 312 calls kt_0028 (missing)	なかなか!
+ed_1384	ALT-TAKE	00Common/ev_ed006.txt:36 .. 00Common/ev_ed007.txt:1	00Common/ev_ed006.txt:3 「こんなところ、もううんざりしてるの」	まこと、まことだってうんざりしてるでしょ、この状況に。
+ed_1388	VOICE-ONLY	00Common/ev_ed006.txt:36 .. 00Common/ev_ed007.txt:1		…
+ed_1392	ALT-TAKE	00Common/ev_ed006.txt:36 .. 00Common/ev_ed007.txt:1	00Common/ev_ed006.txt:1 「……もう、嫌」	もういい!
+ed_3238	UNUSED-TEXT	00Common/ev_ed023.txt:426 .. 00Common/ev_ed023.txt:451	00Common/ev_ed023.txt:431 「うん。　可憐を迎えに戻って来なくちゃ」	うん。カレンを迎えに戻ってこなくちゃ。
+ed_3242	UNUSED-TEXT	00Common/ev_ed023.txt:426 .. 00Common/ev_ed023.txt:451	00Common/ev_ed023.txt:433 「可憐が戻って来たら、ヤキモチ妬くくらい、私たちが仲良くして迎える準備をしてなくちゃね」	カレーが戻ってきたら、焼き餅焼くくらい、私たちが仲良くして迎える準備をしてなくちゃね。
+ed_3484	UNUSED-TEXT	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2	00Common/ev_ed023.txt:592 「うん。　可憐さんを迎えに戻って来なくちゃ」	うん、カレンさんを迎えに戻ってこなくちゃ
+ed_3488	UNUSED-TEXT	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2	00Common/ev_ed023.txt:594 「誠、可憐さんのこと、本当に可愛がっていたもんね」	まこと、カレンさんのこと、本当に可愛かっていたもんね。
+ed_3499	UNUSED-TEXT	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2	00Common/ev_ed023.txt:597 「だから……なのに」	だから…なのに…
+ed_3503	UNUSED-TEXT	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2	00Common/ev_ed023.txt:599 「ううん。　波の音か船の音じゃないかな」	ううん、波の音か船の音じゃないかな
+ed_3507	UNUSED-TEXT	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2	00Common/ev_ed023.txt:601 「うん。　早く着くといいね」	うん、早く着くといいね
+ed_3511	UNUSED-TEXT	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2	00Common/ev_ed023.txt:603 「誠。　帰ったら、私だけを見ていてね。　でなきゃ……」	まこと、帰ったら私だけを見ていてね、でなきゃ
+ed_3515	UNUSED-TEXT	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2	00Common/ev_ed023.txt:605 「うん。　そうだよね……誠、大好きっ」	うん、そうだよね。まこと、大好き!
+ed_3521	VOICE-ONLY	00Common/ev_ed023.txt:586 .. 00Common/ev_ed023.txt:2		カリアさん……
+ed_3866	UNUSED-TEXT	00Common/ev_ed023.txt:105 .. 00Common/ev_ed023.txt:117	00Common/ev_ed023.txt:111 「心ーっ！　きっと必ず迎えに来るからbrねーっ！」	ココロー!きっと必ず、迎えに来るからねー!
+ed_3930	UNUSED-TEXT	00Common/ev_ed023.txt:129 .. 00Common/ev_ed023.txt:141	00Common/ev_ed023.txt:135 「可憐ーっ！　いつまで隠れてるのよぉーっ！brまた戻って来るから、元気でいなさいbrよーっ！！」	カレーン! いつまで隠れてるのよー!また戻ってくるから、元気でいなさいよー!
+fd_0314	FOOD	00Common/ev_al103.txt:31		ねえ、マコト、ちょっと…
+fd_0320	FOOD	00Common/ev_al103.txt:31		良くない状況なんです
+fd_0324	FOOD	00Common/ev_al103.txt:31		食べ物が…無いんです…
+fd_0328	FOOD	00Common/ev_al103.txt:31		昨日までのご飯で全部食べ尽くしちゃったみたい
+fd_0332	FOOD	00Common/ev_al103.txt:31		どうするって、それがわからないからまことに相談してるんだよ。
+fd_0336	FOOD	00Common/ev_al103.txt:31		いいんですか?
+fd_0340	FOOD	00Common/ev_al103.txt:31		うん、そう思う。
+fd_0354	FOOD	00Common/ev_al103.txt:31		マコトくーん
+fd_0358	FOOD	00Common/ev_al103.txt:31		お腹すいた
+fd_0364	FOOD	00Common/ev_al103.txt:31		それが 昨日のご飯で食べ物は全部食べ尽くしちゃったみたいなんですよ
+fd_0368	FOOD	00Common/ev_al103.txt:31		バナナ一本もなかったよ
+fd_0372	FOOD	00Common/ev_al103.txt:31		ご、ごめんなさい
+fd_0376	FOOD	00Common/ev_al103.txt:31		前輩ごめんなさい
+fd_0380	FOOD	00Common/ev_al103.txt:31		ふっ、ふっ、ふっ、そうですか?
+fd_0384	FOOD	00Common/ev_al103.txt:31		うん。
+fd_0388	FOOD	00Common/ev_al103.txt:31		伝えてきまーす!
+fd_0404	FOOD	00Common/ev_al103.txt:31		ちょっと、伊藤……
+fd_0408	FOOD	00Common/ev_al103.txt:31		食べてないわよ!
+fd_0412	FOOD	00Common/ev_al103.txt:31		変なものどころか、何もないのよ
+fd_0418	FOOD	00Common/ev_al103.txt:31		ご飯のストック、ゼロ
+fd_0422	FOOD	00Common/ev_al103.txt:31		マジです。
+fd_0426	FOOD	00Common/ev_al103.txt:31		伊藤…どうしよう…
+fd_0430	FOOD	00Common/ev_al103.txt:31		伊藤?
+fd_0436	FOOD	00Common/ev_al103.txt:31		ラジャー
+fd_0440	FOOD	00Common/ev_al103.txt:31		みんなにも行ってくるね
+fd_0456	FOOD	00Common/ev_al103.txt:31		伊藤、ちょっと話があるんだけど。
+fd_0460	FOOD	00Common/ev_al103.txt:31		その 朝ごはんのことなんだ
+fd_0464	FOOD	00Common/ev_al103.txt:31		……
+fd_0468	FOOD	00Common/ev_al103.txt:31		ないの、まったく
+fd_0472	FOOD	00Common/ev_al103.txt:31		うん、ごめんね
+fd_0476	FOOD	00Common/ev_al103.txt:31		そうなのかなぁ
+fd_0480	FOOD	00Common/ev_al103.txt:31		加藤さん? みんなが朝ごはんを……って、あれ? 伊藤も…
+fd_0484	FOOD	00Common/ev_al103.txt:31		朝ごはんの後にした方がいいと思うな。みんなお腹空かせて不機嫌になってきてるみたいで。
+fd_0488	FOOD	00Common/ev_al103.txt:31		えっ、それって…
+fd_0492	FOOD	00Common/ev_al103.txt:31		わ、わかったよ。みんなにもそう言うね。
+fd_0496	FOOD	00Common/ev_al103.txt:31		私も行ってくる
+kk_0503	UNUSED-TEXT	03KK/ev_kk003.txt:37 .. 03KK/ev_kk003.txt:44	03KK/ev_kk003.txt:38 ※不使用「えー。　どうしようかなあ」	えぇー?どうしようかなー?
+kk_0505	VOICE-ONLY	03KK/ev_kk003.txt:37 .. 03KK/ev_kk003.txt:44		おねがい!
+kk_0507	UNUSED-TEXT	03KK/ev_kk003.txt:37 .. 03KK/ev_kk003.txt:44	03KK/ev_kk003.txt:40 ※不使用「わかったよー。　心ちゃん、頑張ってね」	わかったよ。ココロちゃん、頑張ってね。
+kk_0509	VOICE-ONLY	03KK/ev_kk003.txt:37 .. 03KK/ev_kk003.txt:44		おほっ
+kk_0515	UNUSED-TEXT	03KK/ev_kk003.txt:37 .. 03KK/ev_kk003.txt:44	03KK/ev_kk003.txt:42 ※不使用「ライバルだって言ってるそばから、私にそういうこと頼むんだもん。　心ちゃんは、まだまだお子様だね」	ライバルだって言ってるそばから私にそういうこと頼むんだもんココロちゃんはまだまだお子様だね
+kk_0519	VOICE-ONLY	03KK/ev_kk003.txt:37 .. 03KK/ev_kk003.txt:44		カレン、そんなところでニヤニヤしてどうかしたの?
+kk_0638	VOICE-ONLY	03KK/ev_kk003.txt:98 .. 03KK/ev_kk003.txt:100		んんん…まことくんの馬鹿!
+kk_3332	ALT-TAKE	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68	03KK/ev_kk016.txt:21 「うん」	うーん、センパイ。
+kk_3336	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		ただ海を見てるのなんて退屈です。
+kk_3340	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		そうじゃなくて カレンは先輩と遊びたいんです
+kk_3346	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		うううううううううう
+kk_3353	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		ちょっとした火遊び?
+kk_3357	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		フヒヒ、先輩、大慌てです
+kk_3363	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		え、もういいの?
+kk_3367	UNUSED-TEXT	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68	03KK/ev_kk016.txt:5 「そうなのか」	そうなの?
+kk_3371	UNUSED-TEXT	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68	03KK/ev_kk016.txt:48 「なんだ？」	そうなんだ。それ怖い。
+kk_3375	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		疲れることがあったの?
+kk_3379	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		もう、先輩失礼です
+kk_3383	VOICE-ONLY	07KR/ev_kr016.txt:66 .. 03KK/ev_kk016.txt:68		ちぇっ
+kk_3415	VOICE-ONLY	03KK/ev_kk016.txt:77 .. 03KK/ev_kk016.txt:80		おー
+kk_3471	UNUSED-TEXT	03KK/ev_kk016.txt:96 .. 03KK/ev_kk016.txt:98	03KK/ev_kk016.txt:38 「これさ」	ぬことくれー!
+kk_3475	VOICE-ONLY	03KK/ev_kk016.txt:96 .. 03KK/ev_kk016.txt:98		また来ちゃったのだー
+kk_3479	VOICE-ONLY	03KK/ev_kk016.txt:96 .. 03KK/ev_kk016.txt:98		するよ、今日こそ見つけようね
+kk_3483	VOICE-ONLY	03KK/ev_kk016.txt:96 .. 03KK/ev_kk016.txt:98		それでも祈ろう。助けは来るって。
+kk_3532	VOICE-ONLY	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2		ふぅー、まことくん。
+kk_3536	VOICE-ONLY	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2		ただ海を見てるのなんて意外と退屈
+kk_3540	VOICE-ONLY	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2		まことくんを置いていけないよー
+kk_3544	ALT-TAKE	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2	03KK/ev_kk016.txt:29 「ねえ、先輩」	おねえもー
+kk_3548	VOICE-ONLY	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2		ん?もういいの?
+kk_3552	UNUSED-TEXT	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2	03KK/ev_kk016.txt:5 「そうなのか」	そうなの?
+kk_3556	VOICE-ONLY	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2		そうなんだ。それって怖いね。
+kk_3560	UNUSED-TEXT	03KK/ev_kk016.txt:113 .. 03KK/ev_kk017.txt:2	03KK/ev_kk016.txt:46 「うん。　見つかったらな」	わかった
+kk_3734	UNUSED-TEXT	03KK/ev_kk019.txt:1 .. 03KK/ev_kk019.txt:5	03KK/ev_kk019.txt:3 ※不使用「コテージで見たけど、心に使えるもの？」	コテージで見たけど、心に使えるもの?
+kr_0814	BROKEN-REF	07KR/ev_kr003.txt:76 .. 07KR/ev_kr003.txt:79	kr003 line 78 calls kr_08147 (typo)	はい
+kr_3352	VOICE-ONLY	07KR/ev_kr016.txt:96 .. 07KR/ev_kr016.txt:98		センパーイ!
+kr_3356	ALT-TAKE	07KR/ev_kr016.txt:96 .. 07KR/ev_kr016.txt:98	07KR/ev_kr016.txt:58 「えへへー。　心ちゃん、大発見」	えへへ、また来ちゃいました。
+kr_3360	VOICE-ONLY	07KR/ev_kr016.txt:96 .. 07KR/ev_kr016.txt:98		どうしましょうかね?
+kr_3364	VOICE-ONLY	07KR/ev_kr016.txt:96 .. 07KR/ev_kr016.txt:98		わあ、しませんよ。今日こそ、見つけますからね。
+kr_3368	VOICE-ONLY	07KR/ev_kr016.txt:96 .. 07KR/ev_kr016.txt:98		カレンは幸運の女神なのです!
+kr_3421	ALT-TAKE	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2	07KR/ev_kr016.txt:21 「うん」	うーん…センパイ…
+kr_3425	VOICE-ONLY	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2		ただ海を見てるのなんて退屈です。
+kr_3429	VOICE-ONLY	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2		そうじゃなくてカレンは先輩と遊びたいんです
+kr_3435	VOICE-ONLY	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2		おーい、おにもー
+kr_3442	VOICE-ONLY	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2		ちょっとした火遊び?
+kr_3446	VOICE-ONLY	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2		先輩大慌てです
+kr_3450	VOICE-ONLY	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2		えー、もうちょっといましょうよー。
+kr_3454	VOICE-ONLY	07KR/ev_kr016.txt:113 .. 07KR/ev_kr017.txt:2		ちぇー
+kr_3579	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr019.txt:1 「先輩。　今日は、何をするですか？」	先輩、今日は何をするですか?
+kr_3583	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:3 「わわ。　拳銃ですか」	わわ、拳銃ですか?
+kr_3587	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:5 「でも、鳥とか……生き物を撃つのは抵抗ありますネ」	でも鳥とか生き物を撃つのは抵抗ありますね
+kr_3591	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:7 「わかってます……が、頑張るのです！」	わかってます。が、頑張るのです。
+kr_3595	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:9 「分かりました。　こんな状況で、わがままはbr言ってられません！」	わかりました。この状況でわがままは言ってられません。
+kr_3602	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:10 「はー。　いっぱい捕れました」	はぁー、いっぱい取れました。
+kr_3606	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:12 「えへへ。　先輩が、死んじゃうなんて脅すからです」	先輩が死んじゃうなんて脅かすからです
+kr_3610	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:14 「はーい」	はーい
+kr_3619	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:16 「先輩。　今日は鳥撃ちですか？」	先輩、今日は鳥打ちですか?
+kr_3623	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:14 「はーい」	はい!
+kr_3631	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:20 「最初は抵抗ありましたけど、コツを掴んだみたいです」	最初は抵抗ありましたけど、コツを掴んだみたいです。
+kr_3635	ALT-TAKE	07KR/ev_kr018.txt:22 .. 07KR/ev_kr019.txt:1	07KR/ev_kr018.txt:22 「あはは。　照れますね」	あはは、照れますね。
+kt_1640	ALT-TAKE	02KT/ev_kt005.txt:31 .. 02KT/ev_kt005.txt:33	02KT/ev_kt005.txt:31 「あはは。　みんな、先輩に下着を洗わせるのには抵抗ありますからね～」	みんな先輩に自分の洗濯物を洗わせるのには抵抗ありますからね
+kt_1645	ALT-TAKE	02KT/ev_kt005.txt:33 .. 02KT/ev_kt005.txt:35	02KT/ev_kt005.txt:33 「可憐は、先輩に下着を託しても平気ですよ？」	カレンは先輩に自分の洗濯物を託しても平気ですよ。
+ot_2634	VOICE-ONLY	05OT/ev_ot003.txt:122 .. 05OT/ev_ot003.txt:124		伊藤と気持ちも、心も、体も、一緒になりたい
+ot_2877	UNUSED-TEXT	05OT/ev_ot004.txt:12 .. 05OT/ev_ot004.txt:16	05OT/ev_ot004.txt:14 「そのことも含めてって……どういうこと？」	そのことも含めてって、どういうこと?
+ot_2951	UNUSED-TEXT	05OT/ev_ot004.txt:37 .. 05OT/ev_ot004.txt:44	05OT/ev_ot004.txt:40 ※不使用「えっ？　何の冗談？」	え?なんの冗談?
+ot_3214	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:33 「もー。　二人とも、誠をからかうのやめなよ。br困ってるじゃない」	もう、二人ともまことをからかうのやめなよ、困ってるじゃない
+ot_3216	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:34 「困っているのか、謎の前かがみ……」	困っているのか、謎の前鏡。
+ot_3219	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:21 「そうなの？」	そうなの?
+ot_3223	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:37 「ふ。　照れてるということにしておいてあげよう」	ふっ、照れているということにしておいてあげよう。
+ot_3227	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:39 「あ、あの……誠くんも、どうかこちらへ」	あ、あの、まこと君もどうかこちらへ。
+ot_3229	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:40 「わっ。　桂さん、それはさすがに……」	わっ、桂さんそれはさすがに。
+ot_3231	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:41 「う、うん。　恥ずい」	う、うん、はつい。
+ot_3233	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:42 「でも、折角ですから……」	でも、せっかくですから…
+ot_3235	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:43 「そっか……折角だもんね。　誠、どう？」	そっか、せっかくだもんね。まこと、どう?
+ot_3243	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:47 「伊藤、いいお湯だよ」	伊藤、いいお湯だよ
+ot_3249	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:50 「温泉って気持ちいい……」	温泉って気持ちいい
+ot_3251	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:51 「うん。　魂が洗われる」	うん、魂が現れる。
+ot_3253	ALT-TAKE	05OT/ev_ot006.txt:27 .. 05OT/ev_ot006.txt:57	05OT/ev_ot006.txt:52 「はぁ……来て良かったですね」	はぁ…来て良かったですね…
+pr_0554	ALT-TAKE	ev_pr000.txt:249 .. ev_pr000.txt:254	ev_pr000.txt:201 「そうですよ」	そうでーす
+pr_0948	UNUSED-TEXT	ev_pr000.txt:469 .. ev_pr000.txt:472	ev_pr000.txt:471 ※不使用「誠が起きる前にこのあたりを探したけど、砂浜に打ち上げられたのは私たちだけだったみたい」	マコトが起きる前にこの辺りを探したけど、砂浜に打ち上げられたのは私たちだけだったみたい。
+pr_1019	ALT-TAKE	ev_pr000.txt:522 .. ev_pr000.txt:524	ev_pr000.txt:502 「う、うん」	ううっ
+pr_2667	UNUSED-TEXT	ev_pr000.txt:1351 .. ev_pr000.txt:1358	ev_pr000.txt:1353 ※不使用「ひえぇ。　お姉も助かったんだ。　残念」	いえ、お姉も助かったんだ。残念。
+pr_2671	UNUSED-TEXT	ev_pr000.txt:1351 .. ev_pr000.txt:1358	ev_pr000.txt:1355 ※不使用「お姉がいなければ、もっと先輩といられるbrもーん」	お姉がいなければ、もっと先輩といられるもーん。
+sk_0139	ALT-TAKE	01SK/ev_sk000.txt:65 .. 01SK/ev_sk000.txt:67	01SK/ev_sk000.txt:14 「うん」	うん
+sk_0282	UNUSED-TEXT	01SK/ev_sk001.txt:41 .. 01SK/ev_sk001.txt:45	01SK/ev_sk001.txt:43 ※不使用「じゃあ、この果物を食べさせないって目的ではなかったわけだ」	じゃあ、この果物を食べさせないって目的ではなかったわけだ。
+sk_0340	UNUSED-TEXT	01SK/ev_sk001.txt:66 .. 01SK/ev_sk001.txt:80	01SK/ev_sk001.txt:42 「うん」	う、うん。
+sk_0344	ALT-TAKE	01SK/ev_sk001.txt:66 .. 01SK/ev_sk001.txt:80	01SK/ev_sk001.txt:82 「ん？」	ん?
+sk_0348	UNUSED-TEXT	01SK/ev_sk001.txt:66 .. 01SK/ev_sk001.txt:80	01SK/ev_sk001.txt:72 ※不使用「私もわかんないよ……うちのお母さんが、誠のお父さんと知り合い……？」	私もわかんないよ。うちのお母さんがまことのお父さんと知り合い?
+sk_0352	UNUSED-TEXT	01SK/ev_sk001.txt:66 .. 01SK/ev_sk001.txt:80	01SK/ev_sk001.txt:74 ※不使用「えーっ。　あの、髭の人が誠のお父さん？」	え?あの、ヒゲの人がマコトのお父さん?
+sk_0356	ALT-TAKE	01SK/ev_sk001.txt:66 .. 01SK/ev_sk001.txt:80	01SK/ev_sk001.txt:93 「そう……なのかな」	そうなの?
+sk_0360	UNUSED-TEXT	01SK/ev_sk001.txt:66 .. 01SK/ev_sk001.txt:80	01SK/ev_sk001.txt:78 ※不使用「そう言えば、そうだったね」	そういえば、そうだったね。
+sk_3215	VOICE-ONLY	01SK/ev_sk016.txt:4 .. 01SK/ev_sk016.txt:6		そうかな私としてはみんなの目を気にせずにゴロゴロできる最高の日なんだけどな
+sk_3219	ALT-TAKE	01SK/ev_sk016.txt:4 .. 01SK/ev_sk016.txt:6	01SK/ev_sk016.txt:4 「一日中コテージの中に居られる用事とか作れないかなあ」	ああ、雨の日以外でも一日中固定士の中にいられる用事とか作れないかな
+sk_3239	VOICE-ONLY	01SK/ev_sk016.txt:10 .. 01SK/ev_sk016.txt:15		うん。
+sk_3321	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:2 「そうだね。　こういう日は、コテージの中で一日中涼んでいたいよ」	そうだね、こういう日は木陰で一日中進んでいたいよ
+sk_3325	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:4 「一日中コテージの中に居られる用事とか作れないかなあ」	わかってまーす。でも、一日中コテージでゴロゴロできる作業とか作れないかなー。
+sk_3329	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:6 「発電機もあるし、テレビかラジオでもあれば、もっと楽しいよね。　あ、電波ってこの島はどうなってるんだろ？」	発電機もあるしテレビかラジオでもあればもっと楽しいよねあ電波ってこの島はどうなってるんだろう
+sk_3333	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:8 「おおっ。　ラジオ作っちゃう？」	おー、ラジオ作っちゃう?
+sk_3337	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:10 「そっか！　やってみようよ！」	そっか、やってみようよ。でも、無線機ってどこにあるの?
+sk_3341	UNUSED-TEXT	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:12 ※不使用「わぁ。　これが、無線機？」	わあ、これが無線機?
+sk_3352	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:15 「あっ。　ひとつ気がついたことがあるんだけbrど」	あ、一つ気がついたことがあるんだけど
+sk_3356	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:17 「確か、無線って免許がいるんだよ！　昔、うちのアパートに居た陟（のぼる）お兄さんに聞いたことがある」	確か、無線って免許がいるんだよ。昔、うちのアパートにいたのぼろお兄さんに聞いたことがある。
+sk_3362	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:19 「そっか。　そうだよね」	そっか、そうだよね。
+sk_3366	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:21 「はい？」	はい
+sk_3370	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:23 「えと……わかんないけど……うーん……あっ、そうだ！」	えっと…わかんないけど…んー…あ、そうだ!
+sk_3372	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:24 「確か、ハローシーキュー、ハローシーキューって言ってから、こちら何とかって名乗るんだっbrた」	確か、ハローCQ、ハローCQって言ってから、こちら何?とかって名乗るんだった。
+sk_3378	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:27 「なんかもっと難しそうなことを言ってたような気もするけど、だいたいそんな感じじゃないかbrな」	なんかもっと難しそうなことを言ってたような気もするけど、だいたいそんな感じじゃないかな。
+sk_3386	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:30 「あっ！　反応あったんじゃ？」	あ、反応あったんじゃ
+sk_3392	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:32 「うっ。　分からない言葉が聞こえる……何言ってるんだろう」	うう、わからない言葉が聞こえる。何言ってるんだろう。
+sk_3398	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:35 「ええとね……べ、ベルヘンディ号だったかな」	えーとね、ベルヘンディー号だったかな?
+sk_3405	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:37 「ああ……」	ああっ
+sk_3409	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:39 「わかんないよ。　今のを聞いて、助けが来るかも」	わかんないよ。今のを聞いて助けが来るかも。
+sk_3413	ALT-TAKE	01SK/ev_sk016.txt:41 .. 01SK/ev_sk017.txt:1	01SK/ev_sk016.txt:41 「また、頑張ろ？」	また、頑張ろう!

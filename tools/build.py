@@ -218,10 +218,51 @@ def choice_lines(cmd_bytes):
     return ch
 
 
+# Bugs in the original command scripts (see docs/CUT_CONTENT.md, "Bugs"). Each old text must occur
+# exactly once in the file; lines are joined with \n here and converted to the file's \r\n.
+SCRIPT_FIXES = {
+    # Kotonoha kisses Makoto here, but "kissed Kotonoha" (fl576) was never set, so the follow-up
+    # scene in ev_kt004 (branch 02, fully voiced) and Karen's kiss check in ev_kr003 never trigger.
+    '01SK/ev_sk006.txt': [(
+        '; ギャラリーアンロック\nvar sf125 = 1\n',
+        '; ギャラリーアンロック\nvar sf125 = 1\n\n; フラグ　言葉とキス（修正）\nvar fl576 = 1\n')],
+    # The "kissed Kokoro" check tested fl591 (set by an unrelated Karen talk in ev_kr000);
+    # Kokoro's kiss flag is fl581 (ev_kk003).
+    '07KR/ev_kr003.txt': [
+        ('; ※心とキス\nif fl591 = 1\n', '; ※心とキス\nif fl581 = 1\n'),
+        # typo: kr_08147 does not exist, the recording is kr_0814 ("...Yes.")
+        ('playvoice kr_08147\n', 'playvoice kr_0814\n')],
+    # The hot spring flag was set after the jump that ends the branch, so it never ran and the
+    # shared hot spring event (ev_al021) could still trigger afterwards.
+    '05OT/ev_ot006.txt': [
+        ('jump ev_ot006_06\n\n; フラグ　温泉\nvar fl421 = 1\n',
+         'var fl421 = 1\n\njump ev_ot006_06\n\n; フラグ　温泉（修正：ジャンプの前へ移動）\n')],
+    # Kotonoha's lines in her Showdown ending call cues that don't exist (silent);
+    # the recordings are in the voice bank as ed_0002/0020/0028.
+    '02KT/ev_kt005.txt': [
+        ('playvoice kt_0002\n', 'playvoice ed_0002\n'),
+        ('playvoice kt_0020\n', 'playvoice ed_0020\n'),
+        ('playvoice kt_0028\n', 'playvoice ed_0028\n')],
+}
+
+
+def fix_script(rel, cmd):
+    fixes = SCRIPT_FIXES.get(rel.as_posix())
+    if not fixes:
+        return cmd
+    s = cmd.decode('cp932').replace('\r\n', '\n')
+    for old, new in fixes:
+        if s.count(old) != 1:
+            warn(f'{rel}: script fix not applied ({s.count(old)} matches): {old[:40]!r}')
+            continue
+        s = s.replace(old, new)
+    return s.replace('\n', '\r\n').encode('cp932')
+
+
 def build_script(rel, m, stats):
     jsrc = (SRC / 'script_j' / rel).read_bytes().split(b'\r\n')
     cpath = SRC / 'script' / rel
-    cmd = cpath.read_bytes() if cpath.exists() else b''
+    cmd = fix_script(rel, cpath.read_bytes()) if cpath.exists() else b''
     choices = choice_lines(cmd)
     tr = load_tr((TR / 'script' / rel).with_suffix('.txt'))
     out_lines = []

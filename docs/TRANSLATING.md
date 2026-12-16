@@ -151,6 +151,8 @@ skill descriptions and the staff credits live inside the game program. Each row 
 * `\n` is a line break.
 * The text can be longer than the Japanese. The builder moves strings that don't fit into free space and
   reports `code strings: N/N placed`. If it reports fewer placed than total, shorten some strings.
+  (Free space is limited. The start of the code and read-only data padding is kept empty because
+  Luma3DS writes its LayeredFS hook there on real hardware. Strings placed there showed as garbage.)
 * Keep these short. The boxes on screen are small:
 
 | Strings | Rough limit |
@@ -162,8 +164,8 @@ skill descriptions and the staff credits live inside the game program. Each row 
 | Extras help line | ~40 characters |
 | save/delete warnings | 3 lines of ~30 characters |
 
-* The title screen row `0x120480` reads `Ver. 1.1 - English Translation {VERSION}`. Change
-  "English Translation" to your language. `{VERSION}` is replaced with the first line of
+* The title screen row `0x120480` reads `Ver. 1.1 - ENG MOD {VERSION}`. Change "ENG MOD" to
+  suit your language. `{VERSION}` is replaced with the first line of
   `translation/VERSION`.
 
 ### 3.4 Images: `translation/images.py`

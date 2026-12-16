@@ -79,8 +79,12 @@ def apply(code, tr_dir, warn):
 
     plan = []
     pool = Pool()
-    pool.add(0x160048, 0x161000)   # text segment padding
-    pool.add(0x1880a8, 0x189000)   # rodata segment padding
+    # Segment padding, minus what Luma3DS writes there on real hardware *after* applying our IPS:
+    # its LayeredFS hook payload (~0x114 bytes) at the end of .text and the 39-byte
+    # "lf:/luma/titles/<tid>/romfs" path at the end of .rodata (loader/source/patcher.c,
+    # findLayeredFsPayloadOffset). Emulators do LayeredFS natively, so they never showed this.
+    pool.add(0x160048 + 0x200, 0x161000)   # text segment padding
+    pool.add(0x1880a8 + 0x40, 0x189000)    # rodata segment padding
     for off, enc, en in rows:
         end = old_extent(code, off, enc)
         data = (en.encode('utf-16le') + b'\0\0') if enc == 'u16' else (fullwidth(extrachars.apply_text(en)).encode('cp932') + b'\0')

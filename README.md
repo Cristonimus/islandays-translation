@@ -2,7 +2,7 @@
 
 English fan translation of the Nintendo 3DS game **Island Days** (アイランドデイズ).
 It works as a LayeredFS mod for Luma3DS (real hardware) and for Azahar/Citra-based emulators.
-The title screen shows `Ver. 1.1 - English Translation vX.Y`, so you can always tell which
+The title screen shows `Ver. 1.1 - ENG MOD vX.Y`, so you can always tell which
 version you have installed.
 
 > The old machine translation (v1) is **deprecated**. It's kept only for reference on the

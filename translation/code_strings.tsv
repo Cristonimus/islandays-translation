@@ -1,5 +1,5 @@
 # offset (v1.1 code.bin)	encoding	English (\n = newline)	# Japanese
-0x120480	u16	Ver. 1.1 - English Translation {VERSION}	# Ver. 1.1 (title screen; {VERSION} comes from translation/VERSION)
+0x120480	u16	Ver. 1.1 - ENG MOD {VERSION}	# Ver. 1.1 (title screen; {VERSION} comes from translation/VERSION)
 0x86ab0	u16	All data will be erased.\nAre you sure?	# すべてのデータを初期化します。\nよろしいですか？
 0x8a4d8	u16	Choose a slot to save to.	# セーブする箇所を選んでください。
 0x8a50c	u16	Overwrite this data?	# データを上書きしますか？
