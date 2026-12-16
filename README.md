@@ -112,7 +112,7 @@ Keep translations accurate while preserving tone, and follow `docs/STYLE.md`.
 - [Leontopodium](https://vndb.org/p23036)
   Their knowledge and experience were essential for understanding the game’s file formats and limitations.
 
-- @nickelizoj
+- wilma
   Extensive help with smaller tasks and testing.
 
 - @serekkb
