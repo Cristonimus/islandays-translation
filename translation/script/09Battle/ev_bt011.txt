@@ -1,0 +1,11 @@
+1	It looks like we're surrounded by ferocious beasts.
+2	From the shadows, I could clearly see the glowing eyes of beasts that no longer even bothered to hide, staring at us and growling.
+3	I thought we'd prepared reasonably well for fighting beasts, but against this many, how much can we really do...?
+5	"L-let's calm down... We just have to stay calm and face them, right? Yeah."
+7	"It can't be helped now. Let's do our best to drive them off."
+9	"I don't think I can fight beasts... but if I don't, I'll get eaten, right?"
+11	"Itou, stay calm and give orders. If we work together, we can drive them off."
+13	"I'll move on your orders, Itou, so I'm counting on you!"
+15	"Wawa. I-Itou... you know some way to handle this, right? I'm leaving it to you!"
+17	"Uuu. Sis should handle beast-fighting. Why do I have to do it toooo..."
+19	"If you give orders, Itou, everyone will follow them, so stay calm and watch the whole field."

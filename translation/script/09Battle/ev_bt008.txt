@@ -1,0 +1,11 @@
+1	A beast's howl echoed around us. Just from the sound, I could tell it was big and vicious.
+2	We've made a fair amount of preparations for a beast attack too.
+3	But I'm a little worried our preparations might not be enough. And everyone's faces look frightened.
+5	"L-let's calm down... We just have to stay calm and face them, right? Yeah."
+7	"It can't be helped now. Let's do our best to drive them off."
+9	"I don't think I can fight beasts... but if I don't, I'll get eaten, right?"
+11	"Itou, stay calm and give orders. If we work together, we can drive them off."
+13	"I'll move on your orders, Itou, so I'm counting on you!"
+15	"Wawa. I-Itou... you know some way to handle this, right? I'm leaving it to you!"
+17	"Uuu. Sis should handle beast-fighting. Why do I have to do it toooo..."
+19	"If you give orders, Itou, everyone will follow them, so stay calm and watch the whole field."

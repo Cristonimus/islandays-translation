@@ -1,0 +1,168 @@
+2	I ended up going out with Sekai, but...
+3	Is this really okay?
+4	I feel like the girl I like most might be someone else... or maybe not...?
+5	My true feelings are...
+7	I love Sekai
+8	I like Sekai too
+9	I like someone else
+11	I love Sekai.
+12	There's nothing to hesitate about. I love Sekai more than anyone, so much I can't help it.
+13	That's right. I'm Sekai's boyfriend. I seriously love Sekai, so there was nothing to hesitate about.
+15	I like Sekai too.
+16	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Sekai.
+17	Besides, with Sekai, this and that... ahem, ahem.
+18	...For now, I guess this is fine.
+19	I'll keep going out with Sekai while thinking about the other girls too.
+21	I like someone else.
+22	I ended up going out with Sekai without really thinking... but I think it was a mistake.
+23	It's hard to say... but I should tell Sekai honestly.
+24	After all, if I keep going out with Sekai while I'm interested in other girls, that's dishonest.
+25	Turning her down clearly is better for both of us. Yep.
+26	Later, I have to tell her properly that we're breaking up.
+28	I ended up going out with Kotonoha, but...
+29	Is this really okay?
+30	I feel like the girl I like most might be someone else... or maybe not...?
+31	My true feelings are...
+33	I love Kotonoha
+34	I like Kotonoha too
+35	I like someone else
+37	I love Kotonoha.
+38	There's nothing to hesitate about. I love Kotonoha more than anyone, so much I can't help it.
+39	That's right. I'm Kotonoha's boyfriend. I seriously love Kotonoha, so there was nothing to hesitate about.
+41	I like Kotonoha too.
+42	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Kotonoha.
+43	Besides, it'd be a waste to give up Kotonoha's bigger-than-anyone's, overwhelming... ahem, ahem.
+44	...For now, I guess this is fine.
+45	I'll keep going out with Kotonoha while thinking about the other girls too.
+47	I like someone else.
+48	I ended up going out with Kotonoha without really thinking... but I think it was a mistake.
+49	It's hard to say... but I should tell Kotonoha honestly.
+50	After all, if I keep going out with Kotonoha while I'm interested in other girls, that's dishonest.
+51	Turning her down clearly is better for both of us. Yep.
+52	Later, I have to tell her properly that we're breaking up.
+54	I ended up going out with Kokoro-chan, but...
+55	Is this really okay?
+56	I feel like the girl I like most might be someone else... or maybe not...?
+57	My true feelings are...
+59	I like Kokoro-chan
+60	I like Kokoro-chan too
+61	I like someone else
+63	I love Kokoro-chan.
+64	There's nothing to hesitate about. I love Kokoro-chan more than anyone, so much I can't help it.
+65	That's right. I'm Kokoro-chan's boyfriend. I seriously love Kokoro-chan, so there was nothing to hesitate about.
+67	I like Kokoro-chan too.
+68	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Kokoro-chan.
+69	Besides, when I smell Kokoro-chan's sweet scent, my heart gets so worked up, I just...! ...Ahem, ahem.
+70	...For now, I guess this is fine.
+71	I'll keep going out with Kokoro-chan while thinking about the other girls too.
+73	I like someone else.
+74	I ended up going out with Kokoro-chan without really thinking... but I think it was a mistake.
+75	It's hard to say... but I should tell Kokoro-chan honestly.
+76	After all, if I keep going out with Kokoro-chan while I'm interested in other girls, that's dishonest.
+77	Turning her down clearly is better for Kokoro-chan's future. Yep.
+78	Later, I have to tell her properly that we're breaking up.
+80	I ended up going out with Kiyoura, but...
+81	Is this really okay?
+82	I feel like the girl I like most might be someone else... or maybe not...?
+83	My true feelings are...
+85	I love Kiyoura
+86	I like Kiyoura too
+87	I like someone else
+89	I love Kiyoura.
+90	There's nothing to hesitate about. I love Kiyoura more than anyone, so much I can't help it.
+91	That's right. I'm Kiyoura's boyfriend. I seriously love Kiyoura, so there was nothing to hesitate about.
+93	I like Kiyoura too.
+94	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Kiyoura.
+95	Besides, when I look at Kiyoura's slender silhouette... ahem, ahem.
+96	...For now, I guess this is fine.
+97	I'll keep going out with Kiyoura while thinking about the other girls too.
+99	I like someone else.
+100	I ended up going out with Kiyoura without really thinking... but I think it was a mistake.
+101	It's hard to say... but I should tell Kiyoura honestly.
+102	After all, if I keep going out with Kiyoura while I'm interested in other girls, that's dishonest.
+103	Turning her down clearly is better for both of us. Yep.
+104	Later, I have to tell her properly that we're breaking up.
+106	I ended up going out with Katou, but...
+107	Is this really okay?
+108	I feel like the girl I like most might be someone else... or maybe not...?
+109	My true feelings are...
+111	I love Katou
+112	I like Katou too
+113	I like someone else
+115	I love Katou.
+116	There's nothing to hesitate about. I love Katou more than anyone, so much I can't help it.
+117	That's right. I'm Katou's boyfriend. I seriously love Katou, so there was nothing to hesitate about.
+119	I like Katou too.
+120	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Katou.
+121	Besides, Katou may not look it, but when we're alone she's surprisingly... ahem, ahem.
+122	...For now, I guess this is fine.
+123	I'll keep going out with Katou while thinking about the other girls too.
+125	I like someone else.
+126	I ended up going out with Katou without really thinking... but I think it was a mistake.
+127	It's hard to say... but I should tell Katou honestly.
+128	After all, if I keep going out with Katou while I'm interested in other girls, that's dishonest.
+129	Turning her down clearly is better for both of us. Yep.
+130	Later, I have to tell her properly that we're breaking up.
+132	I ended up going out with Kuroda, but...
+133	Is this really okay?
+134	I feel like the girl I like most might be someone else... or maybe not...?
+135	My true feelings are...
+137	I love Kuroda
+138	I like Kuroda too
+139	I like someone else
+141	I love Kuroda.
+142	There's nothing to hesitate about. I love Kuroda more than anyone, so much I can't help it.
+143	That's right. I'm Kuroda's boyfriend. I seriously love Kuroda, so there was nothing to hesitate about.
+145	I like Kuroda too.
+146	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Kuroda.
+147	Besides, when we're alone, Kuroda's so forward, like a different person... ahem, ahem.
+148	...For now, I guess this is fine.
+149	I'll keep going out with Kuroda while thinking about the other girls too.
+151	I like someone else.
+152	I ended up going out with Kuroda without really thinking... but I think it was a mistake.
+153	It's hard to say... but I should tell Kuroda honestly.
+154	After all, if I keep going out with Kuroda while I'm interested in other girls, that's dishonest.
+155	Turning her down clearly is better for both of us. Yep.
+156	Later, I have to tell her properly that we're breaking up.
+158	I ended up going out with Karen, but...
+159	Is this really okay?
+160	I feel like the girl I like most might be someone else... or maybe not...?
+161	My true feelings are...
+163	I like Karen
+164	I like Karen too
+165	I like someone else
+167	I love Karen.
+168	There's nothing to hesitate about. I love Karen more than anyone, so much I can't help it.
+169	That's right. I'm Karen's boyfriend. I seriously love Karen, so there was nothing to hesitate about.
+171	I like Karen too.
+172	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Karen.
+173	Besides, it'd be a waste to give up Karen's two bursting curv... ahem, ahem.
+174	...For now, I guess this is fine.
+175	I'll keep going out with Karen while thinking about the other girls too.
+177	I like someone else.
+178	I ended up going out with Karen without really thinking... but I think it was a mistake.
+179	It's hard to say... but I should tell Karen honestly.
+180	After all, if I keep going out with Karen while I'm interested in other girls, that's dishonest.
+181	Turning her down clearly is better for both of us. Yep.
+182	Later, I have to tell her properly that we're breaking up.
+184	I ended up going out with Ai, but...
+185	Is this really okay?
+186	I feel like the girl I like most might be someone else... or maybe not...?
+187	My true feelings are...
+189	I love Ai
+190	I like Ai too
+191	I like someone else
+193	I love Ai.
+194	There's nothing to hesitate about. I love Ai more than anyone, so much I can't help it.
+195	That's right. I'm Ai's boyfriend. I seriously love Ai, so there was nothing to hesitate about.
+197	I like Ai too.
+198	Honestly, I'm curious about the other girls too... but that doesn't mean I dislike Ai.
+199	Besides, when we're alone, Ai's enchanting, intense, devoted... ahem, ahem.
+200	...For now, I guess this is fine.
+201	I'll keep going out with Ai while thinking about the other girls too.
+203	I like someone else.
+204	I ended up going out with Ai without really thinking... but I think it was a mistake.
+205	It's hard to say... but I should tell Ai honestly.
+206	After all, if I keep going out with Ai while I'm interested in other girls, that's dishonest.
+207	Turning her down clearly is better for both of us. Yep.
+208	Later, I have to tell her properly that we're breaking up.

@@ -1,0 +1,27 @@
+# First battle intro
+1	There was something slightly off about the wind.
+2	The smell of beasts... maybe? As I felt that strange unease, several low growls came from all around.
+3	Are we... being surrounded? At the very least, it doesn't feel like cute animals are going to lick our fingers and give us a warm welcome.
+4	But our gear isn't very reassuring either. Can we drive them off as we are now?
+6	"Hey, Makoto. What's wrong? You look scary."
+7	"Saionji-san. I have a bad feeling about this."
+8	"A bad feeling?! What do you mean?"
+9	"Something's about to attack us... Both of you, be careful."
+10	"Whaaat?!"
+12	"Huh? The birds suddenly stopped singing."
+13	"You're right. What's going on?"
+14	"Something... probably animals... seems to be surrounding us. Don't get separated, you two."
+15	"Eeeh... I'm scared!"
+17	"And then, Sawanaga goes... hm? Setsuna, are you listening?"
+18	"Mm... something's coming."
+19	"Yeah. Probably animals... they might attack us if we're unlucky."
+20	"Hyeee... what do we do?"
+21	"Drive them off or fight them... doesn't look like we can run."
+23	"Haah... I'm tired. Wanna take a break in the shade over there?"
+24	"Katou-san. Don't move away from here."
+25	"Huh?! I don't remember asking for orders from you, Yamagata."
+26	"Katou, calm down. Something seems to be surrounding us."
+27	"Whoa?! S-surrounding us... you mean there are people living on the island?!"
+28	"No... this presence... it's not human."
+29	"If we don't deal with the beasts, there's no way we can take a break."
+30	"O-okay... Itou, tell me what to do."

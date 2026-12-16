@@ -1,0 +1,11 @@
+1	In the distance, I heard a beast howl. A terrifying call that made my hair stand on end.
+2	It must be calling its pack. And I instinctively knew we were the target.
+3	We're clearly not prepared enough to face it... but if we can't run, we'll have to manage somehow.
+5	"Hyeee. Wh-what do we do... Makoto, I'm scared."
+7	"Makoto-kun... I have a bad feeling about this."
+9	"Makoto-kun! What do we do~! Are we going to become the animals' dinner?!"
+11	"Itou... this is kind of bad. We might be in trouble."
+13	"Itou... what do we do? This is bad, right...? I'm getting scared."
+15	"Itou! This looks bad! Do something about it!"
+17	"Senpaaai! What do we do? Karen's in trouble!"
+19	"What do you think, Itou? I don't think we can get through this as we are now... No. I shouldn't be so negative."

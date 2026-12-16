@@ -1,0 +1,11 @@
+1	Several large shadows raise their heads high and howl, answering each other, trying to intimidate us.
+2	But we're not here just to be eaten. We're prepared well enough to turn them into dinner instead.
+3	I glanced at everyone to stay alert, and they each raised the weapons and tools they gripped and nodded. Everyone seems as ready as I am.
+5	"All right, leave it to the great Sekai!!"
+7	"Here I go. Makoto-kun, I'm counting on you."
+9	"All right. I'm gonna do my best too!"
+11	"You'll be fine, Itou. I'll do my best too... I believe you can give good orders."
+13	"Okay, time to show them what I've really got. Is that overkill against mere beasts? Ahaha."
+15	"Well, I'll show them what I can do. Just relax and leave it to me, Itou."
+17	"Senpai! Let's beat them quick and then play with Karen!"
+19	"Stay calm. It's nothing much. I think we can drive them off quickly."

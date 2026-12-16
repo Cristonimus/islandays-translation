@@ -1,0 +1,22 @@
+# Toolbox (Sekai)
+1	"Okay, what should I do today..."
+2	"Makoto. Got a sec?"
+3	"What's up, Sekai?"
+4	"Well, I found a spot that looks like it might leak... Do you think you can do something about it, Makoto?"
+5	"A leak, huh... If I want to patch it properly I'd need tools, but we don't have any right now, so at best I could use grass and wood to..."
+6	"Anyway, take a look. It's a spot you can see from up in the loft."
+7	"Okay. Let's see..."
+8	"Yeah, there's a board here with a weird gap."
+9	"Right?"
+10	But if the back of it is sealed, it shouldn't leak from this gap...
+11	The board looks like it's coming loose. Maybe I'll take it off and peek behind it...
+12	"I'm gonna try taking the board off... hup."
+13	"Huh? When I took the board off, there's something stuck between the wall and the board... What's this?!"
+14	"How was the spot that looked like it'd leak?"
+15	"Yeah. The inner board was just coming loose, the wall itself is fine. Even if it rains, I don't think it'll leak."
+16	"Really? Thank goodness."
+17	"Instead, I guess you could say... I found something strange in the gap."
+18	"Something strange?"
+19	"Tools. A saw, a hammer, an awl... With all this, we won't have any trouble fixing leaks from now on."
+20	"Ahaha. You went looking for a leak and found something great."
+21	"Seriously."

@@ -1,0 +1,90 @@
+18	"Yeah, but... it's not big enough for everyone."
+19	"That's why! I'm saying the two of us should run away."
+27	"Okay. Let's run away together."
+29	"The fuel's fine, since we already brought some to the boat for the test run, but food and water..."
+31	"Are you sure?"
+36	Once the dinghy's engine burned through what little fuel it had, it sputtered and died.
+37	It stopped just short of the fishing boat, so I took a rope, got close to the water and climbed into the dinghy.
+48	Was this really the right thing to do?
+53	After that, we were found by a patrol boat and made it safely back to Japan.
+76	I heard secondhand that my old man went to the deserted island to rescue them.
+77	Rescue, nothing. Apparently he settled right in on the island and had a grand resort time with everyone until the end of spring break.
+78	Why secondhand? Because none of the ones left behind will say a single word to me anymore.
+81	I told them there were friends left on the island, so everyone made it back safe and sound. I think that's great.
+82	But somehow, everyone's looks feel cold.
+83	Of course. Someone went missing, and we abandoned them and ran off by ourselves.
+84	My friend Taisuke quietly told me there are rumors that we killed someone.
+88	Was this really the right thing to do?
+97	When I asked how she felt, she got mad at me and said, "You wanted to go home too!"
+98	That's true, but... was this really the right thing to do?
+1	"...Itou. I have a favor to ask."
+2	"A favor? Your favors are always a pain..."
+3	"Says the guy who always listens anyway."
+4	"I'll decide whether I can do it after I hear it. Go ahead, tell me."
+5	"Look... honestly, I can't stand living face-to-face with those girls anymore."
+6	"Whoa whoa whoa whoa! That got heavy fast!"
+7	"You don't know, Itou. What those girls are really like."
+8	"Uh, okay."
+9	"When you're not around, they're awful. They think no guy's watching, so... the way they... the way they..."
+10	"Okay, okay, I get it... calm down. Okay?"
+11	"Then will you do me a favor, Itou?"
+12	"I will... but make it something I can actually do, not just listening to you complain."
+13	"Yeah. It's something only you can do, Itou."
+14	"Something only I can do? Fine. Let's hear it."
+15	"Listen, let's run away together on the boat!"
+16	"Pfft?! Wh-what?!"
+17	"The boat you found before, it's already fixed, right?"
+20	"Eeeeeek?!"
+21	"It's fine, right? That's my favor!"
+22	"Wawawa... um... well..."
+24	Run away together
+25	Refuse
+28	"Yay! I knew you'd understand, Itou!"
+30	"I'll take care of that, so you take the boat out first, Itou."
+32	"Leave it to me."
+33	It felt like I'd been talked into this suddenly and forcefully, and I couldn't quite accept it, but...
+34	I waited for high tide, knocked out the supports, took the boat out to sea, and waited for Katou.
+35	About two hours after I set out, I saw Katou rowing out in the rubber dinghy from the boat we came on.
+38	"Sorry for the wait! I brought tons of food!"
+39	"Tons... Didn't everyone notice?"
+40	"Nope. I told everyone to meet up at the hot spring past the jungle because you were waiting there."
+41	"Hey, hey! I'm right here, you know?!"
+42	"It's fine. You know, um... a white lie?"
+43	"I don't think that fits this situation."
+44	"Don't worry about it. Okay, let's goooo!"
+45	"Sigh... No point worrying about it now. In that case, let's think about calling for rescue fast so everyone gets saved."
+46	"Right, right! That's the spirit."
+47	"Sigh..."
+49	I felt guilty leaving everyone behind, but that was mixed with excitement about a voyage with Katou and finally getting to go home.
+50	Of everyone who washed up on the island, Katou's the one I've known longest, and we understand each other. Among all these girls, she might be the friend I can relax around most.
+51	If my best friend's laughing that heartily, maybe things will work out... With that change of heart, I set the boat on its way.
+52	The sea and sky stretched out wide in every direction.
+54	Once we got back, Katou and I officially started dating. From the new term, we're an acknowledged couple.
+56	"No."
+57	"It's your fault, you know? This whole miserable situation on the island!"
+59	"Ugh."
+60	Katou's right...
+61	Of course. Everyone's been holding a grudge about my old man dragging them on this trip, and hiding it.
+62	"Sorry..."
+63	"Instead of apologizing, don't you think leaving the island and calling for help would be better for everyone?"
+64	"Yeah, I think you're right."
+65	"Right?"
+67	"My fault?!"
+68	"Obviously! Everyone's... about you..."
+69	"About me?!"
+70	"...Well, never mind that."
+71	"I guess they're mad that I'm the only guy and I'm useless..."
+72	"Yeah, something like that. Now that you get it, do what I say."
+73	"..."
+74	"Ahaha. Don't get so down."
+79	I'm glad I started dating Katou... but when I think about everyone else, was this really the right thing to do?
+86	Katou doesn't seem bothered, but it still nags at me that someone never came back.
+87	I love Katou, but... what is this unease?
+90	Katou seems to have heard the rumors too, and she's a little irritated.
+92	When I asked her how she felt, she got mad and said, "There's no way I'd do anything to my own sister!"
+93	I know that, but only people close to them know the Katou sisters actually get along. Some people only saw them bickering.
+94	I think that's how the rumors got blown out of proportion. Not that Katou would accept that.
+95	Still, why did Karen disappear...?
+100	"Okay, now that it's decided, get the boat ready. I'll gather water and food."
+101	"I..."
+102	I thought about refusing, but I guess I'd better do what Katou says...

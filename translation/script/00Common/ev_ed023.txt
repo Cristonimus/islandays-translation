@@ -1,0 +1,377 @@
+# Everyone escapes ending
+2	"If you keep doing it all lazy and slow like that, we'll never finish gathering shellfish."
+3	"I know, but... the radio yesterday kind of took the wind out of me... Are we really ever going home?"
+4	"Geez. If you say stuff like that... huh?"
+5	"Hm? What?"
+6	"...It's here."
+7	"It's here... You don't mean...?!"
+8	"Everyone!! A boat's come to get us!!"
+10	"If you look that sleepy, even the fish you catch will get away."
+11	"The radio thing yesterday took the wind out of me... In this mood, I won't catch anything anyway."
+12	"There are days like that. You just have to be patient... huh?"
+13	"What's wrong?"
+14	"It's here."
+15	"It's here... You don't mean...?!"
+16	"Everyone! I can see a rescue ship!"
+18	"If you look that sleepy, you'll miss the fishies."
+19	"I know, but the radio yesterday kind of took the wind out of me..."
+20	"Kokoro doesn't really get the radio stuff, but if we don't catch fish, we'll have nothing to eat... Huh?"
+21	"Did you find something?"
+22	"...It came."
+23	"It came... You don't mean...?!"
+24	"Yaaay! Everyone!! It's a ship! They came to rescue us!!"
+26	"Itou. If you're sleepy, I can sink you in the ocean."
+27	"Then I'd drown and sleep forever! The radio yesterday took the wind out of me, so leave me alone."
+28	"If we keep transmitting, eventually we'll get results... huh... no way?!"
+29	"What's wrong?"
+30	"...Looks like we got results."
+31	"Results... You don't mean...?!"
+32	"A sh-ship! They've come to get us!"
+34	"Itou. Pull yourself together already."
+35	"Even so, the radio yesterday was a real shock."
+36	"Getting all mopey over a radio. A ship will come eventually... whoa?!"
+37	"What's with that weird noise... huh?"
+38	"A ship... it's here."
+39	"Seriously?!"
+40	"Yaaaaaay!! We're saved!"
+42	"Itou. If you don't fix that slacker attitude already, I'm sinking you in the ocean."
+43	"Shut up. You don't get it, Kuroda. I thought the radio was our last hope..."
+44	"Ugh, annoying. Just transmit as many times as it takes, beep beep, bzzt bzzt... huh?"
+45	"Like something that simple would... wait, what's wrong?"
+46	"...That's a ship, right?"
+47	"A rescue ship?!"
+48	"No way! Is that really a rescue ship?! It's a ship! A ship's here!!"
+50	"Senpaaai. I know it's just the two of us, but you're slacking way too much."
+51	"The radio thing was a shock. You're the only one who understands my broken heart, Karen."
+52	"Mmm. Even if you cling to me like some loser boyfriend... oh?"
+53	"Hm? Spot some big prey?"
+54	"Not prey... that's a ship."
+55	"Help is... here?!"
+56	"Kyaaa!! It's here, it's here, it's here!! Now we can go home!!"
+58	"Makotooo. Aren't you a little too down?"
+59	"I mean, I thought that radio would work, but it looks like it didn't..."
+60	"That old radio's no good. If you want to use a radio that badly... huh?"
+61	"What? Are you saying you've got some radio hidden away, Ai?"
+62	"Never mind that, look! It's a ship!"
+63	"A rescue ship?! So the radio did get through!"
+64	"Hey, everyone! A ship's here!"
+66	Thank goodness...
+67	When we washed up on this island I didn't know what would happen... but somehow, we're getting off it.
+68	Just when I'd gotten used to fighting animals, exploring the island and living the castaway life... but I think our Island Days end here.
+69	From now on, I hope I can live a life where I get a little closer to girls.
+70	Even in such an extreme situation, I feel like I didn't get close to anyone...
+71	Still, we're making it home alive, so I shouldn't worry about that!
+72	Let's go home!!
+75	The ship that spotted the flare smoke slowly turned and headed toward the island.
+77	"*yaaawn*... So sleepy."
+79	"Senpai! We really get to go home, don't we!"
+80	"Yeah! We're all going home on that ship!"
+81	"Yes!"
+83	"Can we go home on that ship?"
+84	"Yeah! We can go home!"
+85	"Ehehe. Yaaay!!"
+87	"It's like a dream... We really get to go home, right?!"
+88	"Everyone's safe and we get to go home... I'm so glad!"
+89	"We did it, Onee-chan!"
+90	"I didn't know what would happen, but I'm so glad I believed in Senpai!"
+91	"Everyone, ready to board? If you dawdle, we'll leave you behind!"
+92	"Whoa whoa... e-everyone, I know you're happy, but you're getting too excited!"
+93	"Race you home!"
+94	"I'm getting home first!"
+95	"Jeez. The ship's not going anywhere, so calm down and get on board!!"
+97	When the ship arrived, everyone cheered and climbed aboard.
+98	Kiyoura seemed to wait until the very end in case Sekai came running, but I told her we'd come back to look for her.
+99	"Sekaiii! We'll... come back for you!"
+100	Unlike her usual quiet self, Kiyoura called out at the top of her lungs to Sekai, who must be somewhere on the island.
+101	I put my arm around Kiyoura's shoulders and helped her aboard, and the rescue ship slowly headed out to sea...
+103	When the ship arrived, everyone cheered and climbed aboard.
+104	Kokoro-chan seemed to wait until the very end in case her sister came, but I told her we'd come back to look for her.
+105	"Onee-chaaan! We'll... definitely come back for you!"
+106	Kokoro-chan called out at the top of her lungs to Kotonoha, who must be somewhere on the island.
+107	I put my arm around Kokoro-chan's shoulders and helped her aboard, and the rescue ship slowly headed out to sea...
+109	When the ship arrived, everyone cheered and climbed aboard.
+110	Kotonoha seemed to wait until the very end in case Kokoro-chan suddenly came back, but I told her we'd come back to look for her.
+111	"Kokorooo! We'll definitely come back for you!"
+112	Kotonoha called out at the top of her lungs to Kokoro-chan, who must be somewhere on the island.
+113	I put my arm around Kotonoha's shoulders and helped her aboard, and the rescue ship slowly headed out to sea...
+115	When the ship arrived, everyone cheered and climbed aboard.
+116	Sekai seemed to wait until the very end in case Setsuna came, but I told her we'd come back to look for her.
+117	"Setsunaaa! We'll definitely come back for you!"
+118	Sekai called out at the top of her lungs to Setsuna, who must be somewhere on the island.
+119	I put my arm around Sekai's shoulders and helped her aboard, and the rescue ship slowly headed out to sea...
+121	When the ship arrived, everyone cheered and climbed aboard.
+122	Karen seemed to wait until the very end in case her sister came, but I told her we'd come back to look for her.
+123	"Siiis! We'll definitely... definitely come back for you!"
+124	Karen called out at the top of her lungs to Katou, who must be somewhere on the island.
+125	I put my arm around Karen's shoulders and helped her aboard, and the rescue ship slowly headed out to sea...
+127	When the ship arrived, everyone cheered and climbed aboard.
+128	Ai murmured that Hikari might still come, but I pretended not to hear and pulled her close by the shoulders.
+129	"Kuroda-san..."
+130	Ai seemed to be thinking of Kuroda, who must be somewhere on the island.
+131	I helped Ai aboard, and the rescue ship slowly headed out to sea...
+133	When the ship arrived, everyone cheered and climbed aboard.
+134	Katou seemed to wait until the very end in case her sister came back, but I told her we'd come back to look for her.
+135	"Kareeen! How long are you gonna hide?! We'll come back, so stay well!!"
+136	Katou called out at the top of her lungs to her sister, who must be somewhere on the island.
+137	I put my arm around Katou's shoulders and helped her aboard, and the rescue ship slowly headed out to sea...
+139	When the ship arrived, everyone cheered and climbed aboard.
+140	Kuroda seemed to wait in case Ai came, but I told her we'd come back to look for her.
+141	"But... leaving only Yamagata-san behind is so sad..."
+142	Kuroda seemed to be thinking of Ai, who must be somewhere on the island.
+143	I put my arm around Kuroda's shoulders and helped her aboard, and the rescue ship slowly headed out to sea...
+145	When the ship arrived, everyone cheered and climbed aboard.
+146	Clinging to a thread of hope that Kiyoura would suddenly pop up with that cynical smile of hers, I stopped and looked back for a moment.
+147	Everyone already aboard called to me as I stood there, and though it tore at me, I boarded the rescue ship.
+148	We were one fewer than when we washed ashore, but the rescue ship carrying us cut briskly across the sea...
+150	When the ship arrived, everyone cheered and climbed aboard.
+151	Clinging to a thread of hope that Kuroda would suddenly pop up looking embarrassed, I stopped and looked back for a moment.
+152	Everyone already aboard called to me as I stood there, and though it tore at me, I boarded the rescue ship.
+153	We were one fewer than when we washed ashore, but the rescue ship carrying us cut briskly across the sea...
+155	When the ship arrived, everyone cheered and climbed aboard.
+156	Clinging to a thread of hope that Ai would suddenly pop up saying "Don't leave me behind", I stopped and looked back for a moment.
+157	Everyone already aboard called to me as I stood there, and though it tore at me, I boarded the rescue ship.
+158	We were one fewer than when we washed ashore, but the rescue ship carrying us cut briskly across the sea...
+161	We raced to the cottage, gathered everyone and headed for the beach.
+162	When we told them a rescue ship had come, everyone looked dumbfounded, but soon they realized it was true and rushed after me in a panic.
+163	And then we waited for the rescue ship to arrive.
+200	* ev_ed015 "Sekai's Ending" *
+201	"Mmn..."
+202	"Oh, he's awake."
+203	"Ah... I was asleep, huh."
+204	"Yeah. They said it'll take a while to reach port, so you can keep sleeping."
+205	"I see... It's funny. I woke up on a boat again, so I thought the whole castaway thing was a dream and we were still on our way to the island."
+206	"Ahaha. Like time rewound?"
+207	"If it rewound, that'd be scary. We made it back safe, but there were lots of dangers on that island. We might not have made it home alive."
+208	"I guess so. But it'd be fine no matter how many times it repeated."
+209	"Huh?"
+210	"No matter how many times it repeats, I'm destined to end up with you every time."
+211	"Haha. You're right."
+212	"I was scared when we washed up on that island, but thanks to it I got to be your girlfriend. Bless that deserted island."
+213	"Me too... Sekai was just a friend, and now we're like this. It was a happy trip, after all."
+214	"Exactly!"
+215	"Sekai. Thanks."
+216	"For what? Ufufu."
+217	And so, our Island Days came to an end.
+218	From here on... begin my days with Sekai, brought together by that deserted island.
+250	* ev_ed016 "Kotonoha's Ending" *
+251	"Makoto-kun."
+252	"Kotonoha."
+253	"It seems there's still a while until we reach port."
+254	"I see. But this means we're going home, right?"
+255	"Yes."
+256	"I still can't believe it. Somewhere in my heart, I thought we'd be stuck on that island forever."
+257	"I wouldn't have minded that."
+258	"Whoa, whoa."
+259	"Because if I hadn't grown closer to you on that island, Makoto-kun, I'd still just be the girl from the class next door."
+260	"Well, that's true, but..."
+261	"So for me, that island is a matchmaking island."
+262	"Kotonoha..."
+263	"From the moment you told me you loved me, Makoto-kun, I thought I wouldn't mind spending the rest of my life with you on that island."
+264	"The r-rest of your life? Is that a propo..."
+265	"Ufufu."
+266	"Yeah... I guess I should be grateful too. To that island for bringing us together, so I could be with you, Kotonoha."
+267	"Yes. Someday... let's go back. To that deserted island."
+268	"Whaat?"
+269	"Just the two of us, next time."
+270	"Ah... yeah!"
+271	And so, our Island Days came to an end.
+272	From here on... begin my days with Kotonoha, brought together by that deserted island.
+300	* ev_ed017 "Kokoro's Ending" *
+301	"Hey, Makoto-kun! The island's getting farther and farther away!"
+302	"Kokoro-chan. It's dangerous, so settle down a bit."
+303	"Ehh. I'm fine! 'Cause you're holding me up, Makoto-kun!"
+304	"Well, yeah, but..."
+305	"Or are you the kind of mean person who'd throw his dearest girlfriend into the sea?"
+306	"Ugh. I-I know. Like I'd ever let go!"
+307	"Riiight?"
+308	"...Like I'd ever let go of the feel of these thighs."
+309	"Huh? What?"
+310	"Nothing. I just said it was a nice island."
+311	"Right! It's the island that made Kokoro and you love each other! Of course it's the best!"
+312	"Yeah... Normally there's no way you'd ever go out with me, Kokoro-chan."
+313	"That's not true. Kokoro's been curious about you ever since Onee-chan told me about you."
+314	"Me too. Ever since Kotonoha told me she had a little sister, I wondered what she was like."
+315	"So what was she like?"
+316	"Isn't it obvious?! Honestly... Kokoro-chan is the best!"
+317	"Ahaha. Makoto-kun, I love you sooo much!"
+318	And so, our Island Days came to an end.
+319	From here on... begin my days with Kokoro-chan, brought together by that deserted island.
+350	* ev_ed018 "Setsuna's Ending" *
+351	"Itou. The island's about to disappear."
+352	"Yeah. Now that we're actually leaving, it feels a little lonely. Even though some pretty dangerous stuff happened."
+353	"Yeah. It's the island that brought us together."
+354	"Right. I never thought I'd end up going out with you, Kiyoura."
+355	"Hey, Itou. Will you grant me a request?"
+356	"What is it? Don't keep me in suspense."
+357	"When we get back... we'll go out properly, right?"
+358	"Yeah. Forget when we get back, I thought we were already going out."
+359	"Yeah. Me too."
+360	"Right."
+361	"So there's one request I absolutely need you to grant."
+362	"Okay, okay. Let's hear it."
+363	"Well. Since we're going out, I want to call each other by name properly."
+364	"By name... Well, that makes sense. Then I'll call you Setsuna."
+365	"Nope."
+366	"Huh? Why not?"
+367	"Set-chan."
+368	"Come again?"
+369	"And you're Mako-chan, Itou."
+370	"Ugh. That's way too embarrassing!"
+371	"If you don't like it, then a kiss."
+372	"Right now?!"
+373	"A smooch, in front of everyone."
+374	"Ugh..."
+375	"Choose."
+376	"S... Set-chan."
+377	"Well done. Here's your reward."
+378	"Whoa! Hey!"
+379	"*smooch*"
+380	And so, our Island Days came to an end.
+381	From here on... begin my days with Setsuna, brought together by that deserted island.
+400	* ev_ed019 "Otome's Ending" *
+401	"The island's disappeared."
+402	"Yeah. Once help came, it was over in no time."
+403	"When we washed up on that deserted island I didn't know what would happen, but thanks to it, we got to start going out."
+404	"Yeah. I almost want to thank that island."
+405	"Mm-hm!"
+407	"Ah! Sis, what are you doing?!"
+408	"What? The island we were on is disappearing, so I was just watching it, feeling a little sentimental."
+409	"Not that! Why are you all lovey-dovey with Senpai? That's not like you, Sis."
+410	"Well... you know?"
+411	"Listen, Karen. The truth is... Otome and I decided to go out."
+412	"Whaaaat?!"
+413	"So that's how it is. Sorry, Karen."
+414	"Whaaat? Nobody told me! A-and why are you calling Sis by her first name, Otome..."
+415	"Makoto and I talked about telling you once we got off the island safely."
+416	"S-Sis is calling Senpai by his first name too... Senpai! Sis is tricking you!"
+417	"No way. We've known each other forever, even before we started dating. There's no way she could trick me."
+418	"Uu... uu..."
+419	"Karen?"
+420	"Waaaaaah!!"
+421	"Ah! Karen!"
+422	"It's fine, it's fine. She'll calm down soon enough."
+423	"I wonder..."
+424	"Ufufu. I can't wait for the new term. Let's walk to school together every morning."
+425	"Yeah."
+426	"Makoto. I'm never letting you go!"
+427	And so, our Island Days came to an end.
+428	The new term of our second year... begins my days with Otome, brought together by that deserted island.
+430	"The island that brought us together can't be a bad island. We'll definitely come back."
+431	"Yeah. We have to come back for Karen."
+432	"Karen... please be alive!"
+433	"When Karen comes back, we have to be ready to welcome her, so close she gets jealous."
+434	"Right. Close enough to make Karen pout!"
+435	We huddled together, and even after the island grew small and finally vanished, we kept on watching.
+436	And so, our Island Days came to an end.
+437	The new term of our second year... begins my days with Katou, brought together by that deserted island.
+450	* ev_ed020 "Hikari's Ending" *
+451	"Itou. Look, look. The island's about to disappear."
+452	"Now that we're actually leaving, it feels a little lonely. Even though some pretty dangerous stuff happened."
+453	"Right? I mean, it's the island that brought us together."
+454	"Before we came to that island, I never thought I'd end up going out with you, Kuroda."
+455	"Ahaha. Me neither! I used to think, if there's a girl who'd date a dope like you, I'd love to meet her!"
+456	"Harsh."
+457	"Fufu. Hey, on the island, you did almost all the cooking, right?"
+458	"Yeah. Everyone was like, 'I've never cooked before!' and dumped it on me... That was cruel."
+459	"It wasn't just us being lazy. It was because your cooking was delicious, Itou."
+460	"Well, you did say so, and seeing everyone's happy faces saying 'delicious, delicious' makes it worth cooking."
+461	"I didn't know you were good at cooking, Itou. It surprised me."
+462	"It's just me and my mom at home, and she's a bad cook, so I learned from a cooking teacher like my life depended on it."
+463	"Huh. And you can make any kind of food?"
+464	"On the island, there was more I couldn't make than I could, with no proper cookware, but as long as I have decent tools, seasonings and ingredients."
+465	"Then... sweets too?"
+466	"My little sister loves sweet stuff, so she's made me make most things. Whenever a dessert shows up on TV, she begs, 'I want that!'"
+467	"Itou, you're a real patissier?!"
+468	"Like I said, I've never made anything complicated that needs a real oven!"
+469	"But you could do that too, if you had the tools, right?"
+470	"Well, probably."
+471	"Fufufu..."
+472	"Wh-what?"
+473	"Nothing, I just think we're going to make the best couple."
+474	"Huh? What are you talking about?"
+475	"Never mind, never mind. Ooh, I can't wait to get back to Japan! Dad's gonna be thrilled."
+476	"Hey! What does your dad have to do with it?! Aren't you getting ahead of yourself?!"
+477	And so, our Island Days came to an end.
+478	After that, days of being worked half to death at the pastry shop Kuroda's parents run awaited me, but...
+479	From there... began my days with Kuroda, brought together by that deserted island.
+500	* ev_ed021 "Karen's Ending" *
+501	"Senpai. Look, look! The island's gotten so tiny already."
+502	"So it has."
+503	"Geez! You're Karen's boyfriend, Senpai, so you have to hug me tighter and act more like lovers."
+504	"O-okay."
+505	"Nyufufu. You can press up against my back even more, you know?"
+506	"H-hey."
+507	"I'll even let your arms around me press in more."
+508	"That makes me happy, but... that's not the point. Look, everyone's glares are killing me."
+509	"Of course they are. We're showing off for them."
+510	"Gwah. You're doing it on purpose?!"
+511	"Natch!"
+513	"Look... ugh. Katou's glaring so hard..."
+514	"I especially have to show off plenty for Sis..."
+516	"Ugh. Everyone's glares are killing me..."
+517	"People from your school get more chances to be around you, Senpai, so I have to nip it in the bud now."
+519	"Sigh. This is a problem."
+520	"Is it such a problem that Karen loves you, Senpai?"
+521	"That's not it... argh! Fine. I get it. You want lovey-dovey, I'll give you lovey-dovey."
+522	"Kyaa! Senpai, where are you touching? Nooo! You perv!"
+523	"Ugh. I'm scared of the new term when we get back..."
+524	And so, our Island Days came to an end.
+525	From here on... begin my days with Karen, brought together by that deserted island.
+550	* ev_ed022 "Ai's Ending" *
+551	"Makoto. I just asked the captain, and he said it'll still be a while until we reach port."
+552	"Ai, you were talking to the captain like it was nothing."
+553	"Yeah. He's worried about us. He's a nice person, you know?"
+554	"No, that's not what I mean... You were just chatting away. That wasn't English, was it?"
+555	"No. The captain seems to speak English too, so why don't you try talking to him in English?"
+556	"N-no... I'm bad at English too."
+557	"But we study it in class at school..."
+558	"I just sleep through class because it's boring, and even if I were awake, I don't think anyone can actually speak it."
+559	"You think so...? I'm not that good at English myself."
+560	"...Just what languages can Ai speak?"
+562	"Geez! You and Yamagata-san have been way too lovey-dovey for no reason. Confiscating your glasses!"
+563	"Ah! Karen-san."
+564	"Hey, Karen. Don't play too many pranks."
+565	"Ahh! Senpai's taking Yamagata-san's side. I'm telling Sis!"
+566	"Oh no..."
+567	"Look. Yama... I mean, Ai and I are going out. It's none of your or Katou's business, so leave us alone."
+568	"Huh?!"
+569	"Um... I was going to say it once we got there."
+570	"Whaaaaat?! Nobody told me! A-and why are you calling Yamagata-san by her first name, Ai..."
+571	"Makoto and I used to call each other by our first names back then, you know? We just went back to how it was before..."
+572	"Y-Yamagata-san's calling Senpai by his first name too... Senpai! Yamagata-san is tricking you!"
+573	"No way. As you know, we've known each other since middle school. There's no way she could trick me."
+574	"Uu... uu..."
+575	"Karen-san?"
+576	"Waaaaaah!!"
+577	"Ah! Karen!"
+578	"It can't be helped... That'll probably get word to Katou-san too."
+579	"Is that okay...?"
+580	"All I can do now is work hard so everyone accepts me and Makoto."
+581	"Yeah. I'll work hard to become a man worthy of you too, Ai."
+582	"What's that supposed to mean?"
+583	"On that island, I found out how useless I am and how amazingly capable you are at living, Ai... Closing that gap is gonna be tough."
+584	"Geez. I like you just the way you are, Makoto."
+585	"You think so?"
+586	"Yeah! Makoto, I love you!"
+587	And so, our Island Days came to an end.
+588	I feel like Ai shone much brighter over there, but even so, she's following me back to our life, to my side.
+589	The new term of our second year... begins my days with Ai, brought together by that deserted island.
+591	"The island that brought us together can't be a bad island. We'll definitely come back."
+592	"Yeah. We have to come back for Karen-san."
+593	"Karen... please be alive!"
+594	"Makoto, you really adored Karen-san, didn't you."
+595	"Yeah. She looked up to me so much, always 'Senpai, Senpai'... So why..."
+597	"That's why... and yet."
+598	"Huh? Did you say something?"
+599	"No. Maybe it was the waves or the boat."
+600	"I see. We are going pretty fast."
+601	"Yeah. I hope we get there soon."
+602	"Yeah. I want to get home soon."
+603	"Makoto. When we get home, look only at me. Otherwise..."
+604	"Of course."
+605	"Yeah. That's right... Makoto, I love you."
+607	"Karen-san..."
+609	We huddled together, and even after the island grew small and finally vanished, we kept on watching.
+610	And so, our Island Days came to an end.
+611	The island was searched several more times after that, but Karen was never found.
+612	But we can't spend forever in grief... With my memories of Karen in my heart, my days with Ai, brought together by that deserted island, begin.

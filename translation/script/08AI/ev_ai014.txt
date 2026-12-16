@@ -1,0 +1,13 @@
+# Old cottage (Ai)
+1	"Phew... We've walked a long way."
+2	"Yeah. Um, I don't think we need to go that deep into the forest."
+3	"You think? You go around to all sorts of places on your own, don't you, Ai?"
+4	"Not really. When I'm with other people, I often get separated and end up on my own, so everyone just says that..."
+5	"Is that so? Everyone says you charge ahead on your own... hm?"
+6	"This is... our cottage?! What on earth happened?!"
+7	"Look closely! That's an older cottage that just looks similar."
+8	"Now that you mention it... so it's a different cottage."
+9	"It's got nothing to do with us, and it looks dangerous, so let's go."
+10	"For today, let's just remember where it is and head back. But there seems to be something inside."
+11	"You think so? It just looks like an abandoned house to me."
+12	"Either way, we have to report to everyone."

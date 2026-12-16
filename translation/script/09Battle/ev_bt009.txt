@@ -1,0 +1,11 @@
+1	I heard a beast howl. Everyone instantly grabbed whatever could be a weapon and looked around.
+2	Luckily, the beasts don't seem to be attacking right away. But low growls are rising all around, as if answering the call.
+3	Let's make the foolish beasts who wanted us for dinner regret it.
+5	"All right, leave it to the great Sekai!!"
+7	"Here I go. Makoto-kun, I'm counting on you."
+9	"All right. I'm gonna do my best too!"
+11	"You'll be fine, Itou. I'll do my best too... I believe you can give good orders."
+13	"Okay, time to show them what I've really got. Is that overkill against mere beasts? Ahaha."
+15	"Well, I'll show them what I can do. Just relax and leave it to me, Itou."
+17	"Senpai! Let's beat them quick and then play with Karen!"
+19	"Stay calm. It's nothing much. I think we can drive them off quickly."

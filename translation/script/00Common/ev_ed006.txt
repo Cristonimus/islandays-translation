@@ -1,0 +1,56 @@
+# Elopement ending (Sekai)
+1	"...I've had enough."
+2	"Huh?"
+3	"I'm sick and tired of this place."
+4	"Um... Sekai-san?"
+5	"I'm done living face-to-face with those girls."
+6	"Well... there are some people you don't click with. Yeah."
+7	"Hey, Makoto."
+8	"Y-yes?"
+9	"Let's run away from this island together."
+10	"But... how?"
+11	"There's the boat you repaired."
+12	"Yeah, but... it's not big enough for everyone."
+13	"That's why! I'm saying the two of us should run away."
+14	"Whaaaaat?!"
+15	"It's okay, right?"
+16	"Well... um..."
+17	"Okay. Let's run away together."
+18	"Makoto! I'm so happy!"
+19	Sekai looked more serious than ever, and I felt like I had to go with her.
+20	"The fuel's fine, since we already brought some to the boat for the test run, but food and water..."
+21	"I'll take care of that, so you take the boat out first, Makoto."
+22	"Are you sure?"
+23	"Leave it to me."
+24	I waited for high tide, knocked out the supports, took the boat out to sea, and waited for Sekai.
+25	About two hours after I set out, I saw Sekai rowing out in the rubber dinghy from the boat we came on.
+26	Once the dinghy's engine burned through what little fuel it had, it sputtered and died.
+27	It stopped just short of the fishing boat, so I took a rope, got close to the water and climbed into the dinghy.
+28	"Ehehe. I brought lots of food."
+29	"Nobody noticed?"
+30	"Nope. I set fire to the old cottage, and everyone rushed over there, so the cottage was empty and I could take whatever I wanted."
+31	"I-is that okay?"
+32	"The old cottage was an abandoned ruin nobody used. It's no big deal."
+33	"If you say so..."
+34	"Come on, let's go."
+35	"Yeah... No point worrying about it now."
+36	"Let's go home. Just the two of us!"
+37	"Y-yeah."
+38	Was this really the right thing to do?
+39	I felt guilty leaving everyone behind, but that was mixed with excitement about a voyage with Sekai and finally getting to go home.
+40	After that, we were found by a patrol boat and made it safely back to Japan.
+41	Once we got back, Sekai and I officially started dating. From the new term, we're an acknowledged couple.
+43	I heard secondhand that my old man went to the deserted island to rescue them.
+44	Rescue, nothing. Apparently he settled right in on the island and had a grand resort time with everyone until the end of spring break.
+45	Why secondhand? Because none of the ones left behind will say a single word to me anymore.
+46	I love Sekai, but... when I think about everyone else, was this really the right thing to do?
+48	I told them there were friends left on the island, so everyone made it back safe and sound. I think that's great.
+49	But somehow, everyone's looks feel cold.
+50	Of course. Someone went missing, and we abandoned them and ran off by ourselves.
+51	My friend Taisuke quietly told me there are rumors that we killed someone.
+53	Sekai doesn't seem bothered, but it still nags at me that someone never came back.
+54	I love Sekai, but... what is this unease?
+55	Was this really the right thing to do?
+57	Sekai seems to have heard the rumors too, and they're really getting to her.
+58	When I asked how she felt, she got mad at me and said, "You wanted to go home too!"
+59	That's true, but... was this really the right thing to do?

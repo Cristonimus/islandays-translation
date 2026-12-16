@@ -1,0 +1,11 @@
+1	Before I knew it, the smell of beasts filled the air.
+2	I don't know when we got surrounded. As I kept watch, I saw the shadow of a large beast in the distance.
+3	There's even something like a lord leading the ferocious beasts. We don't stand a chance as we are now. What do we do...?
+5	"Hyeee. Wh-what do we do... Makoto, I'm scared."
+7	"Makoto-kun... I have a bad feeling about this."
+9	"Makoto-kun! What do we do~! Are we going to become the animals' dinner?!"
+11	"Itou... this is kind of bad. We might be in trouble."
+13	"Itou... what do we do? This is bad, right...? I'm getting scared."
+15	"Itou! This looks bad! Do something about it!"
+17	"Senpaaai! What do we do? Karen's in trouble!"
+19	"What do you think, Itou? I don't think we can get through this as we are now... No. I shouldn't be so negative."

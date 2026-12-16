@@ -1,0 +1,32 @@
+# Otome disappears
+1	"Mmn..."
+6	"Ah, Itou. You're up now?"
+7	"Yeah. Did something happen while I was asleep?"
+8	"...Itou. Did you wake up at all last night?"
+9	"Last night I fell asleep and slept like a log. I don't think I woke up once."
+10	"Right. The girls who woke up during the night said you seemed fast asleep too, so I guess..."
+11	"You guess what? Did something happen in the middle of the night?"
+12	"That's the problem... we don't know."
+13	"You don't know?"
+14	"When we woke up this morning, Katou-san was gone... And the girls who got up to use the bathroom at night all said she was already gone by then."
+15	"Katou's gone? What do you mean?!"
+16	"That's why we're all out looking for her right now, because we don't know!"
+17	"No way... Katou!!?"
+18	In the end, Katou never came back.
+24	Some said she'd secretly cut down trees, built a raft and escaped alone, but everyone knew that was impossible.
+25	Besides, Katou isn't the type to sneak off alone. If she ran, she'd definitely drag someone along. She's the big-sister type.
+26	And even if she had built a raft, setting out to sea without even knowing where to go from this island would be the same as dying.
+27	So Katou hadn't run away. Something had happened that kept her from coming back.
+34	"Katou... where did you go...? You're not the kind of person who'd leave Karen behind... Come back..."
+2	I woke up feeling strangely uneasy.
+3	No wonder. The atmosphere in the cottage was unusually restless.
+4	It wasn't the usual vague anxiety about when we'd ever get off this island. Everyone's face showed a closer, more immediate fear.
+5	"Hey... what's going on?"
+20	The lifeboat we'd been maintaining and the boat that washed ashore for repairs were both still there, so it didn't seem like she'd left the island.
+21	But even when we split up to search, we couldn't find a single trace of her, so it was hard to believe she'd been wandering lost on the island for days.
+23	The lifeboat we'd been maintaining was still drying out, untouched.
+29	Was she attacked by an animal? Did she stray into some dangerous part of the jungle? Or...
+30	Everyone was afraid to say out loud what might have happened to Katou... and so...
+31	We reluctantly admitted that we had no choice but to accept that Katou was gone.
+32	It shattered the hope, somewhere in our hearts, that someone would notice we were missing, come rescue us, and we'd all get to go home.
+33	It meant that every one of us had to face the fact that not just Katou, but we ourselves might not make it home alive.

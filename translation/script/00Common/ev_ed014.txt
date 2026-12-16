@@ -1,0 +1,46 @@
+# Solo escape ending
+1	It suddenly occurred to me.
+3	Sekai didn't disappear because of anyone. Maybe it was this suffocating situation that caused it...
+4	I'm afraid of Sekai's memory fading in everyone, and in me.
+5	It hurts to be the only one left in a world without Sekai, who always smiled at me and looked so happy.
+6	Thinking about Sekai, I couldn't forgive myself for failing to save her, or anyone else. I couldn't stand it. It hurt so much. I felt like I was going to lose my mind.
+8	Kotonoha didn't disappear because of anyone. Maybe it was this suffocating situation that caused it...
+9	I'm afraid of Kotonoha's memory fading in everyone, and in me.
+10	It hurts to be the only one left in a world without Kotonoha, who would look down shyly and give me a faint, bashful smile.
+11	Thinking about Kotonoha, I couldn't forgive myself for failing to save her, or anyone else. I couldn't stand it. It hurt so much. I felt like I was going to lose my mind.
+13	Setsuna didn't disappear because of anyone. Maybe it was this suffocating situation that caused it...
+14	I'm afraid of Setsuna's memory fading in everyone, and in me.
+15	It hurts to be the only one left in a world without Setsuna, who lived so bluntly and awkwardly, smiled cynically, yet smiled sweetly only for me.
+16	Thinking about Setsuna, I couldn't forgive myself for failing to save her, or anyone else. I couldn't stand it. It hurt so much. I felt like I was going to lose my mind.
+18	Otome didn't disappear because of anyone. Maybe it was this suffocating situation that caused it...
+19	I'm afraid of Otome's memory fading in everyone, and in me.
+20	It hurts to be the only one left behind in a world without Otome, who I'd known the longest of everyone who washed up here, my best friend, the one I could trust most.
+21	Thinking about Otome, I couldn't forgive myself for failing to save her, or anyone else. I couldn't stand it. It hurt so much. I felt like I was going to lose my mind.
+23	Hikari didn't disappear because of anyone. Maybe it was this suffocating situation that caused it...
+24	I'm afraid of Hikari's memory fading in everyone, and in me.
+25	It hurts to be the only one left in a world without Hikari, who seemed so rough and always picking fights, yet was the first to look out for me.
+26	Thinking about Hikari, I couldn't forgive myself for failing to save her, or anyone else. I couldn't stand it. It hurt so much, I wanted to cry. I felt like I was going to lose my mind.
+28	Ai didn't disappear because of anyone. Maybe it was this suffocating situation that caused it...
+29	I'm afraid of Ai's memory fading in everyone, and in me.
+30	It hurts to be the only one left in a world without Ai, who once couldn't fit in in Japan and opened up only to me, and who seemed so happy we'd become close again on this trip.
+31	Thinking about Ai, I couldn't forgive myself for failing to save her, or anyone else. I couldn't stand it. It hurt so much. I felt like I was going to lose my mind.
+33	When we first washed ashore, I was the only guy with eight girls, and I thought, "Hey, maybe this is a harem where I'm super popular?"
+34	No such luck. Eight queens and one servant. Not even a hint of popularity.
+35	Swamped by daily life, everyone's forgotten even to try to escape... Whenever I suggest doing something, they just make troubled faces and turn me down.
+36	Am I the only one who wants to escape...?
+37	Thinking about it, I started feeling worse and worse. Why am I in a place like this? When I thought that, the words slipped out.
+38	"I'm done... putting up with this all alone."
+40	Once I made up my mind, I headed straight for the fishing boat I'd kept maintained.
+41	The boat wasn't big enough for everyone, so it had been left unused, but for one person it was more than roomy enough.
+42	Before high tide, I carried water from the nearby spring into the boat's drinking tank and loaded fruit picked from the forest.
+43	Then, when the tide came in, I knocked down the supports I'd built during repairs.
+44	The boat sank a little under its own weight and floated gently on the sea, its waterline sitting high. Naturally, since I hadn't loaded much.
+45	I checked the draft marks, climbed aboard and started the engine. When the hot-bulb engine started its light putt-putt, the boat slowly began to move forward.
+46	I don't know the sea route, and I don't really know how to pilot a boat either.
+47	If things go wrong, I might run out of fuel, food and water out at sea and die.
+48	Even so, struggling until I dried up and died seemed far better than waiting here for this island to kill me.
+49	The boat moved on, and before long the island disappeared from view.
+50	"Haha... hahaha..."
+51	A hollow laugh, as if my heart had been emptied out, and the sound of the hot-bulb engine slowly melted into the sound of the waves...
+53	Worn out, I lashed out at everyone, and they started keeping their distance from me too.
+54	"...I can't take this anymore."

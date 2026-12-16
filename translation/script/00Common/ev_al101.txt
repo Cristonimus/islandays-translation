@@ -1,0 +1,28 @@
+# Out of food 2
+2	"Makoto-kuuun..."
+3	"Kokoro-chan. What's wrong?"
+4	"I'm hungry..."
+5	"Whaat?! What about breakfast?"
+6	When I checked the food storage, there was nothing piled up in it.
+7	Which means we ate all the food at dinner last night...
+8	"There wasn't even a single banana..."
+9	"Sigh... We already ran out once before and wasted a whole day gathering food. What are we doing?"
+10	"Waah... I-I'm sorry."
+11	"Ah, no. I wasn't scolding you, Kokoro-chan."
+12	"It's not anyone's fault. Let's bite the bullet and all gather food again. Go tell everyone."
+13	"Okay."
+14	And so, once again we spent a whole day with everyone searching for food.
+15	What are we doing... sigh.
+17	Hm? Karen's standing in front of the food storage with her head down.
+18	She seems a little different from usual. Maybe I'll talk to her...
+19	"Karen, why the long face? Is something worrying you?"
+20	"Well... it looks like we ate all the food at dinner yesterday."
+21	"Ugh?! Seriously?"
+22	"Sigh... We already ran out once before and wasted a whole day gathering food. What are we doing?"
+23	"Waaah... Senpai, I'm sorryyy..."
+24	"Whoa! Hey, Karen, don't cry! It's not your fault!"
+25	"Uuu... Really?"
+26	"Yeah. It's not anyone's fault. Let's bite the bullet and all gather food again. Go tell everyone."
+27	"I'll go tell them~"
+28	And so, once again we spent a whole day with everyone searching for food.
+29	What are we doing... sigh.

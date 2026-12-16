@@ -1,0 +1,243 @@
+# offset (v1.1 code.bin)	encoding	English (\n = newline)	# Japanese
+0x120480	u16	Ver. 1.1 - English Translation {VERSION}	# Ver. 1.1 (title screen; {VERSION} comes from translation/VERSION)
+0x86ab0	u16	All data will be erased.\nAre you sure?	# すべてのデータを初期化します。\nよろしいですか？
+0x8a4d8	u16	Choose a slot to save to.	# セーブする箇所を選んでください。
+0x8a50c	u16	Overwrite this data?	# データを上書きしますか？
+0x8a998	u16	Choose the data to load.	# ロードするデータを選んでください。
+0x8a9cc	u16	Load this data. Are you sure?	# データをロードします。よろしいですか？
+0x9668c	u16	Choose the data to delete.	# 削除するデータを選んでください。
+0x966c0	u16	Delete this data. Are you sure?	# データを削除します。よろしいですか？
+0xdb334	u16	Data deleted.	# データを削除しました。
+0xdc004	u16	Choose a stage to play.	# プレイするステージを選んでください。
+0x11cb50	u16	Save complete.	# セーブが完了しました。
+0x12edcc	u16	What should I do?	# 何をしようか？
+0x12ede8	u16	Makoto	# 誠 (name tag on the daily activity menu)
+0x1612fc	u16	Initializing...\nDo not turn off the power or\nremove the Game Card.	# 初期化しています。\n電源を切ったり、ゲームカードを抜いたり\nしないでください。
+0x16134c	u16	Erasing data...\nDo not turn off the power or\nremove the Game Card.	# データを初期化しています。\n電源を切ったり、ゲームカードを抜いたり\nしないでください。
+0x1613a4	u16	Deleting data...\nDo not turn off the power or\nremove the Game Card.	# データを削除しています。\n電源を切ったり、ゲームカードを抜いたり\nしないでください。
+0x1613fc	u16	Saving data...\nDo not turn off the power or\nremove the Game Card.	# データをセーブしています。\n電源を切ったり、ゲームカードを抜いたり\nしないでください。
+0x186038	u16	Burn	# 炎上
+0x18603e	u16	Pierce	# 貫通
+0x186050	u16	Anti-air	# 対空
+0x186056	u16	Reserve	# 予備
+0x18605c	u16	Blast	# 爆風
+0x186062	u16	Slow	# 鈍足
+0x186068	u16	Explore the ruins with Sekai	# 世界と廃屋を探索する
+0x18607e	u16	Explore the jungle with Sekai	# 世界と密林を探索する
+0x186094	u16	Explore the cave with Sekai	# 世界と洞窟を探索する
+0x1860aa	u16	Search the cottage with Sekai	# 世界とコテージを探索する
+0x1860c4	u16	Forage at the cape with Sekai	# 世界と岬で食糧調達する
+0x1860dc	u16	Forage in the forest with Sekai	# 世界と森で食糧調達する
+0x1860f4	u16	Work at the cottage with Sekai	# 世界とコテージで作業する
+0x18610e	u16	Try the radio with Sekai	# 世界と無線通信を試みる
+0x186126	u16	Explore the ruins with Kotonoha	# 言葉と廃屋を探索する
+0x18613c	u16	Explore the jungle with Kotonoha	# 言葉と密林を探索する
+0x186152	u16	Explore the cave with Kotonoha	# 言葉と洞窟を探索する
+0x186168	u16	Search the cottage with Kotonoha	# 言葉とコテージを探索する
+0x186182	u16	Forage on the beach with Kotonoha	# 言葉と海岸で食糧調達する
+0x18619c	u16	Forage in the forest with Kotonoha	# 言葉と森で食糧調達する
+0x1861b4	u16	Work at the cottage with Kotonoha	# 言葉とコテージで作業する
+0x1861ce	u16	Try the radio with Kotonoha	# 言葉と無線通信を試みる
+0x1861e6	u16	Explore the cape with Kokoro	# 心と岬を探索する
+0x1861f8	u16	Search the cottage with Kokoro	# 心とコテージを探索する
+0x186210	u16	Explore the beach with Kokoro	# 心と海岸を探索する
+0x186224	u16	Explore the spring with Kokoro	# 心と泉を探索する
+0x186236	u16	Forage at the cape with Kokoro	# 心と岬で食糧調達する
+0x18624c	u16	Forage on the beach with Kokoro	# 心と海岸で食糧調達する
+0x186264	u16	Work at the cottage with Kokoro	# 心とコテージで作業する
+0x18627c	u16	Repair the boat with Setsuna	# 刹那とボートを修理する
+0x186294	u16	Explore the cave with Setsuna	# 刹那と洞窟を探索する
+0x1862aa	u16	Search the cottage with Setsuna	# 刹那とコテージを探索する
+0x1862c4	u16	Explore the beach with Setsuna	# 刹那と海岸を探索する
+0x1862da	u16	Forage on the beach with Setsuna	# 刹那と海岸で食糧調達する
+0x1862f4	u16	Work at the cottage with Setsuna	# 刹那とコテージで作業する
+0x18630e	u16	Inspect the boat with Setsuna	# 刹那とボートを調査する
+0x186326	u16	Explore the ruins with Otome	# 乙女と廃屋を探索する
+0x18633c	u16	Explore the jungle with Otome	# 乙女と密林を探索する
+0x186352	u16	Search the cottage with Otome	# 乙女とコテージを探索する
+0x18636c	u16	Explore the forest with Otome	# 乙女と森を探索する
+0x186380	u16	Forage on the beach with Otome	# 乙女と海岸で食糧調達する
+0x18639a	u16	Forage in the forest with Otome	# 乙女と森で食糧調達する
+0x1863b2	u16	Work at the cottage with Otome	# 乙女とコテージで作業する
+0x1863cc	u16	Repair the boat with Hikari	# 光とボートを修理する
+0x1863e2	u16	Explore the cave with Hikari	# 光と洞窟を探索する
+0x1863f6	u16	Explore the beach with Hikari	# 光と海岸を探索する
+0x18640a	u16	Forage at the cape with Hikari	# 光と岬で食糧調達する
+0x186420	u16	Forage on the beach with Hikari	# 光と海岸で食糧調達する
+0x186438	u16	Forage in the forest with Hikari	# 光と森で食糧調達する
+0x18644e	u16	Work at the cottage with Hikari	# 光とコテージで作業する
+0x186466	u16	Inspect the boat with Hikari	# 光とボートを調査する
+0x18647c	u16	Explore the cape with Karen	# 可憐と岬を探索する
+0x186490	u16	Search the cottage with Karen	# 可憐とコテージを探索する
+0x1864aa	u16	Explore the beach with Karen	# 可憐と海岸を探索する
+0x1864c0	u16	Explore the spring with Karen	# 可憐と泉を探索する
+0x1864d4	u16	Forage at the cape with Karen	# 可憐と岬で食糧調達する
+0x1864ec	u16	Forage on the beach with Karen	# 可憐と海岸で食糧調達する
+0x186506	u16	Work at the cottage with Karen	# 可憐とコテージで作業する
+0x186520	u16	Explore the ruins with Ai	# 愛と廃屋を探索する
+0x186534	u16	Explore the jungle with Ai	# 愛と密林を探索する
+0x186548	u16	Explore the cave with Ai	# 愛と洞窟を探索する
+0x18655c	u16	Search the cottage with Ai	# 愛とコテージを探索する
+0x186574	u16	Explore the forest with Ai	# 愛と森を探索する
+0x186586	u16	Forage at the cape with Ai	# 愛と岬で食糧調達する
+0x18659c	u16	Forage in the forest with Ai	# 愛と森で食糧調達する
+0x1865b2	u16	Work at the cottage with Ai	# 愛とコテージで作業する
+0x1865ca	u16	Stage 10	# ステージ１０
+0x1865d8	u16	Stage 1	# ステージ１
+0x1865e4	u16	Stage 2	# ステージ２
+0x1865f0	u16	Stage 3	# ステージ３
+0x1865fc	u16	Stage 4	# ステージ４
+0x186608	u16	Stage 5	# ステージ５
+0x186614	u16	Stage 6	# ステージ６
+0x186620	u16	Stage 7	# ステージ７
+0x18662c	u16	Stage 8	# ステージ８
+0x186638	u16	Stage 9	# ステージ９
+0x186644	u16	Boat Repair	# ボートの修理
+0x186652	u16	Yamagata in the Forest	# 森の中の山県
+0x186660	u16	Ending: The Price of Twintails	# エンド「ツインテールの代償」
+0x18667e	u16	Ending: Amazing Grade-Schooler	# エンド「アメイジング小学生」
+0x18669c	u16	Ending: A Shining Escape	# エンド「輝ける逃避行」
+0x1866b4	u16	Ending: A Beloved Soup, Offered	# エンド「愛しきスープを捧ぐ」
+0x1866d2	u16	Ending: Stay Just as You Are	# エンド「そのままの君でいて」
+0x1866f0	u16	Ending: Kept in the Bedding	# エンド「褥に囲われて」
+0x186708	u16	Ending: Dinner for Four	# エンド「会食は四人で」
+0x186720	u16	Ending: Children	# エンド「子ども」
+0x186732	u16	Ending: Makoto Paradise	# エンド「誠パラダイス」
+0x18674a	u16	Ending: Island Days	# エンド「アイランデイズ」
+0x186764	u16	Ending: Sweet Lover	# エンド「甘い恋人」
+0x186778	u16	Ending: My Twintailed Lover	# エンド「ツインテールの恋人」
+0x186796	u16	Ending: My Ponytailed Lover	# エンド「ポニーテールの恋人」
+0x1867b4	u16	Ending: Wild Life	# エンド「ワイルドライフ」
+0x1867ce	u16	Ending: World Escape	# エンド「ワールドエスケープ」
+0x1867ec	u16	Ending: Summer Dream	# エンド「サマードリーム」
+0x186806	u16	Ending: Ponytail Voyage	# エンド「船旅ポニーテール」
+0x186822	u16	Ending: Kotonoha's Voyage	# エンド「言葉の船路」
+0x186838	u16	Ending: Island of Blessings	# エンド「祝福の島」
+0x18684c	u16	Ending: Set-chan & Mako-chan's Island	# エンド「せっちゃんとまこちゃんの島」
+0x186872	u16	Ending: Helicopter Lover	# エンド「ヘリコプターラバー」
+0x186890	u16	Otome and Ai 1	# 乙女と愛１
+0x18689c	u16	Setsuna and Hikari 1	# 刹那と光１
+0x1868a8	u16	Prologue 1	# プロローグ１
+0x1868b6	u16	Otome and Ai 2	# 乙女と愛２
+0x1868c2	u16	Setsuna and Hikari 2	# 刹那と光２
+0x1868ce	u16	Prologue 2	# プロローグ２
+0x1868dc	u16	Prologue 3	# プロローグ３
+0x1868ea	u16	Prologue 4	# プロローグ４
+0x1868f8	u16	Ai After Bathing	# 水浴び後の愛
+0x186906	u16	Ai Falls in the Swamp	# 沼に落ちる愛
+0x186914	u16	Encounter with the Lord	# ヌシとの遭遇
+0x186922	u16	Changing Clothes	# 着替え
+0x18692a	u16	Hikari Wakes Up	# 目を覚ました光
+0x18693a	u16	Hikari's Kiss	# キスをする光
+0x186948	u16	Hikari Closes In	# 迫る光
+0x186950	u16	Kotonoha on the Cliff	# 崖の上の言葉
+0x18695e	u16	Kotonoha Falls	# 落下する言葉
+0x18696c	u16	Kotonoha Cornered	# 追いつめられる言葉
+0x186980	u16	Kotonoha Caught	# 抱きとめられる言葉
+0x186994	u16	Kotonoha Closes In	# 迫る言葉
+0x18699e	u16	Sekai Looks Down	# うつむく世界
+0x1869ac	u16	Kotonoha and Sekai	# 言葉と世界
+0x1869b8	u16	Sekai Embraced	# 抱きしめられる世界
+0x1869cc	u16	Getting a Head Start	# 抜け駆け
+0x1869d6	u16	Otome Targeted by Ai	# 愛に狙われる乙女
+0x1869e8	u16	Swimming in the Sea	# 海水浴
+0x1869f0	u16	Otome's Confession	# 乙女の告白
+0x1869fc	u16	A Ship Spotted	# 船影発見
+0x186a06	u16	Boat Found	# ボート発見
+0x186a12	u16	Karen Bursts into Tears	# 泣きだす可憐
+0x186a20	u16	Otome and Karen Peek	# 覗き込む乙女と可憐
+0x186a34	u16	Kokoro and Karen Bathing	# 水浴びする心と可憐
+0x186a48	u16	Karen Closes In	# 迫る可憐
+0x186a52	u16	Otome and Makoto	# 乙女と誠
+0x186a5c	u16	Karen and Makoto	# 可憐と誠
+0x186a66	u16	Setsuna and Makoto	# 刹那と誠
+0x186a70	u16	Makoto Witnesses a Fall	# 落下を目撃する誠
+0x186a82	u16	Sekai and Setsuna	# 世界と刹那
+0x186a8e	u16	Setsuna Flustered	# 焦る刹那
+0x186a98	u16	Setsuna Falls into the Pit	# 室に落ちる刹那
+0x186aa8	u16	A Kiss with Ai	# 愛とのキス
+0x186ab4	u16	A Kiss with Kotonoha	# 言葉とのキス
+0x186ac2	u16	A Kiss with Kokoro	# 心とのキス
+0x186ace	u16	Kokoro's Hug	# 抱きつく心
+0x186ada	u16	Kotonoha and Kokoro	# 言葉と心
+0x186ae4	u16	Hot Spring	# 温泉
+0x186aea	u16	Call for Rescue	# 救助要請
+0x186af4	u16	View the CGs you have unlocked.	# ゲーム中のCGを見ることができます。
+0x186b1a	u16	See which endings you reached.	# 達成したエンディングを確認できます。
+0x186b40	u16	Choose a stage and play a battle.	# ステージを選んでバトルをプレイできます。
+0x186b6a	u16	Return to the title screen.	# タイトルに戻ります。
+0x186b80	u16	Erase all data.	# すべてのデータを初期化します。
+0x186ba0	u16	Delete play data.	# プレイデータを削除します。
+0x186bbc	u16	Change the music volume.	# BGMの大きさを変更します。
+0x186bda	u16	Change the voice volume.	# ボイスの大きさを変更します。
+0x186bf8	u16	Change the sound effect volume.	# 効果音の大きさを変更します。
+0x186c16	u16	Change the text speed.	# メッセージ速度を変更します。
+0x186c34	u16	■Debugging■\nPole To Win Co., Ltd.\n\n\n■Production Support■\nSTACK Co., Ltd.\n有限会社スプロケ（安部　理一郎）	# ■デバッグ■\nポールトゥウィン株式会社\n\n\n■制作協力■\n有限会社スタック\n有限会社スプロケ（安部　理一郎）
+0x186cbc	u16	■Voice Recording Engineers■\n村上　和紀 (Rock'n Banana)\n平松　功光 (Rock'n Banana)\n\n\n■Voice Editing■\n安部　航介 (Rock'n Banana)	# ■ＣＶ音声録音エンジニア■\n村上　和紀(ロックンバナナ)\n平松　功光(ロックンバナナ)\n\n\n■ＣＶ音声編集■\n安部　航介(ロックンバナナ)
+0x186d48	u16	■Voice Production Managers■\n村松　久進\n関谷　友恒\n\n\n■Casting Support■\n磯崎　絵里 (Yellowtail)\n\n\n■Voice Recording Studio■\nR/B2 STUDIO	# ■ＣＶ音声制作進行■\n村松　久進\n関谷　友恒\n\n\n■キャスティング協力■\n磯崎　絵里（イエローテイル）\n\n\n■ＣＶ録音スタジオ■\nＲ／Ｂ２　ＳＴＵＤＩＯ
+0x186efe	u16	■Cast■\nKaren Katou: 中山依里子\n\nOtome Katou: 岩村琴美\n\nAi Yamagata: 小林眞紀\n\nHikari Kuroda: 田中涼子	# ■キャスト■\n加藤可憐：中山依里子\n\n加藤乙女：岩村琴美\n\n山県愛：小林眞紀\n\n黒田光：田中涼子
+0x186f60	u16	■Sound Director■\n林　康\n\n\n■Sound Creators■\n林　康\n永田　大祐	# ■サウンドディレクター■\n林　康\n\n\n■サウンドクリエイター■\n林　康\n永田　大祐
+0x186fb4	u16	■Voice Production■\nRock'n Banana Co., Ltd.\n\n\n■Voice Production Producer■\nMas Sawada	# ■ＣＶ音声制作■\n有限会社ロックンバナナ\n\n\n■ＣＶ音声制作プロデューサー■\nMas　Sawada
+0x187018	u16	■Graphics Chief■\n高島こよみ\n\n\n■Graphics■\nトン太\n\nTeam OkaOka	# ■グラフィックチーフ■\n高島こよみ\n\n\n■グラフィック■\nトン太\n\nTeam　OkaOka
+0x187074	u16	■Programming■\n河内孝公\n濱谷次郎\n\n\n■Movie Production■\n奈良島未来	# ■プログラム■\n河内孝公\n濱谷次郎\n\n\n■ムービー制作■\n奈良島未来
+0x1870ba	u16	■Producer■\n増渕佳人\n\n\n■Director■\n松岡祐樹\n\n\n■Planners■\n松岡祐樹\n矢野吉律	# ■プロデューサー■\n増渕佳人\n\n\n■ディレクター■\n松岡祐樹\n\n\n■プランナー■\n松岡祐樹\n矢野吉律
+0x187120	u16	■Scenario■\nメイザーズぬまきち\n\n\n■Character Design & Key Art■\nごとうじゅんじ\n\n\n■Drama Part Scenario■\n秋月ひろ	# ■脚本■\nメイザーズぬまきち\n\n\n■キャラクターデザイン・原画■\nごとうじゅんじ\n\n\n■ドラマパート脚本■\n秋月ひろ
+0x187196	u16	■Finishing■\nFAI International\n\n\n■Background Art■\nエム・クリエイト (Team Oota)\nBEATRIXX Inc.\n株式会社フーモア	# ■仕上げ■\nFAI International\n\n\n■背景制作■\nエム・クリエイト（チーム オオタ）\nBEATRIXX株式会社\n株式会社フーモア
+0x187228	u16	■Cast■\nSekai Saionji: 河原木志穂\n\nKotonoha Katsura: 岡嶋　妙\n\nKokoro Katsura: やなせなつみ\n\nSetsuna Kiyoura: 井本ケイ	# ■キャスト■\n西園寺世界：河原木志穂\n\n桂言葉：岡嶋　妙\n\n桂心：やなせなつみ\n\n清浦刹那：井本ケイ
+0x18728e	u16	■Executive Producer■\n吉田　真太郎	# ■エグゼクティブプロデューサー■\n吉田　真太郎
+0x1872be	u16	■Planning & Production■\nKlon Co., Ltd.	# ■企画・制作■\n株式会社クロン
+0x187756	u16	Kitchen Knife	# 包丁
+0x18775c	u16	Torch	# 松明
+0x187766	u16	Ai Yamagata	# 山県愛
+0x18776e	u16	Bomb	# 爆弾
+0x187774	u16	Hikari Kuroda	# 黒田光
+0x18777c	u16	Kotonoha Katsura	# 桂言葉
+0x187784	u16	Sekai Saionji	# 西園寺世界
+0x187790	u16	Otome Katou	# 加藤乙女
+0x18779e	u16	Karen Katou	# 加藤可憐
+0x1877a8	u16	Makoto Itou	# 伊藤誠
+0x1877be	u16	Slingshot	# パチンコ
+0x1877c8	u16	Light damage\nto nearby\nenemies	# 範囲内の敵に小ダメージ
+0x1877e0	u16	Heavy damage\nto nearby\nenemies	# 範囲内の敵に大ダメージ
+0x1877f8	u16	Kokoro Katsura	# 桂心
+0x187806	u16	Attack up for\nnearby allies\nfor a while	# 範囲内の味方の攻撃力が一定時間アップ
+0x18782c	u16	Attack up for\nall allies\nfor a while	# 味方全員の攻撃力が一定時間アップ
+0x18784e	u16	Attack speed\nup for nearby\nallies briefly	# 範囲内の味方の攻撃速度が一定時間アップ
+0x187876	u16	Range up for\nall allies\nfor a while	# 味方全員の攻撃範囲が一定時間アップ
+0x18789a	u16	Bola	# ボーラ
+0x1878a2	u16	Defense down\nfor all foes\nfor a while	# 全ての敵の防御力が一定時間ダウン
+0x1878c4	u16	Slows all\nenemies\nfor a while	# 全ての敵の移動速度が一定時間ダウン
+0x1878e8	u16	Slows nearby\nenemies\nfor a while	# 範囲内の敵の移動速度が一定時間ダウン
+0x187912	u16	Chainsaw	# チェーンソー
+0x182a7c	sjis	Kotonoha's Voyage	# 言葉の船路
+0x182a87	sjis	Makoto Paradise	# 誠パラダイス
+0x182a94	sjis	Island Days	# アイランデイズ
+0x182aa3	sjis	Helicopter Lover	# ヘリコプターラバー
+0x182ab6	sjis	Sweet Lover	# 甘い恋人
+0x182abf	sjis	My Ponytailed Lover	# ポニーテールの恋人
+0x182ad2	sjis	My Twintailed Lover	# ツインテールの恋人
+0x182ae5	sjis	A Shining Escape	# 輝ける逃避行
+0x182af2	sjis	Wild Life	# ワイルドライフ
+0x182b01	sjis	World Escape	# ワールドエスケープ
+0x182b14	sjis	Summer Dream	# サマードリーム
+0x182b23	sjis	Feast of Slaughter	# 鏖の宴
+0x182b2a	sjis	Island of Blessings	# 祝福の島
+0x182b33	sjis	Set-chan & Mako-chan's Island	# せっちゃんとまこちゃんの島
+0x182b4e	sjis	Ponytail Voyage	# 船旅ポニーテール
+0x182b5f	sjis	The Price of Twintails	# ツインテールの代償
+0x182b72	sjis	A Beloved Soup, Offered	# 愛しきスープを捧ぐ
+0x182b85	sjis	Amazing Grade-Schooler	# アメイジング小学生
+0x182b98	sjis	Stay Just as You Are	# そのままの君でいて
+0x182bab	sjis	Kept in the Bedding	# 褥に囲われて
+0x182bb8	sjis	Dinner for Four	# 会食は四人で
+0x182bc5	sjis	Out to Sea	# 海原へ
+0x182bcc	sjis	Atonement	# 贖罪
+0x182bd1	sjis	Children	# 子ども
+0x187752	u16	Sword	# 刀
+0x187762	u16	Bow	# 弓
+0x18779a	u16	Gun	# 銃
+0x1877b0	u16	Setsuna Kiyoura	# 清浦刹那
+0x1877ba	u16	Axe	# 斧
+0x1877fe	u16	Spear	# 槍
+0x187802	u16	Stick	# 棒
+0x18790e	u16	Stone	# 石

@@ -1,0 +1,68 @@
+# Elopement ending (Ai)
+1	"...Makoto."
+2	"Hm?"
+3	"Let's stop all this already."
+4	"Stop... huh?"
+5	"You don't need to put up with those people, Makoto. Don't you think having me is enough for you?"
+6	"Put up with... no, no. We're all castaways together, so we have to join forces and..."
+7	"Let's stop all that and go home, just you and me."
+8	"Huh? Come again?"
+9	"You repaired the boat, Makoto. If you take that, everyone can go home."
+10	"No no no. That boat can't fit everyone."
+11	"I know. That's why you, who want everyone to go home, would never take it and leave by yourself. You're so kind."
+12	"Well, yeah... but not running off alone isn't kindness. It's just common decency."
+13	"I don't think so... But I respect that you want to save everyone, Makoto."
+14	"Then you get it. I'm not planning to leave on that boat."
+15	"Yeah. I'm not trying to push you into that either."
+16	"Huh? But you said let's go home..."
+17	"I mean, give that boat to those people, and you come home with me, okay?"
+18	"What are you talking about..."
+19	"That was my plan from the start. But if those people had no way off the island, you'd never agree to come with me."
+20	"...Yeah."
+21	"I salvaged a radio from the sinking boat and got it working. I can call for help anytime."
+22	"Whaat?!"
+23	"Unlike everyone else, I can read the language here, so I read the notes and diaries left in the abandoned house, and secured the weapons and fuel left in the cave."
+24	"Then why didn't you tell everyone..."
+25	"Why didn't I tell them? If I did, Katou-san and the others would just use me however they liked again... You know that too, Makoto."
+26	"..."
+27	"But that won't last much longer either. Karen-san seems sharp. She'd started noticing the things I'd been hiding, little by little."
+28	"Karen..."
+29	"So it's time. If you come home with me, everything will be settled peacefully, see?"
+30	"...Okay. I'll go home with you, Ai."
+31	"Makoto... I'm so glad."
+32	"We have to let the others know."
+33	"That's taken care of. I left a detona... I mean, a note."
+34	"I see."
+35	"Katsura-san said she's piloted a boat a bit bigger than that one, so they'll be fine."
+36	"Is that so?"
+37	"She said her father let her handle his cruiser."
+38	"Ugh. Must be nice."
+39	"And she said she wants to practice now and get her cruiser license before she graduates high school. A boat like that one will be no problem."
+40	"Okay. Then how do we get home? Is another boat coming because of the radio?"
+41	"Fufu. Nothing so roundabout."
+42	Ai pulled out a big black walkie-talkie from who knows where she'd been hiding it.
+43	Ai spoke a few words I didn't understand into the walkie-talkie.
+44	"H-hey. What did you just do?"
+45	"They're coming right away."
+46	"Right away... whoa!"
+47	"Here they are."
+48	"Is that... a helicopter?!"
+49	With a deafening roar, a helicopter descended.
+50	The door opened, and Ai talked with the burly people inside. I couldn't tell if they were rescuers or soldiers.
+51	Overwhelmed by the sight, I just stood there in the rotor wash.
+52	"Come on, let's go home."
+53	Ai smiled the brightest smile I'd ever seen and held out her hand to me.
+54	That's right. If I follow Ai, I can't go wrong. And the ones left behind will be fully taken care of.
+55	I was surprised to learn Ai was this kind of girl... but not just surprised. My heart's pounding, somehow.
+56	This must mean... I'm falling for Ai.
+58	After that, the boat never returned.
+59	I heard that when the rescue team arrived, they found floating debris that might have been the boat, but they couldn't even tell if it was from the boat we came on.
+60	The news said the boat showed signs of having exploded, so maybe they mistook some completely unrelated boat.
+61	Our boat didn't have enough fuel or explosives on board to blow up.
+62	All anyone knows is that no one ever saw the others again.
+63	If I had stayed back then... would there have been a way for everyone to survive?
+65	After that, the others escaped the island with some shaky piloting, but apparently the boat rammed a navy patrol boat cruising nearby and caused a huge uproar.
+66	While Ai and I were catching our flight home, they were on the airport news as the "Kamikaze Girls", squinting in the camera flashes.
+67	Still, none of them seemed hurt at all, and seeing them laughing bashfully on the news, I decided this was for the best.
+68	As if sensing that, Ai gently took my hand beside me.
+69	My deserted-island life ends here, but when I think that those days gave me such a wonderful girlfriend, I can't say it was so bad.

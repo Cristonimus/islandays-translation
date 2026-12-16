@@ -1,0 +1,11 @@
+1	I couldn't see them, but I started hearing a lot of shrill animal cries a little way off.
+2	Judging by the cries, they don't sound like very scary beasts, but we're not ready to face any beasts either...
+3	Fighting them off like this might be a bit risky.
+5	"Hyeee. Wh-what do we do... Makoto, I'm scared."
+7	"Makoto-kun... I have a bad feeling about this."
+9	"Makoto-kun! What do we do~! Are we going to become the animals' dinner?!"
+11	"Itou... this is kind of bad. We might be in trouble."
+13	"Itou... what do we do? This is bad, right...? I'm getting scared."
+15	"Itou! This looks bad! Do something about it!"
+17	"Senpaaai! What do we do? Karen's in trouble!"
+19	"What do you think, Itou? I don't think we can get through this as we are now... No. I shouldn't be so negative."

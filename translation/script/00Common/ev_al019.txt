@@ -1,0 +1,146 @@
+1	"Rain, huh..."
+2	Even though I muttered it a bit loudly so people would hear, nobody reacted.
+3	When will we get off this island? Will help ever come...? Nobody knows.
+4	Normally we keep moving outside so we don't have to think about it, but when the rain keeps us in, we can't help remembering the situation we're in.
+5	We're like prisoners trapped on this island.
+6	But it's not like someone's holding us captive.
+7	So there's no one to hate, no one to blame... and on days like this, the mood gets heavy.
+8	But what can I do...
+9	"H-hey... there's nothing to do, so how about we play a game or something?"
+10	"Look, Itou. How many days do you think we've been on this island? Is this really the time to play?"
+11	"Yeah, but we can't do anything in the rain..."
+12	"I think there are things we could do inside the cottage, though..."
+13	"You say that, then you bring back some weird plant again and start drying it and tearing it up and doing weird stuff, right? It gets in the way."
+14	"Th-that's called karamushi, it's ramie fiber..."
+15	"Mushi? Like bugs? You're doing stuff with bugs too? Ew! Gross! So annoying."
+16	"I think you'd find it fun if you tried it too, Katou-san."
+17	"Huh? Saionji-san, are you into that bug-whatever too? That's why you dawdle at everything and drag everyone down."
+18	"I-I don't drag anyone down... I think."
+19	"...People who only complain and don't do anything are the biggest burden."
+20	"Huh?! What's that supposed to mean?"
+21	"Now, now. Either way, we haven't made any progress on how to escape, you know?"
+22	"That's right! This is no time to be arguing!"
+23	"Geez! Kids should keep quiet."
+24	"Uuu..."
+25	"Please don't say such mean things to Kokoro!"
+26	"Wh-what? You're one to talk, Katsura-san. You're always complaining like some rich princess that the work is tiring or hard. You're dragging us down too."
+27	"I-I never said that!"
+28	"Really, now..."
+29	"M-Makoto-kun! Please tell Saionji-san. I don't say things like that."
+30	"Come on, Makoto, I think you should tell her who's actually being useful."
+31	"Um... e-everyone, let's get along..."
+32	"That's a good one. There's no way Katsura is being useful."
+33	"Th-that's..."
+34	"Don't bully Onee-chaaan...!"
+35	"This is where Senpai should lay it down hard. Come on, who's number one?"
+36	"I-I have to decide?"
+37	"Arguing among ourselves won't settle anything. Besides, everyone will accept whatever you decide, Senpai, right?"
+38	"Itou... well?"
+39	Everyone's eyes turned to me at once.
+40	Ugh... This feels like a huge responsibility, doesn't it?
+41	"Um... the one who's contributed the most is..."
+43	Sekai
+44	Kotonoha
+45	Kokoro
+46	Someone else...
+48	"Sekai... I guess."
+49	"Makoto! I believed in you!"
+50	"Haha..."
+52	"Makoto-kun...!"
+53	"I don't know about everyone else, but it's just what I think."
+54	"Okay!"
+56	"Makoto-kun! You were always watching Kokoro...!"
+57	"Haha. Everyone knows you're a hard worker, Kokoro-chan."
+58	If I praise the youngest one, nobody will be childish enough to fight about it... right?
+61	Karen
+62	Setsuna
+63	Hikari
+64	Someone else...
+66	"Yaaay!! I knew Senpai understood!"
+67	"Of course. I've always been watching you, Karen."
+68	Karen's younger than everyone, so they won't get childish about it and will just laugh it off as a joke... I hope?
+70	"I-Itou... You're exaggerating."
+71	"I'm not exaggerating. Everyone agrees you work the hardest, Kiyoura."
+73	"Huh?! Y-you... You actually get it. Not that it's surprising."
+74	"Yeah. She's got a foul mouth, but when it counts, Kuroda comes through."
+75	If I pick Kuroda, who I'm always fighting with, nobody will take it seriously and the argument will stop... I'd like to think.
+78	Otome
+79	Ai
+80	I work hardest of all!
+81	Back to the start
+83	"Itou... you're picking me?"
+84	"Of course. The person I trust most has always been you, Katou."
+85	If I pick Katou, my old best friend, no one will read anything romantic into it, so it'll stay peaceful.
+87	"Makotooo... I-I feel the same about you...!"
+88	"O-okay. Calm down. Right now we're Itou and Yamagata, okay?"
+89	Honestly, Ai's knowledge of island life and survival is way beyond everyone else's, so they'll understand... right?
+91	"The one who works the hardest is..."
+92	"Is...?"
+93	"ME!!"
+94	"Whaaaat?!"
+95	"Itou! Are you kidding me?!"
+96	"I'm not kidding. All you guys do is argue, 'I do more', 'She's the problem'!"
+97	"Ugh... well..."
+98	"Meanwhile, I think everyone's working hard, and I'm not jealous of anyone! If anything, I'm always thankful to all of you!!"
+99	"Itou..."
+100	"This is an emergency, so let's recognize each other's efforts even more than usual!! Am I wrong?!"
+101	"You're not wrong... I think."
+102	"Ah... yeah. Maybe Itou's right."
+103	"Makoto-kun, that was a great thing to say~!"
+104	"Haha. Thanks."
+105	"Mufufu. Actually, that's exactly what Karen was trying to say too!!"
+106	"You were the one stirring things up the most, so don't say such nonsense!"
+107	"Ow! Violence is wrooong!"
+108	"Hahaha. Oh, well."
+109	Everyone smiled awkwardly, looking a little guilty, but they sat down and started chatting with the person next to them.
+110	But nothing's actually improved, so I need to think of a way to escape or call for help before something like this happens again...
+112	"Number one is... um... well..."
+113	"Senpai. You can just say what you really think, okay?"
+114	"Out of everyone, the one who's most useful is..."
+116	Sekai
+117	Kotonoha
+118	Kokoro
+119	Someone else...
+121	"Hmph. F-fine. Makoto recognizes me, so... Right? I'm working hard, aren't I, Makoto?"
+122	"Y-yeah..."
+123	Was picking Sekai really the right call...?
+125	"Makoto-kun. You don't need to worry about people like them. The more useless people are, the ruder they act."
+126	"N-no, I wouldn't go that far... Kotonoha, you should get along with everyone too... okay?"
+127	Was picking Kotonoha really the right call...?
+129	"Fine. Even if those people don't accept it, Kokoro and Makoto-kun are lovey-dovey, so who cares~!"
+130	"N-no, this has nothing to do with being lovey-dovey, okay?"
+131	Was picking Kokoro-chan really the right call...?
+132	For the record, I'd like to point out that my "tastes" and who's useful are two completely different things...
+134	"Hmph! Yamagata-san and the people in Senpai's class are all so mean."
+135	"Not mean so much as... they can't take a joke..."
+136	Was picking Karen really the right call...?
+137	Besides, if liking a girl one year younger counted as a "confession", the world would be overflowing with people with confessions to make...
+139	"Itou, don't worry about it. I'll take the grudges, and you didn't do anything wrong."
+140	"No, if my choice made things tense, I do feel responsible..."
+141	Was picking Kiyoura really the right call...?
+143	"What's with those girls' attitude? Don't worry about it, Itou. I'll talk to them later."
+144	"No... I do worry. Why does everyone get mad when you're number one, Kuroda?"
+145	Was picking Kuroda really the right call...?
+147	"Whatever the little ones say... Itou, I'll straighten them out later, so don't worry about it."
+148	"No, let's be nice to them... okay?"
+149	Was picking Otome really the right call...?
+151	"They're just kids, so it can't be helped. Let's try to understand them, okay?"
+152	"Y-yeah. Don't you let it get to you either, Ai."
+153	"Yeah. Of course."
+154	Was picking Ai really the right call...?
+155	But honestly, without Ai's help we couldn't do anything, so this is all I could do.
+157	"...Let's go."
+158	"...Yeah."
+159	"U-um..."
+160	Even though it was raining, one by one, everyone disappeared from the cottage. Even Kiyoura, dragged off by Kuroda...
+162	"Itou. I knew it..."
+163	"Ugh. Confessing your weird tastes in a place like this isn't even funny."
+165	"Makoto... you're lying, right...?"
+166	"Makoto-kun... you're being deceived. That person is nothing but a liar..."
+168	"Aww. I'm so disappointed in you, Senpai."
+169	"Seriously. Makoto-kun doesn't get it at all."
+171	And we'd already lost one of our precious friends.
+172	But there's no one to hate, no one to blame... and on days like this, the mood gets heavy.
+173	But what can I do...
+174	...Argh, I can't think straight.
+175	I'll just call it a day and rest...

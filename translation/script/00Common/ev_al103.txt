@@ -1,0 +1,34 @@
+# Out of food 4
+2	"Itou... can we talk?"
+3	"What? After breakfast we've got a full schedule again today. No time to sit around chatting."
+4	"Um... it's about breakfast."
+5	"Whoa, whoa. Don't tell me we ate everything again and there's nothing left."
+6	"..."
+7	"H-hey. Don't tell me..."
+8	"There's none... at all."
+9	"Ugh... We did it again..."
+10	"Yeah... I'm sorry..."
+11	"No, it's not your fault, Katou. Let's see... how many times now, one, two, three... That's the fourth time. I can only think we've all lost our minds."
+12	"You think so..."
+13	"Well, can't be helped. Let's call back everyone who already went out with their plans for today and gather food. I'll go find them."
+14	"I'll go too!"
+15	"Right. If we split up to call them back, we can start gathering food sooner. Thanks."
+16	And so, we had our fourth food-gathering day.
+17	If we keep doing this, I feel like we'll never get off this island in our whole lives.
+18	Not only that... with no food, we might not even survive.
+19	This might be a worse situation than I think...
+21	Hm? The food storage door's been left open. How careless...
+22	Wait, if you look closely, there's nothing inside!
+23	We've already run out of food three times, so I thought we were being careful not to let this happen again...
+24	"Jeez. We blew it... sigh."
+25	"Everyone's waiting for breakfast... huh?"
+26	"Yamagata, gather everyone."
+27	"I think it'd be better after breakfast. Everyone's hungry and getting cranky..."
+28	"Of course they're hungry. There's no food stockpile here."
+29	"Huh?! You mean..."
+30	"Yeah. I've decided we'll gather everyone and spend the day finding enough food to get by, starting with breakfast."
+31	"O-okay... I'll tell everyone."
+32	And so, we had our fourth food-gathering day.
+33	If we keep doing this, I feel like we'll never get off this island in our whole lives.
+34	Not only that... with no food, we might not even survive.
+35	This might be a worse situation than I think...

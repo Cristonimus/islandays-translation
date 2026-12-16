@@ -1,0 +1,30 @@
+# Out of food 3
+2	"Hey, Itou."
+3	"Hm? What's up, Kuroda? Why the gloomy face? Eat something weird?"
+4	"I did NOT!"
+5	"Wh-what? No need to get so worked up."
+6	"Forget something weird... there's nothing at all."
+7	"Huh? Kuroda, what on earth are you talking about?"
+8	Where Kuroda was pointing, the food that should've been piled up was completely gone.
+9	"You're kidding, right? We ate it all?"
+10	"Itou... what do we do..."
+11	Of course Kuroda has to look all meek at a time like this... dammit.
+12	"Argh!! Can't be helped! Everyone's plans are canceled today!"
+13	"Today everyone searches for food! Got it?!"
+14	"I'll go tell everyone."
+15	And so, yet again, we spent a whole day with everyone searching for food.
+16	That's the third time... We're out of our minds. Or so I think, but there's nothing you can do about an empty stomach...
+18	Hm? Kiyoura's standing in front of the food storage.
+19	Her head's hanging. It's rare to see Kiyoura like that... Maybe I'll ask her what's up.
+20	"Hm? What's wrong, Kiyoura?"
+21	Kiyoura pointed at the food storage. There was no food where it should've been. The storage was completely empty.
+22	"Food stock: zero."
+23	"No way... We ran out last time and the time before, and everyone went looking for food. You can't be serious..."
+24	"Dead serious."
+25	"Nghhh..."
+26	"Itou..."
+27	"Argh!! Can't be helped! Everyone's plans are canceled today!"
+28	"Today everyone searches for food! Got it?!"
+29	"Roger."
+30	And so, yet again, we spent a whole day with everyone searching for food.
+31	That's the third time... We're out of our minds. Or so I think, but there's nothing you can do about an empty stomach...

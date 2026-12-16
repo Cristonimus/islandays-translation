@@ -1,0 +1,58 @@
+16	"Yeah, but... it's not big enough for everyone."
+22	"Well... um..."
+23	"Okay. Let's run away together."
+25	"The fuel's fine, since we already brought some to the boat for the test run, but food and water..."
+29	I waited for high tide, knocked out the supports, took the boat out to sea, and waited for Sekai.
+30	About two hours after I set out, I saw Kotonoha rowing out in the rubber dinghy from the boat we came on.
+31	Once the dinghy's engine burned through what little fuel it had, it sputtered and died.
+32	It stopped just short of the fishing boat, so I took a rope, got close to the water and climbed into the dinghy.
+38	"Yeah... No point worrying about it now."
+40	"Y-yeah."
+41	Was this really the right thing to do?
+42	I felt guilty leaving everyone behind, but that was mixed with excitement about a voyage with Kotonoha and finally getting to go home.
+43	After that, we were found by a patrol boat and made it safely back to Japan.
+44	Once we got back, Kotonoha and I officially started dating. From the new term, we're an acknowledged couple.
+46	I heard secondhand that my old man went to the deserted island to rescue them.
+47	Rescue, nothing. Apparently he settled right in on the island and had a grand resort time with everyone until the end of spring break.
+48	Why secondhand? Because none of the ones left behind will say a single word to me anymore.
+49	I love Kotonoha, but... when I think about everyone else, was this really the right thing to do?
+51	I told them there were friends left on the island, so everyone made it back safe and sound. I think that's great.
+52	But somehow, everyone's looks feel cold.
+53	Of course. Someone went missing, and we abandoned them and ran off by ourselves.
+56	Kotonoha doesn't seem bothered, but it still nags at me that someone never came back.
+57	I love Kotonoha, but... what is this unease?
+58	Was this really the right thing to do?
+60	Kotonoha seems to have heard the rumors too, and they're really getting to her.
+1	"...Makoto-kun."
+2	"Hm? What's wrong, Kotonoha?"
+3	"I have a very serious favor to ask."
+4	"What is it? You're being strangely formal."
+5	"Would you run away with me?"
+6	"Run away... um, from what?"
+7	"I can't stand living with those people anymore."
+8	"L-look... I know some of them are a little rough, but if everyone gets along..."
+9	"I can't."
+10	"Th-then... how about putting some distance between you, fixing up the old cottage and moving over there?"
+11	"No."
+12	"Then the cave? It's a bit damp and a lot less livable than the cottage, but it's not like you can't live there..."
+13	"That's not it. I want you to leave the island with me."
+14	"Whuh?! B-but... how?"
+15	"There's the boat you repaired, Makoto-kun."
+17	"Just the two of us."
+18	"Huh?"
+19	"Please, run away with me."
+20	"Wh... whaaaaat?!"
+21	"Please, I'm begging you!"
+24	"Makoto-kun! Thank you so much!"
+26	"There's no need to worry about that. I'll take care of it, so please take the boat out without being seen, Makoto-kun."
+27	"Will that really be okay?"
+28	"Please leave it to me."
+33	"Ufufu. I managed to bring lots of food."
+34	"Nobody noticed?"
+35	"No. I'm not someone everyone pays much attention to, you could say... I could take whatever I wanted without any trouble."
+36	"I see..."
+37	"Now then, Makoto-kun. Let's go."
+39	"We're going home. Just the two of us!"
+54	My friend Taisuke quietly told me there are rumors that we killed someone.
+61	Kotonoha won't tell me, but it seems she's being bullied because of it...
+62	I want to protect Kotonoha somehow... but even so, was this really the right thing to do?

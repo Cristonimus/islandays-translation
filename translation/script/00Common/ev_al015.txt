@@ -1,0 +1,36 @@
+# Ai disappears
+1	"Mmn..."
+6	"Oh, Makoto. Did you just wake up?"
+7	"Yeah. Did something happen while I was asleep?"
+8	"...Hey, Makoto. Did you wake up at all last night?"
+9	"Let's see... Last night I fell asleep and slept like a log."
+10	"Figured... The girls who woke up during the night said you seemed fast asleep too..."
+12	"That's the thing... we don't know."
+13	"You don't know?"
+14	"When we woke up this morning, Yamagata-san was gone... And the girls who got up to use the bathroom at night all said she was already gone by then."
+15	"Yamagata's gone? What do you mean?!"
+16	"That's why we're all out looking for her right now, because we don't know!"
+17	"Yamagata...!!?"
+18	In the end, Ai never came back.
+24	Some said Ai had secretly cut down trees, built a raft and escaped alone. The worst rumor I heard was that she'd called a rescue helicopter.
+25	It was the anxiety and suspicion everyone had harbored deep down about Ai ever since we washed ashore.
+26	Ai had spent her life until middle school moving between southern islands, and her survival knowledge and skills were on a different level from ours.
+27	She was shy, so she didn't show it much, but a lot of people felt she was holding back.
+28	But it's not impossible that Ai didn't run away, and that something happened that kept her from coming back.
+30	Maybe she was attacked by some animal we can't even imagine, or even Ai stepped into somewhere dangerous...
+31	To me, that seemed far more likely than her running away.
+32	Ai may know a lot about survival, but when she was with me, she was just a clumsy, shy girl.
+33	But... everyone was afraid to say out loud what might have happened to Ai... and so...
+34	Whether she ran away or died, we reluctantly came to accept that Ai wasn't coming back.
+35	It shattered the hope, somewhere in our hearts, that someone would notice we were missing, come rescue us, and we'd all get to go home.
+36	Without Ai's survival knowledge, it meant that every one of us had to face the fact that we might not make it home alive.
+37	"Ai... where did you go...? Disappearing without telling me isn't like you... Come back..."
+2	I woke up feeling strangely uneasy.
+3	No wonder. The atmosphere in the cottage was unusually restless.
+4	It wasn't the usual vague anxiety about when we'd ever get off this island. Everyone's face showed a closer, more immediate fear.
+5	"Hey... what's going on?"
+20	The lifeboat we'd been maintaining and the boat that washed ashore for repairs were both still there, so it didn't seem like she'd left the island.
+21	But even when we split up to search, we couldn't find a single trace of her, so it was hard to believe she'd been wandering lost on the island for days.
+23	The lifeboat we'd been maintaining was still drying out, untouched.
+29	Was she attacked by an animal? Did she stray into some dangerous part of the jungle? Or...
+11	"What do you mean? Did something happen in the middle of the night?"

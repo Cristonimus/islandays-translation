@@ -1,0 +1,138 @@
+# The letter
+1	Hm...?
+2	There's a piece of paper tucked in here... A letter?
+3	"I'll be waiting at the edge of the jungle tonight"... Looks like someone's calling me out.
+4	So they want to meet in secret, without anyone knowing.
+5	Who could have sent this letter...?
+7	Sekai
+8	Kotonoha
+9	No idea
+11	Probably Sekai.
+12	If she wants to talk somewhere nobody can see, then it must be stuff she can't show people, this and that...
+13	...Whoa. Seriously?!
+14	I can't wait for the sun to go down.
+15	"Oh. Sekai."
+16	"Makoto, what's up?"
+17	"Oops. We're talking tonight, right? See you."
+18	"Okay...?"
+19	I came after everyone fell asleep, but...
+20	"Heeey... Sekai, are you here?"
+21	"Makoto-kun."
+22	"Huh. K-Kotonoha...?!"
+23	"I'm so glad you came."
+24	"So that letter was... from you, Kotonoha."
+25	"Yes."
+26	I was so sure it was Sekai, it caught me off guard.
+28	Probably Kotonoha.
+29	Lately, Kotonoha's often been staring at me while I'm getting along with Sekai.
+30	I haven't seen Sekai and Kotonoha chatting happily like they used to, so I had a feeling something was up.
+31	It's weighing on me, but I have to hear what Kotonoha has to say too...
+32	"Makoto. What's up?"
+33	"Whoa! S-Sekai?!"
+34	"Ehehe. Did I surprise you?"
+35	"Y-yeah. Um... I've got something to take care of, so I'm going."
+36	"Ah. Makotooo."
+37	Sneaking out after everyone fell asleep was tough.
+38	"Heeey... Kotonoha, you're here, right?"
+39	"Makoto-kun... you came."
+40	"Pretty much."
+42	No idea... I can't guess who it could be.
+43	I don't know who sent the letter, but anyway, I should...
+45	Go, I think
+46	Not go
+48	I should go.
+49	We're all working together to get off this island, but some things are hard to talk about in front of everyone.
+50	If so, I should hear them out.
+51	"Makoto. What's up?"
+52	"Whoa. S-Sekai."
+53	"Ahaha. What are you so flustered about?"
+54	"Nothing... wait, was it you, Sekai?"
+55	"Huh? Was what?"
+56	"No, never mind. I'll find out tonight."
+57	"Makoto...?"
+58	"Heeey...?"
+59	"Is anybody here...?"
+60	Maybe it was a prank?
+61	"Makoto-kun... I knew you'd come."
+62	"Ugh... Kotonoha."
+64	I won't go.
+65	While we're all working together to get off this island, a secret rendezvous with someone could start unnecessary trouble.
+66	So I'll pretend I never noticed the letter.
+67	"Yep. Didn't see it. Didn't see a thing."
+68	"Makoto, what's up?"
+69	"Ah. Sekai. I didn't see anything, okay?"
+70	"Huh? Did you see something?"
+71	"I said I didn't."
+72	"People who didn't see anything don't say 'I didn't see anything'."
+73	"Ugh... A-anyway, what I didn't see, I didn't see. Bye."
+74	"Weird Makoto."
+76	"I like you, Kotonoha."
+77	"Really?! Thank goodness..."
+78	"...Yeah."
+79	"Then..."
+81	"I don't like you, Kotonoha."
+82	"No... that's a lie. You were so kind to me, Makoto-kun..."
+83	"That's because Sekai told me to..."
+84	"Then are you saying Saionji-san is telling you to hate me now?"
+85	"It's not like that, but..."
+86	"Makoto-kun. You're lying to yourself about your feelings."
+87	"That's not it. I..."
+89	"I like Sekai."
+90	"Th-that's..."
+91	"So with you, Kotonoha..."
+92	"Please wait. I'm not asking about Saionji-san."
+93	"Huh?!"
+94	"Even if you like Saionji-san, that doesn't mean you dislike me, right?"
+95	"Um... yeah."
+96	"Thank goodness... In that case..."
+98	"If you called me out with a letter, you must have something to say. What is it?"
+99	"...I like you, Makoto-kun."
+100	"Huh...?!"
+101	"I like you!"
+102	"W-well... um... I-I'm happy, but... I..."
+103	"Makoto-kun, do you... d-dislike me...?"
+104	"I..."
+106	I like Kotonoha
+107	I don't like Kotonoha
+108	I like Sekai
+110	"I was worried about how Makoto acted this afternoon, so I followed him, but..."
+111	"I lost him... maybe I should go back. It's so easy to get lost in the jungle at night..."
+112	"Huh? I think I heard voices over there..."
+113	"I...!"
+114	"Katsura-san? ...Huh?!"
+115	"No way...!"
+116	"Makoto... why, with Katsura-san..."
+117	"Kissing... her..."
+118	"Did my feelings... get through to you?"
+119	"Y-yeah."
+120	"Thank goodness..."
+121	"No matter what happens... I'll never lose my feelings for you, Makoto-kun."
+122	"That's all I wanted to tell you."
+123	"Yeah..."
+124	"But... I'm a little embarrassed. Th-this is the first time I've ever done anything like that... I don't know if I did it right..."
+125	"But! What matters is the feeling, so... um... I-I'll head back first!"
+126	"Kotonoha..."
+127	"Hah... hah..."
+128	"I said it... to Makoto-kun... that I like him..."
+129	"And... I even kissed him... Just remembering it makes my face burn."
+130	"But now my feelings should have reached Makoto-kun, so..."
+131	"Katsura-san."
+132	"...Saionji-san?"
+133	"Oh... you're awake? It's still night. You should be sleeping."
+134	"...How could I possibly sleep?"
+135	"Huh?"
+136	"I told you to stay away from Makoto, didn't I?"
+137	"..."
+138	"And yet..."
+139	"You did tell me to stay away... but that's not right."
+140	"What are you..."
+141	"I like Makoto-kun."
+142	"...!"
+143	"So... I won't give him up."
+144	"I-I told you he's bothered by..."
+145	"Makoto-kun told me he doesn't dislike me."
+146	"N-no way...!"
+147	"It's all right for me to love Makoto-kun too."
+148	"No...!"
+149	"I won't lose."
+150	"That's..."

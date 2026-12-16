@@ -1,0 +1,162 @@
+2	Sekai sure acts awfully familiar with me.
+3	Could it be that Sekai likes me?
+5	Obviously likes me!
+6	Just my imagination
+8	Obviously likes me!
+9	Man, it's tough being popular.
+10	But...
+12	I like someone else
+13	I like Sekai too
+15	It's just my imagination. Sekai's friendly with everyone. Yep.
+16	Whoa, whoa. I almost embarrassed myself by asking 'Do you like me?'
+17	I'll act like nothing happened and forget about it...
+19	There's someone else I like... I'll have Sekai give up on me, clearly.
+20	It's better for both of us. Yep.
+21	Later, I'll call Sekai out and tell her when we're alone.
+23	I like Sekai too.
+24	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+25	"Sekai, I love you."
+26	Whoa. Even just muttering it where nobody's around makes me feel embarrassed.
+27	I'll keep it quietly to myself until I'm ready.
+29	Kotonoha sure acts awfully familiar with me.
+30	Could it be that Kotonoha likes me?
+32	Obviously likes me!
+33	Just my imagination
+35	Obviously likes me!
+36	Man, it's tough being popular.
+37	But...
+39	I like someone else
+40	I like Kotonoha too
+42	It's just my imagination. Kotonoha's kind to everyone. Yep.
+43	Whoa, whoa. I almost embarrassed myself by asking 'Do you like me?'
+44	I'll act like nothing happened and forget about it...
+46	There's someone else I like... I'll have Kotonoha give up on me, clearly.
+47	It's better for both of us. Yep.
+48	Later, I'll call Kotonoha out and tell her when we're alone.
+50	I like Kotonoha too.
+51	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+52	"Kotonoha, I love you."
+53	Whoa. Even just muttering it where nobody's around makes me feel embarrassed.
+54	I'll keep it quietly to myself until I'm ready.
+56	Kokoro-chan sure acts awfully familiar with me.
+57	Could it be that Kokoro-chan likes me?
+59	Obviously likes me!
+60	Just my imagination
+62	Obviously likes me!
+63	Man, it's tough being popular.
+64	But...
+66	I like someone else
+67	I like Kokoro-chan too
+69	Must be my imagination.
+70	Kokoro-chan looks up to me because she's a kid. It's not about liking me that way. Yep.
+71	Whoa, whoa. I almost embarrassed myself by asking 'Do you like me?'
+72	I'll act like nothing happened and forget about it...
+74	There's someone else I like... I'll have Kokoro-chan give up on me, clearly.
+75	It's better for both of us. Yep.
+76	Later, I'll call Kokoro-chan out and tell her when we're alone.
+78	I like Kokoro-chan too.
+79	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+80	"Kokoro-chaaan! *huff huff* *sniff sniff* *lick lick*!!"
+81	Whoa. Even with nobody around, I'm starting to feel like that was a coming-out that took serious guts.
+82	I'll keep it quietly to myself until I'm ready.
+84	Kiyoura sure acts awfully familiar with me.
+85	Could it be that Kiyoura likes me?
+87	Obviously likes me!
+88	Just my imagination
+90	Obviously likes me!
+91	Man, it's tough being popular.
+92	But...
+94	I like someone else
+95	I like Kiyoura too
+97	It's just my imagination. Kiyoura's the class-rep type. She looks after everyone. Yep.
+98	Whoa, whoa. I almost embarrassed myself by asking 'You like me, right?'
+99	I'll act like nothing happened and forget about it...
+101	There's someone else I like... I'll have Kiyoura give up on me, clearly.
+102	It's better for both of us. Yep.
+103	Later, I'll call Kiyoura out and tell her when we're alone.
+105	I like Kiyoura too.
+106	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+107	"Kiyoura, I love youuu!!"
+108	Whoa. Even just muttering it where nobody's around makes me feel embarrassed.
+109	I'll keep it quietly to myself until I'm ready.
+111	Katou sure acts awfully familiar with me.
+112	Could it be that Katou likes me?
+114	Obviously likes me!
+115	Just my imagination
+117	Obviously likes me!
+118	Man, it's tough being popular.
+119	But...
+121	I like someone else
+122	I like Katou too
+124	It's just my imagination. Katou and I are bound by a deep friendship beyond gender. Yep.
+125	Whoa, whoa. I almost embarrassed myself by asking 'Do you like me?'
+126	I'll act like nothing happened and forget about it...
+128	There's someone else I like... I'll have Katou give up on me, clearly.
+129	It's better for both of us. Yep.
+130	Later, I'll call Katou out and tell her when we're alone.
+132	I like Katou too.
+133	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+134	"Katou, I love you."
+135	Whoa. Even just muttering it where nobody's around makes me feel embarrassed.
+136	I'll keep it quietly to myself until I'm ready.
+138	Kuroda sure acts awfully familiar with me.
+139	Could it be that Kuroda likes me?
+141	Obviously likes me!
+142	Just my imagination
+144	Obviously likes me!
+145	Man, it's tough being popular.
+146	But...
+148	I like someone else
+149	I like Kuroda too
+151	It's just my imagination. No matter how I look at it, Kuroda looks at me like I'm a caterpillar.
+152	Whoa, whoa. I almost embarrassed myself by asking 'Do you like me?'
+153	I'll act like nothing happened and forget about it...
+155	There's someone else I like... I'll have Kuroda give up on me, clearly.
+156	It's better for both of us. Yep.
+157	Later, I'll call Kuroda out and tell her when we're alone.
+159	I like Kuroda too.
+160	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+161	"Kuroda, I love youuu, baby!!"
+162	Whoa. Even just muttering it where nobody's around makes me feel embarrassed.
+163	I'll keep it quietly to myself until I'm ready.
+165	Karen sure acts awfully familiar with me.
+166	Could it be that Karen likes me?
+168	Obviously likes me!
+169	Just my imagination
+171	Obviously likes me!
+172	Man, it's tough being popular.
+173	But...
+175	I like someone else
+176	I like Karen too
+178	It's just my imagination. Karen always jokes around saying she loves me. I can't take it seriously.
+179	Whoa, whoa. I almost embarrassed myself by asking 'Do you like me?'
+180	I'll act like nothing happened and forget about it...
+182	There's someone else I like... I'll have Karen give up on me, clearly.
+183	It's better for both of us. Yep.
+184	Later, I'll call Karen out and tell her when we're alone.
+186	I like Karen too.
+187	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+188	"Karen! The truth is I love you toooo!!"
+189	Whoa. Even just muttering it where nobody's around makes me feel embarrassed.
+190	I'll keep it quietly to myself until I'm ready.
+192	Ai sure is devoted to me.
+193	Could it be that Ai likes me?
+195	Obviously likes me!
+196	Just my imagination
+198	Obviously likes me!
+199	Man, it's tough being popular.
+200	But...
+202	I like someone else
+203	I like Ai too
+205	It's just my imagination. I misunderstood like that in middle school, thinking Ai liked me, and got turned down.
+206	Learn your lesson, me.
+207	Whoa, whoa. I almost embarrassed myself by asking 'Do you like me?'
+208	I'll act like nothing happened and forget about it...
+210	There's someone else I like... I'll have Ai give up on me, clearly.
+211	It's better for both of us. Yep.
+212	Later, I'll call Ai out and tell her when we're alone.
+214	I like Ai too.
+215	But confirming our feelings face-to-face is kind of embarrassing, isn't it?
+216	"Ai, I love you."
+217	Whoa. Even just muttering it where nobody's around makes me feel embarrassed.
+218	I'll keep it quietly to myself until I'm ready.

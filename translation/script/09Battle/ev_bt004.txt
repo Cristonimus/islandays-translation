@@ -1,0 +1,11 @@
+1	Low animal growls started coming from everywhere. It looks like they're trying to surround us.
+2	The ferocious growls made me shudder. It seems some nasty beasts have their eyes on us.
+3	I don't think we're nearly prepared enough. Will we be okay...?
+5	"Hyeee. Wh-what do we do... Makoto, I'm scared."
+7	"Makoto-kun... I have a bad feeling about this."
+9	"Makoto-kun! What do we do~! Are we going to become the animals' dinner?!"
+11	"Itou... this is kind of bad. We might be in trouble."
+13	"Itou... what do we do? This is bad, right...? I'm getting scared."
+15	"Itou! This looks bad! Do something about it!"
+17	"Senpaaai! What do we do? Karen's in trouble!"
+19	"What do you think, Itou? I don't think we can get through this as we are now... No. I shouldn't be so negative."

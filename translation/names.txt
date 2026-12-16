@@ -1,0 +1,12 @@
+1	Makoto
+2	Sekai
+3	Kotonoha
+4	Kokoro
+5	Setsuna
+6	Otome
+7	Hikari
+8	Karen
+9	Ai
+10	Girl
+11	All
+12	Voice

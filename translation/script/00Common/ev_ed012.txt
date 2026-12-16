@@ -1,0 +1,55 @@
+20	"Well... um..."
+27	"Are you sure?"
+29	I waited for high tide, knocked out the supports, took the boat out to sea, and waited for Karen.
+30	About two hours after I set out, I saw Karen rowing out in the rubber dinghy from the boat we came on.
+31	Once the dinghy's engine burned through what little fuel it had, it sputtered and died.
+32	It stopped just short of the fishing boat, so I took a rope, got close to the water and climbed into the dinghy.
+45	I heard secondhand that my old man went to the deserted island to rescue them.
+46	Rescue, nothing. Apparently he settled right in on the island and had a grand resort time with everyone until the end of spring break.
+47	Why secondhand? Because none of the ones left behind will say a single word to me anymore.
+57	Was this really the right thing to do?
+58	I felt guilty leaving everyone behind, but that was mixed with excitement about a voyage with Karen and finally getting to go home.
+59	After that, we were found by a patrol boat and made it safely back to Japan.
+1	"...Senpaaai."
+2	"Hm?"
+3	"Karen's at her limit..."
+4	"Whoa, whoa. 'At your limit' doesn't sound good. What happened?"
+5	"I don't want to be here..."
+6	"Don't want to be here..."
+7	"Senpai! Will you run away with me?"
+8	"Run away... um, from what?"
+9	"Karen can't live with those people anymore."
+10	"L-look... I know some of them are rough or difficult, but if everyone gets along..."
+11	"We can't! It's hopeless!"
+12	"Th-then... how about putting some distance between you, fixing up the old cottage and moving over there?"
+13	"No."
+14	"Then the boat? It's fixed now. It's a little cramped, but you can sleep on it..."
+15	"Can't we leave the island on that boat?"
+16	"We can, but like I said, it's small, okay? ...It can't fit everyone."
+17	"That's not it! I want the two of us to leave this island!!"
+18	"Whaaaaaat?!"
+19	"Is that no good?"
+21	If I scolded her flat out for saying something stupid, she'd back down, but Karen's face seemed more serious than ever.
+22	I felt like I shouldn't just brush this off as Karen being silly.
+23	"Okay. Let's go together. I'm worried about you, Karen."
+24	"Senpai! I'm so happy!"
+25	"If we're leaving the island on the boat, the fuel's fine, since we already brought some to the boat for the test run, but food and water..."
+26	"Karen will take care of that, so you take the boat out first, Senpai."
+28	"Leave it to me!"
+33	"Ehehe. I brought lots of food."
+34	"You got it here without anyone noticing?"
+36	"I told Sis, and she helped me."
+37	"You two sisters really do get along."
+38	"Sis understood how much I was suffering..."
+40	"Back when Sis was still around, she told me about a secret hiding place, just in case."
+41	"Katou did..."
+42	"I know Sis must be alive somewhere. I have to get back fast and bring a search party."
+43	"I see... So that's what you were planning."
+48	I was lucky I got to start dating Karen... but when I think about everyone else, was this really the right thing to do?
+50	I told them there were friends left on the island, so I'm glad everyone made it back safe.
+51	But even though the search party searched the whole island, they never found Katou.
+52	No body was found either, so I want to believe she's alive somewhere, out of the search party's sight.
+53	Karen and I will go back to that island and look for Katou...
+55	"Okay, let's set off!!"
+56	"Yeah!"
+60	A lot happened during the voyage, and once we got back, Karen and I officially started dating. From the new term, we're an acknowledged couple.

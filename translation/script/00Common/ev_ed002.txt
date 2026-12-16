@@ -1,0 +1,145 @@
+# Starvation ending
+1	Once again, the food had run out.
+2	I'd stopped counting how many times... All I knew was that nobody had the strength to move anymore.
+3	At this point, we couldn't even do what we did before: set aside a day and focus on nothing but gathering food.
+4	I was even sure that if I went out in this weakened state, I'd collapse in the forest before finding any food and never come back.
+5	As I lay there trying to conserve what little strength I had, someone spoke to me.
+6	It was idle talk, about which of them I liked best.
+7	Sick of everyone moaning about what they wanted to eat, I started by saying I liked best whoever brought me food, and then went on.
+8	Even now, I'm not sure that was truly how I felt.
+9	It was a trivial ranking that changed depending on who was lying closest to me in the cottage, or who I'd talked to the day before.
+10	After hearing it, a few of them left the room.
+11	"Maybe they went to get food to change their rank."
+12	I laughed as if it were a joke, but no one left in the room laughed.
+13	Too tired even to shrug, I closed my eyes. My empty stomach felt like it was twisting, but I still fell asleep as if fainting...
+14	I don't remember how long I slept. Someone noticed I'd woken up and spoke to me.
+15	By my pillow, there was soup.
+16	At the delicious aroma, saliva I thought had dried up flooded my mouth, and I sat bolt upright.
+17	It was a soup lightly seasoned so an empty stomach could handle it, yet rich with the savory flavor of meat.
+18	Delicious! Delicious! So delicious! Could there be food this delicious in all the world?!
+19	I devoured the bowl of soup and savored every last drop.
+20	A taste I'd never had when I was on cooking duty... no, a taste I'd never had in my life.
+21	When I asked what kind of soup it was, no one answered.
+22	Still, I desperately wanted to know what that flavor was, so I kept pressing, until someone quietly said it was sea turtle soup.
+23	Sea turtle! No wonder I'd never tasted it. Who knew sea turtle soup could be so delicious!
+24	Now that I think about it, I once saw on the news that someone got badly hurt trying to feed a sea turtle at an aquarium.
+25	They're rarely found, so it must have been hard to catch one...
+26	...Looking around, everyone else seemed to have eaten already. They'd recovered a little strength, and those who'd been bedridden could walk again, if unsteadily.
+28	But Sekai wasn't among them.
+29	Whoever I asked just turned away awkwardly.
+30	Did Sekai go looking for food in that weakened state, get separated, and never come back?
+31	When I thought about it, I decided that I... no, we had survived thanks to Sekai's sacrifice.
+32	"Sekai, thank you..."
+33	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+35	But Kotonoha wasn't among them.
+36	Whoever I asked just turned away awkwardly.
+37	Did Kotonoha go looking for food in that weakened state, get separated, and never come back?
+38	When I thought about it, I decided that I... no, we had survived thanks to Kotonoha's sacrifice.
+39	"Kotonoha, thank you..."
+40	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+42	But Kokoro-chan wasn't among them.
+43	Whoever I asked just turned away awkwardly.
+44	Did Kokoro-chan go looking for food in that weakened state, get separated, and never come back?
+45	When I thought about it, I decided that I... no, we had survived thanks to Kokoro-chan's sacrifice.
+46	"Kokoro-chan, thank you..."
+47	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+49	But Kiyoura wasn't among them.
+50	Whoever I asked just turned away awkwardly.
+51	Did Kiyoura go looking for food in that weakened state, get separated, and never come back?
+52	When I thought about it, I decided that I... no, we had survived thanks to Kiyoura's sacrifice.
+53	"Kiyoura, thank you..."
+54	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+56	But Katou wasn't among them.
+57	Whoever I asked just turned away awkwardly.
+58	Did Katou go looking for food in that weakened state, get separated, and never come back?
+59	When I thought about it, I decided that I... no, we had survived thanks to Katou's sacrifice.
+60	"Katou, thank you..."
+61	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+63	But Kuroda wasn't among them.
+64	Whoever I asked just turned away awkwardly.
+65	Did Kuroda go looking for food in that weakened state, get separated, and never come back?
+66	When I thought about it, I decided that I... no, we had survived thanks to Kuroda's sacrifice.
+67	"Kuroda, thank you..."
+68	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+70	But Karen wasn't among them.
+71	Whoever I asked just turned away awkwardly.
+72	Did Karen go looking for food in that weakened state, get separated, and never come back?
+73	When I thought about it, I decided that I... no, we had survived thanks to Karen's sacrifice.
+74	"Karen, thank you..."
+75	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+77	But Ai wasn't among them.
+78	Whoever I asked just turned away awkwardly.
+79	Did Ai go looking for food in that weakened state, get separated, and never come back?
+80	When I thought about it, I decided that I... no, we had survived thanks to Ai's sacrifice.
+81	"Ai, thank you..."
+82	When I raised the soup bowl, looked up at the sky and murmured that, everyone began to sob. They seemed to feel the same way I did.
+84	And finally, the only ones left alive were me and Sekai.
+85	Sekai raised her weakened body and asked me...
+86	"Hey, Makoto. Do you love me?"
+87	I nodded. I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+88	"I love you too, Makoto."
+89	Sekai smiled a troubled smile and kept gazing at me, on and on...
+91	And finally, the only ones left alive were me and Kotonoha.
+92	Kotonoha raised her weakened body and asked me...
+93	"Makoto-kun. Do you love me?"
+94	I nodded. I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+95	"I love you too, Makoto-kun."
+96	Kotonoha smiled a troubled smile and kept gazing at me, on and on...
+98	And finally, the only ones left alive were me and Kokoro-chan.
+99	Kokoro-chan raised her weakened body and asked me...
+100	"Hey, Makoto-kun. Do you love Kokoro?"
+101	I nodded. I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+102	"I see... Kokoro loves you too, Makoto-kun."
+103	Kokoro-chan looked troubled.
+104	Come to think of it, if Kokoro-chan couldn't come back from hunting, how would we get meat for the soup?
+105	Besides, could Kokoro-chan carry a big animal like the ones we always use for soup all by herself?
+106	When I asked her that, she looked even more troubled.
+107	Right. I have to go hunting too...
+108	Kokoro-chan slowly shook her head. Apparently I don't need to go hunting. I felt a little relieved.
+109	"Hey, Makoto-kun."
+110	Kokoro-chan smiled a troubled smile and kept gazing at me, on and on...
+112	And finally, the only ones left alive were me and Kiyoura.
+113	Kiyoura raised her weakened body and asked me...
+114	"Itou... do you love me?"
+115	I nodded. I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+116	"I loved you too, Itou."
+117	Kiyoura smiled a troubled smile and kept gazing at me, on and on...
+119	And finally, the only ones left alive were me and Katou.
+120	Katou raised her weakened body and asked me...
+121	"Hey, Itou. Do you love me?"
+122	I nodded. I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+123	"I loved you too, Itou."
+124	Katou smiled a troubled smile and kept gazing at me, on and on...
+126	And finally, the only ones left alive were me and Kuroda.
+127	Honestly, I never thought this pairing would be the one to survive, so it felt strange.
+128	Kuroda raised her weakened body and asked me...
+129	"Hey, Itou. Do you love me?"
+130	I nodded. I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+131	"That sounds like a lie when you say it... But you know, I bet I love you way, way more than you love me."
+132	At this point I didn't care which of us loved the other more. I nodded vaguely.
+133	Seeing that, Kuroda smiled a troubled smile and kept gazing at me, on and on...
+135	And finally, the only ones left alive were me and Karen.
+136	Karen raised her weakened body and asked me...
+137	"Hey, Senpai. Do you love me?"
+138	I nodded. I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+139	"I love you too, Senpai. Sooo much!"
+140	As she said it, Karen smiled a troubled smile and kept gazing at me, on and on...
+142	And finally, the only ones left alive were me and Ai.
+143	Ai raised her weakened body and asked me...
+144	"Hey, Makoto. Do you love me?"
+145	With no one left to hold back for, Ai was calling me Makoto.
+146	I nodded without hesitation. Because I had been waiting for that question! Delicious! Delicious! Delicious soup!!
+147	"I love you too, Makoto."
+148	Ai smiled a troubled smile and kept gazing at me, on and on...
+150	The meat in the soup filled our stomachs for a while.
+151	With our strength back, we returned to our old life, but the bad habit of neglecting to gather food, which we'd repeated over and over, never changed.
+152	When the food ran out and everyone collapsed and couldn't move, strangely, at the very last moment, someone would go out again and bring us soup.
+153	Oddly, whenever that happened, someone would ask me, "Who do you love most?"
+154	Without really thinking, whenever that came up, I started to think, "Ah, at last I get to drink that delicious soup."
+155	If anything, I looked forward to it. Maybe it was just the hunger, but... so! So! So delicious, that soup!
+156	Whenever I thought I could drink it, I was overjoyed.
+157	But what worried me was that every time, someone didn't come back.
+158	We were starving, so they must have risked their lives to go hunting. It couldn't be helped, but losing someone was very sad.
+159	So even though I wanted that soup so, so, so badly, I couldn't say it.
+160	Torn between those feelings, maybe I ended up neglecting food gathering too.
+161	Toward the end, I put so little effort into gathering food that this outcome was only natural. My head was always full of that soup.

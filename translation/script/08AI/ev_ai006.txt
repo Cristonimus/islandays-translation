@@ -1,0 +1,376 @@
+230	With a deafening roar, a helicopter descended.
+231	The door opened, and Ai talked with the burly people inside. I couldn't tell if they were rescuers or soldiers.
+232	Overwhelmed by the sight, I just stood there in the rotor wash.
+238	Ai smiled the brightest smile I'd ever seen and held out her hand to me.
+240	I was surprised to learn Ai was this kind of girl... but not just surprised. My heart's pounding, somehow.
+241	This must mean... I'm falling for Ai.
+391	My deserted-island life ends here, but when I think that those days gave me such a wonderful girlfriend, I can't say it was so bad.
+403	Months passed, and silence came to the island.
+404	What the people who came to the island searching for Makoto and the others found was a decaying cottage, several mounds of earth around it, and a small stone monument.
+405	On it, they say, the girls' names were carved in small letters...
+2	"*yawn*... I'm kind of sleepy. Maybe I'll sneak in a nap."
+3	"Senpai."
+4	"Whoa! Oh, it's Karen. Don't scare me."
+5	"..."
+6	"What's up? You look like something's bothering you."
+7	"Um... can I ask your advice?"
+8	"Hm? Sure. Go ahead."
+9	"Um... I saw something."
+10	"Saw what?"
+11	"You and Yamagata-san hugging..."
+12	"Pfft?! Wh-when and where?"
+13	"The other day, when Sis and I were about to stop by the old cottage, I saw you and Yamagata-san inside... and you were hugging."
+14	"Ah, y-yeah. Um... that's how it is."
+15	"Do you like Yamagata-san, Senpai?"
+16	"Well... yeah. I guess you could say that."
+17	"...Sis seems really worked up."
+18	"Katou?"
+19	"She said she can't forgive Yamagata-san for going out with you..."
+20	"No, that's not for Katou to decide."
+21	"Right, but... that's not what I mean."
+22	"Hm?"
+23	"Ever since then, Sis has been acting a little weird..."
+24	"She doesn't seem like that when she's with me."
+25	"But she's weird! I'm sure of it!"
+26	"Weird how?"
+27	"Normally she'd just be mean to Yamagata-san, but I feel like something way worse is going to happen this time."
+28	"That's not enough to go on."
+29	"Sis said it's better if I don't know... and also..."
+30	"And also?"
+31	"She said even if Yamagata-san disappears, I should pretend I don't know anything."
+32	"That's..."
+34	You're overthinking it
+35	Ai's in danger
+37	"You're overthinking it."
+38	"No I'm not."
+39	"Listen. Katou is your big sister. She wouldn't do anything as awful as you're imagining."
+40	"You... think so?"
+41	"Yep, yep. So don't worry so much."
+42	"Okay..."
+44	"Ai's in danger...!"
+45	"Right?! Something dangerous is definitely going to happen, isn't it?!"
+46	"Ai was scared of Katou and on her guard too. If they're both like that, something could go wrong."
+47	"That's what I thought, and I've been worried..."
+48	"Karen, thanks for telling me."
+49	"Y-yes."
+50	"And even if I'm going out with Ai, it's not like I hate you now, so don't be lonely."
+51	"Geez. Senpai, at a time like this!"
+52	"Anyway, let's go find them."
+53	"Okay!"
+54	"According to the work assignments, I thought Ai would be in the forest... she's not here."
+55	"Senpai. What should we do?"
+56	"Let's see..."
+57	"What was that sound?!"
+58	"It sounded like a gunshot!"
+59	"Where did it come from? The jungle on the right, or out to the left toward the cliffs...?"
+60	"If we don't hurry, Sis will..."
+61	"Which way do you think, Karen?"
+62	"Huh? Whaa? I-I don't know... I think it came from the left?"
+63	"Should we split up, and whoever finds them first tells the other?"
+65	Stick together
+66	Split up
+68	"It's dangerous alone. Let's stick together."
+69	"But we don't know which way. If we guess wrong, won't we be too late?"
+70	"Ugh..."
+71	Karen has a point.
+73	Split up after all
+74	Safer together
+76	"Let's split up. It might be a little dangerous, but every second counts right now."
+77	"Okay!"
+78	"So, Karen..."
+80	You search the jungle
+81	You search the cliffs
+83	"Let's split up after all! Like you said, I think every second counts."
+84	"Right! If we're too late, safety won't matter!"
+85	"Okay. So, Karen..."
+87	You search the jungle
+88	You search the cliffs
+90	"It's safer together."
+91	"Got it. You mean it's dangerous to run over alone after hearing a gunshot."
+92	"Yeah. That's what I mean."
+93	"Then which way do we go?"
+95	Search the jungle
+96	Search the cliffs
+98	"Then you search the jungle on the right path, Karen. I'll climb the left path and check the cliffs!"
+99	"Okay!"
+100	"Let's go!"
+101	"Heeey! Aiii! Katouuu!!"
+102	"...They're not here."
+103	After that, no matter where I looked, I couldn't find either of them.
+104	Not only that... I never saw Karen again either, after she went to search the jungle.
+105	What happened in the jungle...?
+106	If I had gone to the jungle that time, at least Karen might not have gotten caught up in it.
+107	Thinking that, I went back to the cottage and told everyone what happened.
+108	Everyone looked at each other anxiously. They may not have gotten along, but it was a shock that friends we lived with had tried to kill each other.
+109	Everyone fell quiet, and a heavy atmosphere settled over the cottage.
+110	Maybe Ai and Katou just got lost in the jungle for some reason and were late coming back.
+111	But we would never have the chance to find out...
+113	"Karen, climb the left path and search the cliffs!"
+114	"Okay!"
+115	After making sure Karen disappeared up the path to the cliffs, I headed into the jungle too.
+116	"Heeey! Ai! Otomeee!!"
+117	"...Itou?"
+118	"Over there! I'm coming!!"
+119	"Katou! Are you okay... ah!"
+120	"Makoto..."
+121	The two of them were in front of a swamp that had pooled in the jungle.
+122	In front of Katou, who had her hands spread as if surrendering, stood Ai with her back to the swamp.
+123	No wonder. Ai was holding a pistol.
+124	"Itou, help me... she's going to kill me..."
+125	"N-no, that's not it... Katou-san had it, and I took it from her..."
+127	"If we go right, it's the jungle. Let's go that way."
+128	"Okay!"
+129	"Senpai! Over there!!"
+130	"Ai! Katou!!"
+131	"M... Makoto."
+132	"Itou?! Why are you here...!?"
+133	The two of them were standing in front of a swamp that had pooled in the jungle.
+134	Ai was standing farther back with her back to the swamp, and Katou was facing her.
+135	But there was one decisive difference between them. Katou was holding a pistol.
+136	"So it was you who fired, Katou?!"
+137	"N-no! I... Yamagata had the pistol and tried to threaten me, so I took it away! It went off once while we were struggling, but..."
+138	"Liar! Katou-san had the pistol from the start and came to kill me! Makoto! It's true!"
+139	"Ugh..."
+140	"Senpai... what should we do?"
+141	"Anyway, hand over the gun."
+142	"...Okay."
+143	"Good. Whoever had it, we're fine now."
+144	"We're not fine. Katou-san tried to kill me, you know?!"
+145	"Liar! When I warned her, she pulled out the gun! Itou, believe me!"
+146	Which one should I believe...?
+148	Believe Ai
+149	Believe Katou
+151	"Let's climb the left path and search the cliffs! I think the gunshot came from there."
+152	"Okay!"
+153	"Hm...? They're not here."
+154	"Siiis! Yamagata-saaan!"
+155	"...Where did they go?"
+156	"Senpai, what do we do?"
+157	"Even if you ask me... r-right. Let's go back and search the jungle too. Okay?"
+158	"O-okay..."
+159	"Heeey! Katouuu! Aiii!"
+160	"Siiis! Yamagata-saaan! Where are youuu?"
+161	In the end, we didn't find them.
+162	I thought they might be back at the cottage, so we went back and waited, but they never returned.
+163	With no other choice, I told everyone about them, and everyone started to look uneasy.
+164	Whether they got along or not, they'd thought of them as friends, and now they'd taken a gun and gone missing...
+165	What that meant... We were caught in suspicion and fear, and grew quiet.
+166	If I had searched somewhere else from that path, would I have found them...?
+167	Maybe I made a mistake that can never be undone.
+169	"I... believe Ai."
+170	"Makoto!"
+171	"No..."
+172	"Karen told me you were acting strange too. Katou, you went too far."
+173	"But I didn't... Itou, you idiot!!"
+174	"Sis! Wait!"
+175	"Ah..."
+176	"I'm so happy... you came to save me... and you believed me without hesitating."
+177	"Of course. I came running as soon as I heard you were in danger."
+178	"Yeah. I never thought Katou-san would go this far..."
+179	"I'll talk to her sternly so this never happens again."
+180	"Okay. Thank you, Makoto."
+182	"I... believe Katou."
+183	"No...!"
+184	"Ai. Even if you hate Katou, carrying around a pistol..."
+185	"N-no, it's not like that. Really... believe me!"
+186	"Still saying that?!"
+187	"Yamagata-san. You should just give up."
+188	"Makoto... why won't you believe me?"
+189	"...Sorry. But I believe what you did was a threat to protect yourself, and you weren't trying to kill Katou."
+190	"Makoto..."
+191	"Ah. Ai!"
+192	"Itou. Thanks for coming to save me."
+193	"No..."
+194	"Nihihi. Senpai was suuuper worried about you, Sis."
+195	"H-hey. Karen!"
+196	"Really... I'm happy."
+197	"Well, it's true I was worried..."
+198	"Now, let's go back to the cottage."
+200	"I do believe you! That's what loving someone means, right?!"
+201	"...!"
+202	"No matter what anyone else says, I believe you, and I'll stay with you! So..."
+203	"...Really?"
+204	"Huh? Y-yeah!"
+205	"You'll really stay with me forever?"
+206	"I will! So let Karen go. If you can't trust Katou, I'll be your hostage instead."
+207	"Okay. I'll let Karen-san go."
+208	"Karen... come here..."
+209	"Siiis..."
+210	"Then come with me, Makoto."
+211	"Y-yeah! Katou, let's talk later, once Ai's calmed down."
+212	"Okay. Thank you, Itou."
+213	Katou and Karen hugged right there, happy the other was safe.
+214	And I followed Ai and left.
+215	"Ai. I didn't know things were that tangled between you and Katou, but I..."
+216	"Sorry. Be quiet for a second."
+217	"Huh?"
+218	Ai grabbed a brick-sized plastic box hanging from her waist, flipped a switch, and started talking into it.
+219	"Is that... a radio?"
+220	Ai was speaking a language I'd never heard into a radio I'd never seen.
+221	"A-Ai...?"
+222	"Okay. That should do it. Let's go."
+223	"Go where?"
+224	"You're coming with me, aren't you?"
+225	"Okay. I'll follow you."
+226	We came out of the forest into a somewhat wide grassy clearing.
+227	"What's this place?"
+228	"...It's here."
+229	"Is that... a helicopter?!"
+233	"Come on, let's go."
+234	"G-go where?"
+235	"The airport. From there, we go back to Japan first."
+236	"B-but... what about everyone else?"
+237	"You don't need to be with people like that anymore, Makoto."
+239	That's right. If I follow Ai, I can't go wrong. She's probably thinking about taking care of the ones left behind too...
+243	"I don't know anymore... I want to believe you, Ai... but you took Karen hostage and did all this."
+244	"I had no choice! Otherwise I'd be killed!"
+245	"Neither Katou nor Karen is going to try to kill you. So come over here..."
+246	"Don't come near me!"
+247	"Eek!"
+248	"If you won't believe me, Makoto... there's no reason for me to be here anymore..."
+249	"H-hey. Ai."
+250	"Ahaha... I stayed here instead of leaving because you were here, Makoto... What was I even doing..."
+251	"Ai. I..."
+252	"Goodbye."
+253	"Gwah!"
+254	The shot sent my body staggering backward, and suddenly gravity vanished.
+255	As I fell, with the next gunshot I saw Katou's ponytail flutter at the top of the cliff.
+256	Why couldn't I believe Ai completely?
+257	Or would it have been no good even if I had...?
+258	In the instant before I hit the rocks below the cliff, thinking those thoughts, I chose to pray for the safety of those left behind.
+259	Ai... how did it come to this...?
+261	"Ai!! Look out!!"
+262	"Kyaa!! Makoto!"
+263	"Huh?!"
+264	Katou's body slammed into mine. Her body, trained in the basketball club, sent my scrawny frame flying with ease.
+265	"Gboh... bwah!!"
+266	"Makoto!! What have you done...!"
+267	"Ngh... I-I can't move. This is..."
+268	"It's quicksand! Grab on, quick!!"
+269	"My hands... won't move anymore..."
+270	"Hold on! I'm coming!!"
+271	"It's... no use... if you come... you'll get dragged in too..."
+272	"Nooooooo!!"
+273	"I didn't mean to... no...!"
+274	"It's okay... Katou... take care... of Ai..."
+275	Before I could finish my last words, I sank deep into the swamp.
+276	At least, if my sacrifice makes those two get along... maybe everyone's chances of being rescued will go up.
+277	As my consciousness faded, I vaguely thought about that...
+279	"I won't let you!"
+280	I thought Katou was going to grab the gun and threaten Ai, so I lunged for the gun on reflex.
+281	But it seemed I was wrong.
+282	"Ah...!"
+283	"Aiii!!"
+284	Shoved by Katou, Ai's body floated softly into the air.
+285	Caught off guard, Ai was pushed straight back into the swamp behind her.
+286	"No way...!?"
+287	"Pwah! N-no! No!!"
+288	"Ai! I'm coming!"
+289	"Don't!!"
+290	"What are you saying?! Ai is...!!"
+291	"This swamp is quicksand!! If you jump in, you'll die too, Makoto!"
+292	"You're kidding?!"
+293	"It's true... *glub*"
+294	"Then something to grab onto...!"
+295	"Ugh... looks like... it's no use..."
+296	"Don't give up!! I'll save you, I swear!!"
+297	"Don't come! You'll... die too, Makoto..."
+298	"No! I'm saving you!"
+299	"Makoto... live... I love... you..."
+300	"Ah..."
+301	"Aiiiiii!!!"
+302	Ai sank deep into the swamp...
+303	"Itou, Yamagata was trying to kill us. So it couldn't be helped..."
+304	On the way back to the cottage, Katou kept talking to me, but nothing reached my ears anymore.
+305	I told everyone at the cottage exactly what happened.
+306	Then everyone's faces went pale, and they fell quiet.
+307	Who cares anymore.
+308	A world without Ai. It doesn't matter what happens.
+309	I hugged my knees and hung my head, silent like everyone else.
+310	Never imagining that it would lead to the worst possible ending, I just grieved Ai's death...
+312	"Ai. I understand. So put down the gun."
+313	"Thank you... for believing me."
+314	"Of course. If I don't believe you, who will?"
+315	"Okay."
+316	Ai slowly crouched and put the pistol on the ground. When I approached to pick it up, Katou was charging toward Yamagata too.
+317	"K-Katou?!"
+319	Protect Ai
+320	Grab the pistol
+322	"Ai tried to kill Katou...?"
+323	"No! Katou-san tried to kill me, so I...!"
+324	"You're going to kill me and Itou like that, aren't you?!"
+325	"Huh! Me too?!"
+326	"N-no! I won't kill anyone..."
+327	"Okay... okay, so give me the gun."
+328	"You don't understand... You don't understand at all, Makoto!"
+329	"Itou, be careful."
+330	"But that's not true... Are you taking Katou-san's side, Makoto?"
+331	"It's not that. I'm just saying put the pistol down because it's dangerous..."
+332	"If I put down the gun, I'll be killed!! Why won't you understand, Makoto?! I'm the one who almost got killed!!"
+333	"A-Ai. Calm down... okay?"
+334	"Ngh."
+335	"Ai!!"
+336	"Itou, I told you it's dangerous to chase her."
+337	"I have to go after her!"
+338	"Yamagata has a gun, you know? Nothing we say empty-handed is going to get through to her!"
+339	"Karen's in the direction Yamagata ran."
+340	"Whaaat?!"
+341	"Karen said you were acting strange, so we were looking for you and Yamagata in the first place."
+342	"Then Karen is..."
+343	"Yeah, she was worried about Yamagata too..."
+344	"We have to go after her!!"
+345	"Yeah!!"
+346	"Is she there?"
+347	"No, she's not. When we split up, I told her to search the cliffs. She might still be over there."
+348	"Then let's go to the cliffs!"
+349	"Yeah!"
+350	"Kareeen! Where are you?"
+351	"Aiii! Kareeen! Are you there?!"
+352	"What do I do... if something happens to Karen, it's my fault..."
+353	"It's okay. Believe Karen's safe!"
+354	"Okay. But..."
+355	"Aiii!! Where are youuu!!"
+356	"...Makoto?"
+357	"Karen?! No..."
+358	"A-Ai..."
+359	"Both of you, show me your hands and walk slowly over there."
+360	We did as we were told and walked to the edge of the cliff.
+361	Karen, with a pistol pointed at her, seemed to be in shock, frightened.
+362	"Ai. Let Karen go."
+363	"That's right... Karen has nothing to do with this. Let her go."
+364	"Tell me. Do you doubt me, Makoto?"
+365	"I-I don't doubt you!"
+366	"Then do you believe Katou-san tried to kill me?"
+367	"Ugh..."
+368	"Well?"
+369	"Ai, I..."
+371	Believe you
+372	Don't know anymore
+374	Ai never came back to the cottage.
+375	First one person disappeared, and then when Yamagata didn't come back either, everyone started acting strange.
+376	Maybe it's better to say the anxiety everyone had been carrying was brought to the surface by the second disappearance.
+377	Even inside the cottage, everyone kept their heads down without a word, and an awkward silence filled the room.
+378	Should I... have believed in Ai...?
+380	That was the last time I saw Ai...
+382	After that, when I reached the airport, I told the rescuers about everyone left on the island.
+383	But when the rescue team rushed to the island, there was only what looked like the wreckage of the cottage, and nobody was found.
+384	According to Ai, who translated what the rescuers said, there were explosives in the cottage and they caught fire.
+386	After that, I persuaded Ai, who was reluctant to report that people were left behind, and by telling the rescue team about everyone, the rest were rescued.
+387	Apparently nobody thought Ai and I escaping was a big deal, because when the rescue team arrived, they were relaxing in the hot spring.
+388	While Ai and I were on our flight home, the TV at the airport was showing news hailing everyone as the "Spring Girls".
+389	Watching the news footage introducing them as girls found at a hot spring in spring, I remembered it was spring break.
+390	Ai frowned at the footage of everyone laughing innocently, so I gently held her hand to keep her from getting upset.
+393	Did the bombs for driving off the animals catch fire?
+395	We had a fair amount of gunpowder stored for the guns. Did that catch fire? But would that be enough to blow up the whole cottage?
+397	Before long, our life together came to an end.
+398	Nobody could trust anyone anymore, and without anyone saying it, we stopped gathering to live in the cottage.
+399	Some lived in the cave, some fixed up the old broken cottage, some lived on the boat, and some hid deep in the jungle...
+400	And so we scattered.
+401	Without cooperation, there was no way we could make an effort to get rescued, and the months went by without anyone knowing we were there.
+402	"Ah. Where did we go wrong...!"
+407	All they talk about is the explosion, and I'm worried because I don't know if everyone's safe.
+408	I can't understand the language, so I can't ask directly, and Ai only says it's better not to know the details...
+409	Does that mean, not just the cottage, but everyone too...!?
+410	If I had stayed behind then, would there have been a way to prevent it?
+411	Seeing my pained face, Ai snuggled close, told me it wasn't my fault, and gently held my hand.
+412	Please let everyone be safe...

@@ -1,82 +1,119 @@
 # islandays-translation
 
-English machine translation for the game Island Days.  
-Works on real Nintendo 3DS hardware and on emulators.
+English fan translation of the Nintendo 3DS game **Island Days** (アイランドデイズ).
+It works as a LayeredFS mod for Luma3DS (real hardware) and for Azahar/Citra-based emulators.
+The title screen shows `Ver. 1.1 - English Translation vX.Y`, so you can always tell which
+version you have installed.
+
+> The old machine translation (v1) is **deprecated**. It's kept only for reference on the
+> [`legacy-v1`](https://github.com/Cristonimus/islandays-translation/tree/legacy-v1) branch. Use
+> this version instead.
+>
+> Want to translate the game into another language? See **[docs/TRANSLATING.md](docs/TRANSLATING.md)**.
 
 ---
 
 ## Translation Status
-**~90% complete**
+**Complete (retranslation)**
 
-This includes:
-- Main story + all routes  
-- Most choices  
-- Main menu  
+- All story scripts: prologue, common events, every girl's route, endings, battles and morning scenes (15,791 lines)
+- All choices, including the daily activity choices on the map screen
+- Menus, save/load/delete prompts, options, Extras (gallery titles, free battle stages, ending list) and staff credits
+- Battle HUD, weapon and skill names and descriptions
+- All image-based text (title menu, buttons, battle labels, character name tags, and the 17 tutorial screens)
 
----
-
-## Features
-- Most routes and story content translated  
-- Works with physical cartridges and digital copies  
-- Compatible with emulators  
-- No gameplay changes, text only  
+Honorifics (-chan, -kun, -san, senpai) are kept. Character names in the staff credits are English; staff names stay in Japanese.
 
 ---
 
-## How to play it
-Head to [releases](https://github.com/Cristonimus/islandays-translation/releases) and follow the instructions
+## Requirements
+- Island Days (game ID `0004000000120800`), cartridge or digital
+- The **v1.1 update** installed (the patch is made for the v1.1 executable)
 
 ---
 
-## Not Yet Translated
-A small number of dialogue choices could not be found and therefore remain untranslated
+## How to install
+Get the files from [releases](https://github.com/Cristonimus/islandays-translation/releases), or build them yourself (see below).
 
-Examples include:
-- Certain choice prompts (such as one occurring on Day 2)
+**3DS with Luma3DS**
+1. Copy the `luma` folder from `dist/luma/` to the root of your SD card (it merges with your existing `luma` folder).
+2. In the Luma3DS configuration menu (hold SELECT while powering on), turn on **Enable game patching**.
 
-Submenus, GUI, and HUD elements **have been located** but have not yet been translated
+**Azahar / Citra-based emulators**
+1. Right-click the game, then choose *Open Mods Location* (or open the emulator's user folder).
+2. Copy the contents of `dist/azahar/load/mods/0004000000120800/` there, so you get `.../load/mods/0004000000120800/romfs` and `.../exefs/code.ips`.
+
+The mod replaces the files from the v1.1 update, so keep the update installed.
 
 ---
 
-## Tools Used
-- Switch Toolbox  
-  https://github.com/KillzXGaming/Switch-Toolbox  
+## Building from source
+You need Python 3 with `pillow` and `numpy`, the Noto Sans CJK (or Noto Sans JP) Bold and Black fonts,
+and your own decrypted dumps of the game and its v1.1 update in `game/` (never commit these).
+[docs/TRANSLATING.md](docs/TRANSLATING.md) has step-by-step instructions.
 
-- Custom Python scripts (found in `/tools/`) for:
-  - Decryption  
-  - Re-encryption  
+```
+python3 tools/extract.py    # unpack game/ into work/ (run once)
+python3 tools/sheets.py     # Japanese context sheets in work/sheets/ (for translators)
+python3 tools/build.py      # build/romfs + build/code.ips, and build/report.txt with warnings
+python3 tools/package.py    # dist/luma and dist/azahar
+```
+
+The translated menu graphics are drawn by `tools/imagegen.py` from the game's own textures. The build
+runs it automatically, so the generated images are not stored in the repository.
+
+Other helpers:
+- `tools/sheets.py`: makes context sheets (speaker, choices, line numbers) in `work/sheets/`
+- `tools/view.py <sheet> [--todo]`: shows a script with its translation status
+- `tools/todo.py [filter]`: translation progress
+- `tools/tm.py fill <dir>`: pre-fills exact repeated lines from already translated scripts
+- `tools/imagegen.py`: redraws the translated textures from `translation/images.py`
+
+---
+
+## Repository layout
+- `translation/script/<folder>/<event>.txt`: English script, one `line<TAB>text` entry per Japanese line
+- `translation/names.txt`: speaker names
+- `translation/code_strings.tsv`: text stored inside the game executable (menus, map choices, credits, weapons)
+- `translation/images.py`: texture translations (rendered into `translation/images/` at build time)
+- `translation/VERSION`: translation version shown on the title screen
+- `docs/STYLE.md`: style guide and glossary (how characters address each other, terms)
+- `docs/TRANSLATING.md`: how to make a translation into another language
+- `tools/`: extraction, building and patching tools. `tools/legacy/` holds the old scripts.
+
+---
+
+## Technical notes
+- The game drops ASCII text, so English is stored as full-width characters, and the font is patched to draw them as normal proportional letters.
+- Text pages are limited to 68 characters (longer pages crash the game), and choices to 22 characters. The builder paginates automatically and warns about long choices.
+- `code.ips` loads the v1.1 files from the mod instead of the update data. Without this, emulators show a fatal error at boot when a mod is present. It also moves translated executable strings into free space and enlarges the name and choice buffers.
 
 ---
 
 ## Contributing
-Contributions are welcome.
+Contributions are welcome: translation fixes, testing on hardware or emulators, and tool improvements.
 
-You may help by:
-- Translating remaining text  
-- Improving existing translations  
-- Testing on hardware or emulators  
-- Improving tools or scripts
+1. Fork the repository
+2. Create a branch for your changes
+3. Edit the files in `translation/`, then run `python3 tools/build.py` and check `build/report.txt` for warnings
+4. Open a pull request describing what you changed
 
-General guidelines:
-- Keep translations as accurate as possible while preserving tone and meaning  
-- Test your changes before submitting  
+Keep translations accurate while preserving tone, and follow `docs/STYLE.md`.
 
-To contribute:
-1. Fork the repository  
-2. Create a new branch for your changes  
-3. Commit with a clear message  
-4. Open a pull request describing what you changed  
+---
 
-If you are unsure where to help, feel free to open an issue or discussion
+## Tools Used
+- Switch Toolbox: https://github.com/KillzXGaming/Switch-Toolbox
+- Custom Python tools in `/tools/`
 
 ---
 
 ## Special Thanks
-- [Leontopodium](https://vndb.org/p23036)  
+- [Leontopodium](https://vndb.org/p23036)
   Their knowledge and experience were essential for understanding the game’s file formats and limitations.
 
-- @nickelizoj  
+- @nickelizoj
   Extensive help with smaller tasks and testing.
 
-- @serekkb  
+- @serekkb
   General idea.

@@ -1,0 +1,11 @@
+# Old cottage (Kotonoha)
+1	"Phew... We've walked a long way."
+2	"We really have. What should we do if we get lost on the way back?"
+3	"I'd rather not... hm?"
+4	"Makoto-kun. Look. Our cottage is a total wreck!"
+5	"That can't be... Isn't that a different building with the same shape as our cottage?"
+6	"Now that you mention it... we've walked a long way, but it doesn't feel like we went all the way around the island."
+7	"Look how worn it is. Maybe they used this cottage before, and when it got old they built a new one."
+8	"Then our cottage is the new one, built after?"
+9	"It's just a theory. Let's remember the way here and come back another time."
+10	"Okay. First, we'll report to everyone."

@@ -1,0 +1,282 @@
+# Kotonoha event 5 (the cape)
+1	"*yaaawn*..."
+2	"Hm? Isn't that Katou and Karen? What are they up to?"
+3	"Hey, Katou."
+4	"Whoa! I-Itou?!"
+5	"What are you so flustered about?"
+6	"N-n-nothing!"
+7	"You're way too rattled."
+8	"Sis, you're seriously terrible at hiding things."
+9	"Shut up."
+10	"You're hiding something?"
+11	"Ehehe~ Are you curious?"
+13	I'm curious
+14	Not curious
+16	"I'm curious."
+17	"I knew you'd say that."
+18	"If you're saying that, you're going to tell me the secret, right?"
+19	"Hmm, should I~"
+20	"Karen. Maybe we shouldn't..."
+21	"It's fine, Sis, just keep quiet."
+22	"It's bad if Itou finds out."
+23	"Bad how?"
+24	"Mm..."
+25	"Karen has a plan, so I want you to keep quiet, Sis."
+26	"Okay. Let's hear it."
+27	"Weeell... actually, Karen noticed something terrible."
+28	"Something terrible?"
+29	"Did you know Karen's on laundry duty today?"
+30	"No. I mean, I can't be on laundry duty."
+31	"Ahaha. Everyone's uncomfortable letting you wash their underwear, Senpai~"
+32	"Pretty much."
+33	"Karen wouldn't mind trusting you with her underwear, though?"
+34	"Huh..."
+35	"Senpai, are you interested?"
+37	Interested
+38	Not interested
+40	"Not curious."
+41	"Whaat? Really?"
+43	Really not curious
+44	Okay, I'm curious
+46	"Interested."
+47	"I thought you would be."
+48	"Itou..."
+49	"N-no! It's just the flow of the conversation since Karen brought it up, okay? It's not like I'm actually interested, so don't get the wrong idea."
+50	"Hmhm. Senpai's bad at lying too."
+51	"Shut up."
+53	"Not interested."
+54	"Oh, come on. You're just putting on a brave face."
+55	"I-I am not."
+56	"Any healthy boy would definitely be interested."
+57	"Th-that's enough. Karen, quit it."
+58	"Mmm... I'll ask one more time. Are you really not interested?"
+60	Really not interested
+61	Actually interested
+63	"I'm really not curious."
+64	"Whaat? That's weird."
+65	"Geez. Quit talking nonsense. Let's go."
+67	"Okay, I'm curious."
+68	"Seeee!"
+69	"That's because you said it in a way to get my attention."
+70	"Then that means Karen's strategy won."
+71	"Whatever, just tell me the secret already."
+72	"Okaaay."
+74	"I'm really not interested."
+75	"Whaat? No way."
+76	"See, I told you. Karen, let's go."
+78	"Okay, actually I'm interested."
+79	"Seeee!"
+80	"If I don't say that, you'll keep asking me forever!"
+81	"Busted."
+82	"I can see right through you, Karen."
+84	I'll search from above. Seeing someone's not wearing any, in plain view, would be way too dangerous.
+85	I just want to return a lost item. I have absolutely no dirty thoughts... I'm pretty sure.
+86	I don't, right?
+88	No dirty thoughts
+89	Maybe a little
+91	I'll take the path below, like Karen said.
+92	It's got nothing to do with seeing anything or whether she's wearing any. Besides, it's dusk, so I won't see anything. Yep.
+93	So it's not dirty thoughts. I just want to return it as quickly as possible.
+95	I have no dirty thoughts. Of course I don't.
+96	I'm just worried about a girl who went out without any on, catching a draft from the sea breeze at the cape.
+97	The sun's already starting to set. It must be too chilly.
+98	So when every second counts, wandering around searching from above would be silly.
+99	I'll take the shortcut along the path below after all.
+100	If I happen to look up by accident, that's strictly for safety reasons. No dirty thoughts.
+101	Absolutely none.
+103	Maybe a little.
+104	No good. I don't know whose they are, but if I do this, she'll definitely hate me.
+105	She's walking around without any on anyway, so it's fine if I'm a little late.
+106	I'll go from above.
+108	"Sekai!"
+109	"...!?"
+110	"Makoto-kun?!"
+111	"What are you doing to Kotonoha?!"
+112	"I-I wasn't... we were just talking."
+113	"Liar. If you were just talking, she wouldn't be backed up to the edge of a cliff! What if she fell?"
+114	"Ah... I-I didn't notice."
+115	"Really?"
+116	"R-really! I just couldn't forgive Katsura-san for kissing you, Makoto... I only wanted to talk to her about that."
+117	"Is that right, Kotonoha?"
+118	"Yes."
+119	"If that's all, fine... but it was dangerous, that's a fact, so apologize to Kotonoha."
+120	"...I'm sorry, Katsura-san."
+121	"No..."
+122	"But it's your fault, Makoto, you know? You had me, and you kissed Katsura-san..."
+123	"Ugh. W-well, that's..."
+124	"Saionji-san. I have to apologize too."
+125	"Huh? Why?"
+126	"You said Makoto-kun was coming, but I didn't believe you and decided it was a lie."
+127	"Ah, yeah. That's fine, but... you really didn't arrange to meet Makoto, Katsura-san?"
+128	"We didn't arrange anything, right, Makoto-kun?"
+129	"Yeah. I came because Karen told me to."
+130	"Really, now..."
+131	"Huh?"
+132	"Kyaa!"
+133	"Pfffft!!"
+134	"Wh-whoa?! D-don't look!!"
+135	"K-Katsura-san, why are you all exposed..."
+136	"K-Kotonoha's under her skirt... hhhh."
+137	"Makoto! Where are you looking?!"
+138	"N-no, it was an accident, an accident. Haha..."
+139	I wiped the cold sweat from my brow.
+140	The rayon fabric and frilly lace soaked up the sweat on my forehead.
+141	Hm? Rayon fabric with frilly lace?
+142	"Makoto. That thing in your hand..."
+143	"Ah..."
+144	"M-Makoto-kun. Why do you have those..."
+145	"These are yours, aren't they, Katsura-san?"
+146	"...Yes."
+147	"So... you're not wearing any, and Makoto's holding them in his hand, which means... THAT'S what's going on!"
+148	"That's what's going... ah! N-no! They've been missing since this morning, I was looking for them!"
+149	"Th-that's right. Karen told me to bring them to her."
+150	"A boy carrying those all the way out here to deliver them? Who in the world would believe that?!"
+151	"N-now that you put it that way...!"
+152	"What... what... So it's not just kissing, you've gone that far... I... I'm such an idiot..."
+153	"Th-that's not it... Please believe me."
+154	"Like I'd believe you, idiot!! Waaaaah!!"
+155	"Aah... Sekaiii."
+156	"Please wait! Makoto-kun!"
+157	"What?! I have to go after Sekai!"
+158	"...Please leave what's in your hand."
+159	"Ah... sorry."
+160	While I was handing Kotonoha her lost item, Sekai disappeared from sight.
+161	Aah. Now she's completely got the wrong idea.
+163	"Wh... whoa..."
+164	"Ah?!"
+165	"No...!"
+166	"Katsura-san!"
+167	As I walked along the path, I noticed voices up on the cliff.
+168	Feeling a little nervous, thinking it'd be bad to look up too obviously.
+169	But...
+170	When I suddenly looked up... what I saw was Kotonoha falling.
+172	"Kotonohaaaa!!?"
+173	"Makoto-kun?!"
+174	Instinctively, with an unbelievably fierce dash, I reached out and pulled Kotonoha toward me as she fell toward the bottom of the cliff.
+175	"Nnngaaaaah!!!"
+176	"Kuh... ah!!"
+177	"Hah... hah! Kotonoha! Are you okay?!"
+178	"No way... Makoto-kun..."
+179	"Yeah. Why were you falling..."
+180	"Makoto-kun... Mako... uu... waaaaah!!"
+181	"Kotonoha..."
+182	"Makoto-kun... Makoto-kun... *sob*... Makoto... -kun..."
+183	"It's okay... it's okay now... you're safe..."
+184	Kotonoha sobbed for a while, but once she calmed down, we went back to the cottage together.
+185	She said she slipped on the cliff, but I thought I heard voices up there. If so, maybe someone pushed her...
+186	But when I asked her, Kotonoha just silently shook her head...
+187	I have to protect Kotonoha...
+188	Looking at Kotonoha's downcast profile, I vowed in my heart to protect her.
+190	"You're... kidding... right?"
+191	My mind couldn't switch gears.
+192	The stupid fantasy Karen put in my head about peeking up skirts from below the cliff was blown away, but...
+193	I couldn't connect it with the sight of Kotonoha falling in front of me. It didn't feel real at all.
+194	"Ma..."
+195	I felt like our eyes met.
+196	It was only an instant, but it felt like an eternity.
+197	Her lips seemed to call my name, but before her voice reached my ears, she was gone.
+198	And when I came to my senses, there was only the beautiful sunset, the path below the cliff, and the sea again.
+199	"Kotonoha... Kotonoha...? You're kidding, right? Hey..."
+200	I went around from the cape down to the bottom of the cliff and strained my eyes at the water dotted with rocks.
+201	But the sea, now dark well past sunset, didn't reveal any sign of Kotonoha.
+202	I couldn't believe what had happened, so I went back to the cottage hoping she'd returned, but Kotonoha wasn't there.
+203	Dazed, I told everyone what I saw. Shocked, they rushed out to search for Kotonoha, but in the end, she was never found.
+204	I'm sure I heard her talking to someone up on the cliff before she fell, but everyone said they hadn't seen Kotonoha, and it remained a mystery.
+205	Why... how... What happened to Kotonoha...?
+206	Kotonoha... how did it come to this...?
+208	"Tch. Well, Senpai, we're going."
+209	"Sure. See you."
+210	"It's probably something stupid."
+211	"Sticking my nose into girl stuff is always a pain."
+212	"*yaaawn*... Maybe I'll nap until dinner."
+214	"Then I'll give you a present, Senpai."
+215	"Hm? Cloth? Rayon fabric with frilly lace, that's unusual... What is this?"
+216	"Wait! Stupid Karen! That's totally out of bounds!"
+217	"Out of bounds... huh? When I stretch it out, it's a triangle with one hole leading to two holes..."
+218	"..."
+219	"Th-th-this is... p... pan..."
+220	"Ta-daaa! That's right. A lost item! Some scatterbrain sent today's pair out with the laundry too."
+221	"How can you tell it's today's pair?"
+222	"Weeell... um... um..."
+223	"With this few people, everyone knows how many pairs everyone has."
+224	"Really... Girls are amazing."
+225	"Anyway, please accept this item."
+226	"N-no. Even if you tell me to accept it... Look, Karen? I can't accept these."
+227	"That's right. Karen, knock it off already!"
+228	"Hmhm~ You two, hear me out till the end."
+229	"What do you mean?"
+230	"Sadly, those aren't Karen's."
+231	"Then whose are they?"
+232	"Ehehe. You want to know who they belong to, don't you?"
+233	"Wha... i-it's so I can give them back."
+234	"That person is, believe it or not, at the cape right now. At the scenic spot overlooking the sea."
+235	"At the cape?"
+236	"Yes. To give them back, if you go around by the path running along the bottom of the cape's cliff, you can catch up."
+237	"I see. So I should go deliver them."
+238	"However! Under no circumstances may you look up while on that path, okay?"
+239	"Is there something up there?"
+240	"It's because there ISN'T that it's a problem."
+241	"I don't get it."
+242	"If you could see from below the cliff that she's not wearing any, it'd be terrible, so you must never look up!"
+243	"Whoa..."
+244	"You get it now?"
+245	"I-I get it."
+246	"Then off you go!"
+247	"C-can't be helped... I should at least deliver a lost item... yep."
+248	"...Karen. You really are something."
+249	"Just hiding them wouldn't be any fun."
+250	"You're seriously scary."
+251	So if I follow the path down there, I can go around...
+252	I could also search from above, I guess...
+253	If I look up from the path, I might see everything... Isn't that way too bad?
+255	Search from above
+256	Take the path below
+258	I don't think I've been on this path before. If I don't watch my step, I could fall off the cliff.
+259	Below is the sea, full of jagged rocks. If I fell, I'd definitely die.
+260	It's wide enough to walk, but I'll be careful.
+262	"Haah. This really is a lovely view."
+263	"I should head back to the cottage soon... When I get back, I'll have to ask everyone."
+264	"I don't think I lost them... but if I did, I'll have to get a pair back from the laundry."
+265	"Even if nobody can tell by looking, staying like this in front of Makoto-kun is too embarrassing."
+266	"Katsura-san."
+267	"Ah... Saionji-san."
+268	"Where's Makoto?"
+269	"Huh? Today Makoto-kun's in a different group from me..."
+270	"You say that, but you secretly arranged to meet, didn't you?"
+271	"No, I didn't."
+272	"Liar."
+273	"It's not a lie. Right now it'd be too embarrassing to see him..."
+274	"Embarrassing? So now you regret kissing him behind my back."
+275	"No! Embarrassing is about something else..."
+276	"Are you bragging that you've gone further than kissing?"
+277	"No. It's nothing to do with Makoto-kun..."
+278	"You think I'll fall for such an obvious lie... Why do you think I came here?"
+279	"I don't know."
+280	"Katou-san told me. After the work assignments were done, Makoto headed here."
+281	"Huh. Why would Makoto-kun..."
+282	"Everyone knows you're the only one here. Obviously he's coming to see you."
+283	"But he hasn't come."
+284	"..."
+285	"If he came, I'd be happy but embarrassed... but he really hasn't come. Please believe me."
+286	"You kissed him behind my back, and now you're brazenly trying to steal him. How am I supposed to believe you?!"
+287	"Is it a lie that Makoto-kun is coming here?"
+288	"It's not a lie. You're hiding him."
+289	"You came here because you wanted to talk where Makoto-kun isn't, didn't you?"
+290	"No!"
+291	"Whether we talk alone or in front of everyone, I won't change. I won't fake or hide my feelings for Makoto-kun anymore."
+292	"I said that's not it!"
+301	"Kotonohaaaa!!?"
+302	"Makoto-kun?!"
+303	Instinctively, with an unbelievably fierce dash, I reached out and pulled Kotonoha toward me as she fell toward the bottom of the cliff.
+304	"Nngh... oof!"
+305	I couldn't catch her cleanly, and my head slammed into Kotonoha's.
+306	Through an impact that made me see stars, I barely managed to hold onto her.
+307	The weight of holding a whole person throbbed through my splitting head.
+308	"Hah... hah! Kotonoha! Are you okay?!"
+309	"Makoto-kun... your head's bleeding!"
+310	"Yeah. Why were you fall... ing... ah..."
+311	Everything went black and I swayed. On reflex, I shoved Kotonoha toward the path.
+312	"Makoto-kun!!"
+313	Staggering, I lost my footing and fell headfirst off the cliff.
+314	In that last moment, what I thought was...
+315	I'm glad I protected Kotonoha.

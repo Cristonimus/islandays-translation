@@ -1,0 +1,28 @@
+# Out of food 1
+2	"Hey, Makoto. Got a sec?"
+3	"What's up?"
+4	"Looks like we ate everything we had with the meals up to yesterday."
+5	"Whoa, whoa. Then what are we supposed to do?!"
+6	"What are we supposed to do... That's why I'm asking you, Makoto, because I don't know."
+7	"Ugh. R-right... Then today, let's make it a day where everyone gathers food."
+8	"If everyone who planned to do something else changes plans and we all gather food together, we should manage."
+9	"Yeah. I think so too."
+10	"All right. I'll go tell everyone."
+11	And so, today became a day where everyone searched for food. It threw off our plans, but it couldn't be helped...
+13	Hm? Kotonoha seems to be standing by the food storage with her head down.
+14	She seems a little different from usual. Maybe I'll talk to her...
+15	"Kotonoha, what's wrong?"
+16	"We're in a bad situation."
+17	"With a face that serious... What do you mean, a bad situation? What happened?"
+18	"There's no... food."
+19	"Huh?!"
+20	When I looked where Kotonoha was pointing, there really was nothing where the food is usually kept.
+21	So we ate everything with the meals up to yesterday.
+22	With her head still down, Kotonoha looked like she was about to cry.
+23	I feel like crying too, but there's no point blaming Kotonoha.
+24	"Ugh. R-right... Then today, let's make it a day where everyone gathers food."
+25	"Is that all right?"
+26	"Yeah. If everyone who planned to do something else changes plans and we all gather food together, we should manage."
+27	Kotonoha nodded, looking relieved. That's better than blaming somebody.
+28	"All right. I'll go tell everyone."
+29	And so, today became a day where everyone searched for food. It threw off our plans, but it couldn't be helped...
