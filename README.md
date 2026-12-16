@@ -109,11 +109,11 @@ Keep translations accurate while preserving tone, and follow `docs/STYLE.md`.
 ---
 
 ## Special Thanks
-- [Leontopodium](https://vndb.org/p23036)
+- [Leontopodium](https://vndb.org/p23036):
   Their knowledge and experience were essential for understanding the game’s file formats and limitations.
 
-- wilma
+- wilma:
   Extensive help with smaller tasks and testing.
 
-- @serekkb
+- @serekkb:
   General idea.
