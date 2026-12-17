@@ -1,0 +1,45 @@
+# ev_al002 心死亡 — restored (docs/CUT_CONTENT.md §1). Voiced lines from the voice bank; see .cmd for cues.
+# n	Japanese	English
+1	「いつもなら寝てる時間だもん。　眠いよぉ……でも、誠くんと二人でいられる時間を作るためだもん。　我慢、我慢……」	"It's usually way past my bedtime... I'm so sleepy. But it's so I can have time alone with Makoto-kun. Gotta hang in there..."
+2	「わーい、誠くん、遅いよー！　……えっ、え……？」	"Yay, Makoto-kun, you're late! ...Huh? Wh...?"
+3	; ●分岐０１　世界	
+4	「こんなちっちゃい子に、渡さないんだから！」	"I'm not handing him over to a little kid like you!"
+5	「いやぁぁぁぁっ！」	"Nooooo!"
+6	; ●分岐０２　乙女	
+7	「誠は来ないよ。　もう分かるでしょ？」	"Makoto isn't coming. You get it now, right?"
+8	「お姉ちゃん……」	"Onee-chan..."
+9	; ●分岐０３　光	
+10	「こんな子さえいなければ、私にだって……」	"If only this kid weren't around, even I could've..."
+11	「この人……誠くんのこと……」	"You... feel that way about Makoto-kun...?"
+12	; ●分岐０４　愛	
+13	「誠をたぶらかしたりするから……」	"Because you led Makoto astray..."
+14	「お姉ちゃん……」	"Onee-chan..."
+15	; ●ここから愛修羅場イベント１	
+16	なんだろう。　妙な胸騒ぎがする……。	What is it? I have a strange, uneasy feeling...
+17	どうも寝付けないし、泉に行って顔でも洗ってくるか。	I can't sleep anyway. Maybe I'll go to the spring and wash my face.
+18	うん？　先に誰か来ているみたいだ。	Hm? Looks like someone's already there.
+19	「おーい。　誰かいるのか？」	"Hey. Is someone there?"
+20	「っ！？」	"...!?"
+21	「なんだ。　愛も寝付けないのか。　今日は特に寝苦しいもんな」	"Oh, it's you. Can't sleep either, Ai? It's really muggy tonight."
+22	「誠……？」	"Makoto...?"
+23	「ああ。　愛も寝付けないのか。　今日は特に寝苦しいもんな」	"Yeah. Can't sleep either, Ai? It's really muggy tonight."
+24	「うん。　ついでに、体も綺麗にしておこうとbr思って」	"Yeah. I thought I'd clean myself up while I was at it."
+25	「俺も、水浴びでもしようかな。　愛、タオルって予備は持って来てる？」	"Maybe I'll take a bath too. Ai, did you bring a spare towel?"
+26	「ううん。　これだけだけど、貸す？」	"No. Just this one. Want to borrow it?"
+27	「そうだな。　ん？　愛、怪我でもしたのか？」	"Sure. Hm? Ai, did you hurt yourself?"
+28	「えっ？　してないけど」	"Huh? No, I didn't."
+29	「でも、タオルに血が……」	"But there's blood on the towel..."
+30	「あっ……う、うん。　気づかないうちに、どこか引っ掻いちゃったのかも」	"Oh... y-yeah. I must've scratched myself somewhere without noticing."
+31	「感染症とか怖いから気をつけろよ。　一緒に島に流れ着いた薬箱じゃ、重い病気はどうしようもないんだし」	"Be careful. Infections are scary. The medicine box that washed up with us can't do anything about serious illness."
+32	「うん。　気をつけるね」	"Yeah. I'll be careful."
+33	「じゃ、俺は水浴びするから」	"Well, I'm gonna wash up."
+34	「……誠」	"...Makoto."
+35	「ん？」	"Hm?"
+36	; ●分岐０２　心死亡　ev_al002　を経由	
+37	「誠は……心ちゃんのこと……」	"Makoto... about Kokoro-chan..."
+38	「心ちゃんがどうしたって？」	"What about Kokoro-chan?"
+39	; ●合流０１	
+40	「ううん。　なんでもない。　先に戻るね」	"No. Never mind. I'll head back first."
+41	「ああ。　おやすみ」	"Okay. Good night."
+42	「うん。　おやすみ」	"Yeah. Good night."
+43	「……これで、ゆっくり眠れそう」	"...Now I'll finally be able to sleep soundly."

@@ -24,6 +24,19 @@ version you have installed.
 
 Honorifics (-chan, -kun, -san, senpai) are kept. Character names in the staff credits are English; staff names stay in Japanese.
 
+The opening movie has English subtitles for the theme song.
+
+---
+
+## Restored cut content (optional)
+Since v2.2, the patch can put back content the developers cut: deleted lines, unreachable branches, and
+scenes that survive only as voice recordings. When you start a **New Game** it asks whether to play the
+**Original game** or with the **Restored content**. The choice applies to that playthrough, and its
+saves show **"Cut content ON"** in the save and load menus. Saves from older versions play as the original game.
+
+- [docs/CUT_CONTENT_SPOILER_FREE.md](docs/CUT_CONTENT_SPOILER_FREE.md): what kind of content returns and how it was restored, without spoilers.
+- [docs/CUT_CONTENT.md](docs/CUT_CONTENT.md): the full research, scene by scene. **Contains major story spoilers.**
+
 ---
 
 ## Requirements
@@ -49,6 +62,7 @@ The mod replaces the files from the v1.1 update, so keep the update installed.
 
 ## Building from source
 You need Python 3 with `pillow` and `numpy`, the Noto Sans CJK (or Noto Sans JP) Bold and Black fonts,
+[ffmpeg](https://ffmpeg.org/) built with libass and the Noto Sans font (for the subtitled opening movie),
 and your own decrypted dumps of the game and its v1.1 update in `game/` (never commit these).
 [docs/TRANSLATING.md](docs/TRANSLATING.md) has step-by-step instructions.
 
@@ -76,6 +90,8 @@ Other helpers:
 - `translation/names.txt`: speaker names
 - `translation/code_strings.tsv`: text stored inside the game executable (menus, map choices, credits, weapons)
 - `translation/images.py`: texture translations (rendered into `translation/images/` at build time)
+- `translation/opening.tsv`: timed lyrics burned into the opening movie as subtitles
+- `translation/restore.py` and `translation/restore/`: the restored cut content (patches to existing scripts, and rebuilt events)
 - `translation/VERSION`: translation version shown on the title screen
 - `docs/STYLE.md`: style guide and glossary (how characters address each other, terms)
 - `docs/TRANSLATING.md`: how to make a translation into another language
@@ -86,7 +102,8 @@ Other helpers:
 ## Technical notes
 - The game drops ASCII text, so English is stored as full-width characters, and the font is patched to draw them as normal proportional letters.
 - Text pages are limited to 68 characters (longer pages crash the game), and choices to 22 characters. The builder paginates automatically and warns about long choices.
-- `code.ips` loads the v1.1 files from the mod instead of the update data. Without this, emulators show a fatal error at boot when a mod is present. It also moves translated executable strings into free space and enlarges the name and choice buffers.
+- The opening movie (`sound/ID_OP.usm`, MPEG-1 in a CRI USM container) is re-encoded with the lyrics drawn in. Keyframes stay on the original frames, no frame is larger than the original's largest, and the average bitrate (1,100 kbps, about 14% above the original) was chosen by testing on real hardware. The audio is copied untouched. If `work/opening_source.mp4` exists (the official 1280×720 opening video), it's used as the picture source instead of the game's own, already compressed video. Its promo ending is cut and replaced by the game's final white frames.
+- `code.ips` loads the v1.1 files from the mod instead of the update data. Without this, emulators show a fatal error at boot when a mod is present. It also moves translated executable strings into free space, enlarges the name and choice buffers, and adds the "Cut content ON" line to the save slot box.
 
 ---
 

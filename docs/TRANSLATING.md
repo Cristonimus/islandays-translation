@@ -19,6 +19,7 @@ in a terminal and editing plain-text files.
 | [Python 3.10+](https://www.python.org/) | runs the tools |
 | Python packages `pillow` and `numpy` | `python3 -m pip install pillow numpy` |
 | Font **Noto Sans CJK** or **Noto Sans JP** (Bold and Black weights) | used to redraw menu graphics |
+| [ffmpeg](https://ffmpeg.org/) with libass, and the **Noto Sans** font | burns the opening song's lyrics into the movie |
 | Optional: [Azahar](https://azahar-emu.org/) emulator | quick testing |
 
 Fonts: on Linux install the `noto-fonts-cjk` package. On Windows or macOS, download
@@ -184,6 +185,13 @@ T(0, 'Game Rules', 'Place units to fight off enemies\n...')       # tutorial: ti
   `python3 tools/imagegen.py --preview`; the results are in `translation/images/`, and
   `work/image_preview.png` shows before and after. Check that nothing
   is cut off: if a word doesn't fit, use a smaller `size=` or a shorter word.
+
+### 3.5 Opening song: `translation/opening.tsv`
+
+The lyrics of the opening movie, one line per row: start and end time in seconds, the translated line,
+and the Japanese after `#`. Change only the third column (adjust the times only if a line appears too
+early or late). The build redraws and re-encodes the movie when this file changes, which takes a few
+seconds. Keep each line short enough to fit on at most two lines at the bottom of the 400×240 screen.
 
 ---
 

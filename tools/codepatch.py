@@ -68,10 +68,13 @@ class Pool:
         return None
 
 
-def apply(code, tr_dir, warn):
+def apply(code, tr_dir, warn, reserve_code=0):
+    """Relocate translated strings. reserve_code bytes at the start of the usable .text padding are
+    kept free for patch code (only .text is executable); returns that file offset."""
+    code_at = 0x160048 + 0x200
     path = Path(tr_dir) / 'code_strings.tsv'
     if not path.exists():
-        return
+        return code_at
     rows = load_rows(path)
     text_size = 0x160048  # v1.1 exheader text size (verified by build)
     ptrs, pcrel = find_refs(bytes(code), text_size)
@@ -83,7 +86,7 @@ def apply(code, tr_dir, warn):
     # its LayeredFS hook payload (~0x114 bytes) at the end of .text and the 39-byte
     # "lf:/luma/titles/<tid>/romfs" path at the end of .rodata (loader/source/patcher.c,
     # findLayeredFsPayloadOffset). Emulators do LayeredFS natively, so they never showed this.
-    pool.add(0x160048 + 0x200, 0x161000)   # text segment padding
+    pool.add(code_at + reserve_code, 0x161000)   # text segment padding (after reserved code)
     pool.add(0x1880a8 + 0x40, 0x189000)    # rodata segment padding
     for off, enc, en in rows:
         end = old_extent(code, off, enc)
@@ -131,3 +134,4 @@ def apply(code, tr_dir, warn):
         placed += 1
     left = sum(b - a for a, b in pool.free)
     print(f'code strings: {placed}/{len(rows)} placed, {left} bytes of free space left')
+    return code_at

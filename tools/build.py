@@ -17,7 +17,7 @@ from darc import read_darc, rebuild
 from fontpatch import patch_font
 import extrachars
 from bcfnt import Font
-from bclyt import set_bufsize, set_pane
+from bclyt import set_bufsize, set_pane, clone_text_pane, set_text_style
 from bclim import encode as bclim_encode
 from PIL import Image
 
@@ -259,12 +259,90 @@ def fix_script(rel, cmd):
     return s.replace('\n', '\r\n').encode('cp932')
 
 
+def load_restore():
+    """translation/restore.py: restored cut content (behind the New Game switch)."""
+    import importlib.util
+    path = TR / 'restore.py'
+    spec = importlib.util.spec_from_file_location('restore', path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.FLAG, mod.SCRIPTS
+
+
+FLAG, RESTORE = load_restore() if (TR / 'restore.py').exists() else ('', {})
+
+
+def restore_script(rel, jsrc, cmd):
+    """Append restored lines to the text file, fill in their numbers and patch the command script.
+    Returns (jsrc, cmd, {line number: English})."""
+    # whole new event scripts: translation/restore/<path>.cmd (UTF-8) + <path>.tsv (n, Japanese, English)
+    base = TR / 'restore' / rel.with_suffix('')
+    if base.with_suffix('.cmd').exists():
+        rows = {}
+        for ln in base.with_suffix('.tsv').read_text(encoding='utf-8').splitlines():
+            if ln.strip() and not ln.startswith('#'):
+                f = ln.split('\t')
+                rows[int(f[0])] = (f[1], f[2] if len(f) > 2 else '')
+        jsrc = [rows.get(i, ('', ''))[0].encode('cp932') for i in range(1, max(rows) + 1)] + [b'']
+        english = {i: en for i, (jp, en) in rows.items() if en}
+        cmd = base.with_suffix('.cmd').read_text(encoding='utf-8').replace('\n', '\r\n').encode('cp932')
+        return jsrc, cmd, english
+    r = RESTORE.get(rel.as_posix())
+    if not r:
+        return jsrc, cmd, {}
+    jsrc = list(jsrc)
+    trailing = bool(jsrc) and jsrc[-1] == b''
+    if trailing:
+        jsrc.pop()
+    nums, english = {}, {}
+    for name, (jp, en) in r.get('lines', {}).items():
+        jsrc.append(jp.encode('cp932'))
+        nums[name] = len(jsrc)
+        english[len(jsrc)] = en
+    if trailing:
+        jsrc.append(b'')
+    s = cmd.decode('cp932').replace('\r\n', '\n')
+    # re-enable lines the developers commented out ("※セリフ削除"), behind the switch
+    for item in r.get('uncomment', []):
+        n, novoice = (item, False) if isinstance(item, int) else (item[0], item[1] == 'novoice')
+        lines = s.split('\n')
+        hits = [k for k, l in enumerate(lines) if re.fullmatch(rf';\s*settext {n}\s*', l)]
+        if len(hits) != 1:
+            warn(f'{rel}: restore uncomment {n}: {len(hits)} commented settext lines')
+            continue
+        k = hits[0]
+        a = k
+        while a > 0 and re.fullmatch(r';\s*(setname|playvoice|setchr) .*', lines[a - 1]):
+            a -= 1
+        b = k + 1 if k + 1 < len(lines) and re.fullmatch(r';\s*bwait\s*', lines[k + 1]) else k
+        body = [l.lstrip('; ').strip() for l in lines[a:b + 1]]
+        if novoice:
+            body = [l for l in body if not l.startswith('playvoice')]
+        if not any(l.startswith('bwait') for l in body):
+            body.append('bwait')
+        block = [f'; ★復元：削除されたセリフ {n}', f'if {FLAG} = 1'] + ['\t' + l for l in body] + ['endif']
+        lines[b + 1:b + 1] = block
+        s = '\n'.join(lines)
+    for old, new in r.get('patches', []):
+        if s.count(old) != 1:
+            warn(f'{rel}: restore patch not applied ({s.count(old)} matches): {old[:40]!r}')
+            continue
+        new = re.sub(r'\{(\w+)\}', lambda mm: str(nums[mm.group(1)]) if mm.group(1) in nums else mm.group(0), new)
+        s = s.replace(old, new)
+    left = re.findall(r'\{\w+\}', s)
+    if left:
+        warn(f'{rel}: unresolved restore placeholders {left}')
+    return jsrc, s.replace('\n', '\r\n').encode('cp932'), english
+
+
 def build_script(rel, m, stats):
     jsrc = (SRC / 'script_j' / rel).read_bytes().split(b'\r\n')
     cpath = SRC / 'script' / rel
     cmd = fix_script(rel, cpath.read_bytes()) if cpath.exists() else b''
+    jsrc, cmd, restored = restore_script(rel, jsrc, cmd)
     choices = choice_lines(cmd)
     tr = load_tr((TR / 'script' / rel).with_suffix('.txt'))
+    tr.update(restored)
     out_lines = []
     newnum = {}
     for i, raw in enumerate(jsrc, 1):
@@ -346,7 +424,7 @@ def build_common():
             'TextBox_02', width=98, tx=-143.0), 'TextBox_03', width=98, tx=-143.0),
         'blyt/story_sentaku_text.bclyt': set_bufsize(f['blyt/story_sentaku_text.bclyt'], {f'TextBox_0{i}': 120 for i in range(1, 5)}),
         # save slot: show "Day 01" instead of "01日目" (the day label image moves in front)
-        'blyt/save_load_text.bclyt': set_pane(f['blyt/save_load_text.bclyt'], 'TextBox_01', tx=44.0),
+        'blyt/save_load_text.bclyt': save_load_text(f['blyt/save_load_text.bclyt']),
         # text buffers sized for short Japanese strings (bytes incl. terminator)
         'blyt/dialog_text.bclyt': set_bufsize(f['blyt/dialog_text.bclyt'], {'TextBox_00': 200}),
         'blyt/omake_text.bclyt': set_bufsize(f['blyt/omake_text.bclyt'],
@@ -360,9 +438,24 @@ def build_common():
     return rebuild(d, rep), font
 
 
+MARKER_COLOR = (110, 240, 200, 255)   # mint, like the LOAD/SAVE title bar
+
+
+def save_load_text(d):
+    """Save slot box text. "Day 01" instead of "01日目" (the day label image moves in front), plus a
+    fourth line, TextBox_04, where the slot marker patch writes "Cut content ON"."""
+    d = set_pane(d, 'TextBox_01', tx=44.0)
+    d = clone_text_pane(d, 'TextBox_03', 'TextBox_04')
+    d = set_bufsize(d, {'TextBox_04': 40})
+    d = set_pane(d, 'TextBox_04', width=124.0, tx=0.0, ty=-39.0)
+    return set_text_style(d, 'TextBox_04', color=MARKER_COLOR, position=4, font_size=(12.0, 15.5))
+
+
 # pane edits for other archives: {arc: {layout file: [(pane, set_pane kwargs)]}}
 LAYOUT_EDITS = {
-    'save_load': {'blyt/save_load.bclyt': [('s_day_00', dict(tx=17.0))]},
+    # the slot box grows 16 px downwards to make room for the marker line
+    'save_load': {'blyt/save_load.bclyt': [('s_day_00', dict(tx=17.0)),
+                                           ('saveload_frame_0', dict(height=80.0, ty=-9.0))]},
 }
 
 
@@ -462,8 +555,89 @@ def build_code():
             continue
         code[o:o + 4] = bytes.fromhex(new)[::-1]
     import codepatch
-    codepatch.apply(code, TR, warn)
+    at = codepatch.apply(code, TR, warn, reserve_code=len(SLOT_MARKER))
+    slot_marker(code, at)
+    restore_events(code)
     return make_ips(orig, bytes(code))
+
+
+# Slot marker: the save/load slot box shows "Cut content ON" for saves made with the restored-content
+# switch (fl900) on. The three slot box routines (0x18a338, 0x18a7f8, 0x1964ec; one per save/load
+# screen) all test whether the slot holds data with `ldrb r0,[slot+0x40a]; cmp r0,#0`. That cmp
+# becomes a call to the stub below, which writes the marker (or an empty string) into TextBox_04 and
+# then redoes the cmp. At the hook r1 = save base G, r4 = menu object ([r4+0x280] slot, [r4+0xa0]
+# text layout). fl900 is bit 4 of byte G + slot*0xC0 + 0x47C (flag bits start at slot+0x38, LSB first).
+# Assembled with llvm-mc (armv6k); the bl at +0x30 is filled in by slot_marker().
+SLOT_MARKER = bytes.fromhex(
+    '0f502de9'  # push  {r0-r3, r12, lr}
+    '803294e5'  # ldr   r3, [r4, #0x280]      slot
+    '833083e0'  # add   r3, r3, r3, lsl #1
+    '033381e0'  # add   r3, r1, r3, lsl #6    G + slot*0xC0
+    '7c34d3e5'  # ldrb  r3, [r3, #0x47c]      flags fl896-fl903
+    '30208fe2'  # adr   r2, s_empty
+    '000050e3'  # cmp   r0, #0                empty slot: clear the line
+    '0100000a'  # beq   1f
+    '100013e3'  # tst   r3, #0x10             fl900
+    '22208f12'  # adrne r2, s_label
+    'a00094e5'  # 1: ldr r0, [r4, #0xa0]
+    '0c108fe2'  # adr   r1, s_pane
+    'feffffeb'  # bl    0x195da8              set pane text (null-safe)
+    '0f50bde8'  # pop   {r0-r3, r12, lr}
+    '000050e3'  # cmp   r0, #0                the instruction we replaced
+    '1eff2fe1'  # bx    lr
+) + b'TextBox_04\0\0' + b'\0\0' + 'Cut content ON'.encode('utf-16le') + b'\0\0'
+SLOT_MARKER_HOOKS = (0x18a37c, 0x18a83c, 0x196530)
+SET_PANE_TEXT = 0x195da8
+
+
+def arm_bl(src, dst):
+    return struct.pack('<I', 0xEB000000 | (((dst - (src + 8)) >> 2) & 0xFFFFFF))
+
+
+def slot_marker(code, at):
+    va = 0x100000 + at
+    for h in SLOT_MARKER_HOOKS:
+        if code[h - 0x100000:h - 0x100000 + 4] != bytes.fromhex('000050e3'):
+            warn(f'slot marker: unexpected instruction at {h:#x}')
+            return
+    code[at:at + len(SLOT_MARKER)] = SLOT_MARKER
+    code[at + 0x30:at + 0x34] = arm_bl(va + 0x30, SET_PANE_TEXT)
+    for h in SLOT_MARKER_HOOKS:
+        code[h - 0x100000:h - 0x100000 + 4] = arm_bl(h, va)
+
+
+EVENT_TABLE = 0x1a4fdc      # story event table (140 records x 120 bytes; see docs/CUT_CONTENT.md)
+
+
+def restore_events(code):
+    """Switch on the event records listed in translation/restore.py EVENTS, adding the restore flag to
+    their flag conditions so they can only fire when the player turned restored content on."""
+    import importlib.util
+    path = TR / 'restore.py'
+    if not path.exists():
+        return
+    spec = importlib.util.spec_from_file_location('restore', path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    flag = int(mod.FLAG[2:])
+    for name in getattr(mod, 'EVENTS', []):
+        target = code.find(name.encode() + b'\0')
+        hits = 0
+        o = EVENT_TABLE
+        while struct.unpack_from('<I', code, o)[0]:
+            if struct.unpack_from('<I', code, o)[0] == 0x100000 + target:
+                hits += 1
+                struct.pack_into('<I', code, o + 4, 1)                       # enabled
+                for k in range(8):                                           # first free flag slot
+                    f, v = struct.unpack_from('<HH', code, o + 0x54 + 4 * k)
+                    if f == 999:
+                        struct.pack_into('<HH', code, o + 0x54 + 4 * k, flag, 1)
+                        break
+                else:
+                    warn(f'restore event {name}: no free flag condition slot')
+            o += 120
+        if not hits:
+            warn(f'restore event {name}: no record in the event table')
 
 
 # ---------------------------------------------------------------- main
@@ -490,6 +664,10 @@ def main():
         shutil.copy(f, romfs / 'Layout' / f.name)
     ensure_images()
     build_layouts(romfs)
+    if (TR / 'opening.tsv').exists():               # subtitled opening movie (needs ffmpeg + libass)
+        import opening
+        (romfs / 'sound').mkdir(parents=True, exist_ok=True)
+        opening.build(romfs / 'sound' / 'ID_OP.usm', log=print)
     stats = {'tr': 0, 'untr': 0, 'pages': 0}
     per_file = []
     for tf in sorted((SRC / 'script_j').rglob('*.txt')):

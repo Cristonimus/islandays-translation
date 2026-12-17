@@ -74,7 +74,22 @@ clips exactly where these four events would be:
   - `ev_ed005`: "★No death event, so check omitted" for both sisters.
 
 The "dead" flags for the sisters (`fl402` Kokoro, `fl406` Karen) and the "missing" flags (`fl410`, `fl414`)
-are set only by the empty stubs. The executable still lists all four stub events in its event table.
+are set only by the empty stubs.
+
+**How the game switched it off.** Events are triggered from a table in the executable (140 entries,
+starting at file offset `0x1a4fdc`). Each entry has an "enabled" field, and exactly six are disabled:
+the four sister death/disappearance stubs, Ai's Showdown 1 (`ev_ai005`) and the Showdown End stub
+(`ev_ed000`). The sister entries still have their trigger conditions filled in:
+
+- Each death event fires at night when the victim's love stat is 59 or more and her romance flag is
+  set, and the killer's dissatisfaction is 89 or more.
+- **Kokoro's** death is set up with **Karen** as the killer, and **Karen's** death with **Kokoro** as the
+  killer. Every other girl's death has one entry per possible killer, and the sisters are never killers
+  of anyone else.
+- The disappearance events fire the next morning once the matching death flag is set.
+
+Nothing in the code treats the sisters specially; every routine that handles dead girls loops over all
+eight.
 
 ## 2. Ai's route
 
@@ -141,11 +156,11 @@ matching.
 
 | Clips | What it is |
 |---|---|
-| `fd_0314`–`fd_0496` (36) | **The food runs out completely.** A fifth food-crisis scene after `ev_al103` (Food Depletion Event 4), with a version per girl: *"There's no food... we ate everything we had by yesterday."*, *"Not even one banana."*, *"Our food stock: zero."*, *"Everyone's hungry and getting cranky."* No script exists. |
-| `kk_3332`–`kk_3383`, `kk_3471`–`kk_3483`, `kk_3532`–`kk_3560`, `kr_3352`–`kr_3368`, `kr_3421`–`kr_3454` | **Watching for the rescue ship.** In Kokoro's and Karen's routes, a scene you could repeat, keeping lookout on the cape with Kokoro or Karen: *"Senpai, just watching the sea is boring. Karen wants to play with you!"*, *"I came again!"*, *"Today we'll find it for sure."*, *"Even so, let's pray help comes."* `ev_kk016`/`ev_kr016` note: *"★The 'not found' development in the original scenario was deleted (since it doesn't happen more than once)."* and *"★0318 fix: Karen's lines were in the Kokoro-only version, deleted."* |
-| `kr_3579`–`kr_3635` (12) | **Karen hunts birds with the pistol.** A food-gathering scene: *"Wow, a pistol?"*, *"But I don't like shooting birds..."*, later *"Bird shooting today? I didn't like it at first, but I've got the hang of it."* |
-| `cl_1335`–`cl_1460` (24) | **"Anxious" morning greetings.** Every morning script has an omitted `●<girl> 不安` ("anxious") greeting for each girl. They were recorded: each girl starts to say something and stops (*"Um, Makoto... no, nothing. Later."*). Kokoro asks *"When can we go home?"*, and another girl asks *"Itou, do you think help will come if we just wait?"*. There's also one unused line per girl in the other greetings (`cl_1538`–`cl_2025`). |
-| `ot_3214`–`ot_3253` (13) | **Otome's own hot-spring scene.** `ev_ot006` once had its own hot-spring scene (Kotonoha: *"Makoto-kun, please come over here too"* / *"Katsura-san, that's going too far"*). It was replaced by reusing the shared `ev_al021` scene. |
+| `fd_0314`–`fd_0496` (36) | **The food crises with both girls together.** Each of the four food-crisis events (`ev_al100`–`103`) exists in an "X only" and a "Y only" version. These clips are the same scenes recorded a third time, with both girls of the pair present: Sekai and Kotonoha, Kokoro and Karen, Hikari and Setsuna, Otome and Ai. The lines match the single versions almost word for word, e.g. Kokoro *"There wasn't even a single banana..."* next to Karen *"Senpai, I'm sorryyy..."*. No script exists. Restored in v2.2 (§12). |
+| `kk_3332`–`kk_3383`, `kk_3471`–`kk_3483`, `kk_3532`–`kk_3560`, `kr_3352`–`kr_3368`, `kr_3421`–`kr_3454` | **The lookout was meant to last two days.** The rescue-ship scene (`ev_kk016` / `ev_kr016`) was written as a lookout kept over several days. Kokoro's version is headed 心のみ（初回）, "Kokoro only (first time)". The cut clips fill the voice-id gaps right before the ship is sighted, and the stretch after the scene ends. **Day one:** nothing comes and the girl gets bored. Kokoro: *"Just watching the sea is more boring than I thought."* Karen: *"Karen wants to play with you, Senpai... A little playing with fire?"* The version with both of them is in the `kk_` bank, Karen's lines included. **The next day:** the girl comes back. Kokoro: *"I came agaaain! Let's find it today for sure."* Karen: *"Karen is a goddess of good luck!"* The shipped game joins day one straight to the sighting. Restored in v2.2 (§12). `kk_3544` and `kr_3435` (*"お姉も"*?) are unclear and not used. |
+| `kr_3579`–`kr_3635` (12) | **Alternate takes of Karen's bird hunt.** The same lines as the shipped food-gathering scene `ev_kr018` (`kr_3515`–`3571`), in the same order. Nothing to restore. |
+| `cl_1335`–`cl_1460`, `cl_1538`–`cl_2025` | **Two cut sets of morning lines, both in day 21's script (`ev_mn019`).** (1) **The "anxious" greetings.** Every morning script has an omitted `●<girl> 不安` ("anxious") greeting for each girl. The recordings for those slots are subdued good-mornings (*"Oh, Makoto..."* / *"Yeah."*). (2) **Day 21's food check.** After "it's been exactly three weeks", each girl's branch says `; 食料判定へジャンプ` ("jump to the food check"), but the label only ends the event, and text lines 26–100 are blank. The recordings that fill that gap have each girl start to voice her worry and back off: *"Um, Makoto... no, nothing. Later."*, Kokoro's *"When will Kokoro get to go home?"*, Setsuna's *"Do you think help will come if we just keep waiting?"*. Both restored in v2.2 (§12). |
+| `ot_3214`–`ot_3253` (13) | **Alternate takes of the shared hot-spring scene.** `ev_ot006` uses the shared `ev_al021` recordings (`al_37xx`); these clips are the same lines recorded again for `ev_ot006`. Not new content. |
 | `ot_2634` | Otome, cut from `ev_ot003`, which notes it as unused: *"I want to become one with you, Itou. Feelings, heart... and body."* |
 | `kk_0505`, `kk_0509`, `kk_0519`, `kk_0638`, `kt_1640`, `kt_1645` | Extra Karen and Kokoro lines: *"Karen, why are you grinning over there?"*, *"Mmm... Makoto-kun, you idiot!"*, and Karen in Kotonoha's showdown: *"Karen doesn't mind trusting her laundry to Senpai."* |
 | `bp_0072`–`bp_0889` (9) | Extra lines in the battle intro and epilogue scenes. |
@@ -193,7 +208,8 @@ These lines have text but are never shown. Most were also recorded (see `UNUSED-
 | **cut011** | **Red oil drums.** It's a recolor of the fuel cutin (`cut012`, green drums) and is never used. |
 | **Starvation-ending CGs (missing)** | `ev_ed002` has seven `;★ＣＧなし` ("★no CG") markers. Each girl's branch was meant to show the starvation CG (`50ed_hng`) *"with the other characters removed, showing only <girl>"*. They show a plain background instead. |
 | **Sprite expressions _20–_30** | Every girl has a second set of 9–11 expressions (`ch0Na_20`…`_30`) that are slightly darker and flatter-lit. The scripts use them 3–4 times per girl at most. They might be meant for evening scenes, but nothing selects them automatically. |
-| **Unused backgrounds** | `bg003`, `bg011`, `bg014`, `bg020`, `bg024` and others aren't named directly. The scripts use two-digit names (`bg01`), and the engine seems to pick the time-of-day variant, so these are probably not cut. |
+| **Rain backgrounds (never shown)** | Every location background comes in five versions, chosen by the last digit: 0 day, 1 rain, 2 evening, 3 night, 4 rainy night. A script writes `bg01` and the engine appends the current `bgtime`. Nothing ever sets `bgtime` to 1 or 4, so these 13 are never shown: rain and rainy-night versions of the beach (`bg011`, `bg014`), cape (`bg024`), cottage (`bg034`), cave (`bg054`), spring (`bg071`, `bg074`), forest (`bg081`, `bg084`), jungle (`bg091`, `bg094`) and broken house (`bg101`, `bg104`). Rainy days happen entirely indoors. A rain-weather system was drawn but never wired up. Only the cottage interior and a few others use their rain versions, named explicitly. |
+| **bg003** | A plain white screen next to the black, red and yellow-flash screens (`bg000`–`bg002`). Never used. |
 
 ## 8. Bugs (fixed in v2.1)
 
@@ -241,11 +257,113 @@ Left alone:
 - **Per-girl ending files `ev_ed015`–`ev_ed022`** are title-only because those endings are written inside
   `ev_ed023`. They aren't in the event table either.
 
-## 11. Not examined
+## 11. Checked, nothing cut
 
-- Battle data: the `Enemy00`–`09`, `Unit`, `Obj` and `Map_01`–`25` models, and the stage and enemy tables in `code.bin`.
-- `IslanDays3DS.bcsar` (the native sound archive) and the `CueSheet_ADVSE`/`SONG` waveforms.
-- Whether the engine can actually trigger the sister death/disappearance stubs. That's decided in code, and the scripts say they never happen.
+- **Battles.** The 27 battle days use 23 story stages: the stage number doesn't advance on the four rainy
+  days. Each day picks one of three intro events by strength, and all 13 intros, 11 win events and 5
+  loss events are used. Story stages use maps 1–23. The 10 Extras stages reuse story maps and add
+  maps 24–25. All 25 maps, 16 object models, 10 enemy types (every one spawns somewhere), 9 unit
+  models and 9 battle cut-ins are used.
+  - The only leftover files are `Model/CommonCam.bccam` and `Model/IDenv.bcenv`, an older camera and
+    lighting setup that nothing loads (the game uses `OrthoCam` and `CommonEnv`).
+  - Day 19's difficulty thresholds (900/1100) are higher than day 20's (900/1000), probably a typo in the data.
+- **Sound effects.** Scripts play `seNNN` through a table in the executable. Numbers 11–50 and 81–84
+  are the ADV sound bank, and 1–8 and 51–71 are the 34 menu/battle sounds in `IslanDays3DS.bcsar`.
+  - Every archive sound is used.
+  - The only unused ADV sound is `adv37_gunshot_R` (`se038`).
+  - The kiss and hammer sounds pick between two takes at random.
+  - A variant argument (`se053,1`) only works with three-digit numbers, so lines like `se54,3` play a random take instead.
+- **Music.** Every track in the song bank is played, by scripts or by the game itself (title, menu,
+  battle variants, bad-end jingle, date change). Track numbers 1 and 8 have no song. 1 is probably the
+  vocal opening, which plays inside the opening movie. 8 is simply missing from the bank.
+- **Executable text.** No unreferenced Japanese text. The staff roll credits the theme song as
+  『Pradise～Past…』 (sic).
+- **Event triggers.** The full trigger logic for story events, mornings, food-crisis events and endings
+  has been decoded (see the "How the game switched it off" note in §1).
+
+## 12. Restored content (v2.2, work in progress)
+
+The patch can play the cut content back. At the start of a new game it asks **"Play with the restored
+content?"**. Choosing "Restored content" sets story flag `fl900`, which is saved with the playthrough
+and cleared on New Game. Everything below is skipped unless that flag is set, so "Original game"
+plays exactly like the normal translation. The data lives in `translation/restore.py` (patches) and
+`translation/restore/` (whole new event scripts). `tools/build.py` applies it.
+
+Saves made with the switch on show a fourth line, **"Cut content ON"**, in the slot box of the Load,
+Save and Data Clear screens. This is `slot_marker()` in `tools/build.py`: a small code hook in the
+three slot-box routines, plus a new text pane `TextBox_04` in `save_load_text.bclyt`. Saves from
+before v2.2 have the flag off, so they load as the original game and show no marker.
+
+**Fully original** (text and voice from the game files, only reconnected):
+
+- **Ai's route (§2):**
+  - the Kokoro and Karen versions of Hikari's and Otome's "you're secretly dating..." teasing;
+  - Ai's jealousy questions about Kokoro and Karen.
+- **`cg373`:** Kotonoha after dropping the saw is shown after the clatter (§7).
+- **Deleted lines (§6), back in their original places:**
+  - prologue: the giant swing, Kokoro's dad's boat, "we're the only ones on this beach", Karen's "too bad Sis survived";
+  - Sekai's mom knowing Makoto's dad;
+  - the radio line;
+  - Karen covering for Kokoro;
+  - Setsuna's and Ai's single lines;
+  - Otome's reply in her otherwise empty branch.
+- **Endings and branches that check whether a sister died** (§1):
+  - the departure scene where Kotonoha or Otome is left calling for her sister;
+  - Otome's ending without Karen;
+  - Ai's ending without Karen, including the dark version when Ai was the killer;
+  - Never End skipping a dead sister;
+  - Otome's "Karen is dead" reaction.
+  - Otome's sneak-off epilogue about the missing Karen needed no change: it already checked the flag.
+
+**Rebuilt from the recordings** (voices from the bank, text transcribed and checked; some lines adapted):
+
+- **Kokoro's death (`ev_al002`) and Karen's death (`ev_al006`):**
+  - Built on Kotonoha's death event. The killers are Sekai/Otome/Hikari/Ai for Kokoro and Kotonoha/Sekai/Hikari/Ai for Karen, matching the voices and the "sisters never kill" note.
+  - The game's own event-table entries are switched on, with their original trigger conditions and the restore flag added. A new flag `fl901` records that Ai killed Karen, for Ai's ending.
+  - Kokoro's Ai branch reuses Ai's line from Kotonoha's death. The clips `al_0186`/`al_0188` sound like Kokoro and Kotonoha rather than Ai and Kokoro, so they're left out until someone checks them by ear.
+- **Kokoro's and Karen's disappearances (`ev_al010`, `ev_al014`):**
+  - Karen and Ai report them (identified by voice, and by Ai being the only girl who says both "Itou" and "Karen-chan").
+  - Makoto's lines and the narration follow the template the other disappearances use, and his last line names the sister left behind.
+- **"Anxious" morning greetings:**
+  - Each girl's own recording for the empty slot is used, in all 16 morning scripts. Makoto's replies are written.
+  - They play once someone has died or vanished, after the bad-mood and romance checks. The original condition is unknown.
+- **Day 21's food check:**
+  - After "it's been exactly three weeks", the girl Makoto is closest to starts to voice her worry about being stranded, then backs off.
+  - It plays when food is below 40. The threshold is our guess: the deleted check's condition is lost.
+- **Otome's full line in Kokoro's event 4:** *"Karen, what are you grinning about over there?"* (`kk_0519`) replaces the borrowed "Karen?" clip, now that Karen's lines before it are back.
+
+- **Rainy Day 3 hints (§4):**
+  - Seven of the omitted hint branches: tools, slingshot, bow, axe, fishing gear, knife, good stones.
+  - Hikari's and Ai's lines are the recordings. Makoto's lines between them were lost and are written on the pattern of the surviving branches.
+  - They play when the group still lacks that item and nobody has died, before the generic hint.
+  - The boat hint (branch 20), whose reply depends on how Makoto reached the island:
+    - Otome/Ai start: the rubber boat they brought off the ship, too small for a long voyage;
+    - Kokoro/Karen start: the rubber boat Makoto escaped on, and Hikari's jab about it;
+    - other starts: building a raft;
+    - then the omitted merge: "maybe something has washed ashore somewhere".
+  - Ai's two lines removed from the gun hint ("so Ai doesn't join the conversation"), and her commented-out line in the signpost hint.
+
+- **Food crises, both girls together (§5):**
+  - The four food-crisis events each have an "X only" and a "Y only" version. Recordings of a version where both girls come together (`fd_0314`–`fd_0496`) were cut.
+  - Restored as a third version, played when both girls are alive.
+  - Makoto's lines come from the single versions, lightly adjusted for two listeners.
+
+- **The lookout over two days (§5):**
+  - Kokoro alone, Karen alone, and the two together, in both routes.
+  - Day one ends with no ship. The next day the girl comes back, and the shipped sighting follows.
+  - Makoto's lines and the "next day" narration are written.
+
+**Written for the restoration** (no original text survived):
+
+- Makoto's lament for Kokoro and for Karen in the solo sneak-off ending (`ev_ed014`), on the pattern of the other girls' laments.
+
+**Not restored yet:**
+
+- Rainy Day 3:
+  - branch 34, Hikari teasing that Makoto found the broken boat "while flirting with Yamagata" (`al_2659`/`al_2661`): no event where Ai finds the boat exists, so nothing could trigger it;
+  - branch 36, a sunny-day version of the talk (`al_2683`–`al_2699`): nothing in the game schedules this event on a sunny day;
+  - the unclear clip `al_2030`.
+- a CG for the departure without Kokoro or Karen (none exists, so a plain beach background is used)
 
 ---
 
