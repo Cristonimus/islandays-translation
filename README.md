@@ -48,25 +48,13 @@ saves show **"Cut content ON"** in the save and load menus. Saves from older ver
 ## How to install
 Get the files from [releases](https://github.com/Cristonimus/islandays-translation/releases), or build them yourself (see below).
 
-**3DS with Luma3DS**
-1. Copy the `luma` folder from `dist/luma/` to the root of your SD card (it merges with your existing `luma` folder).
-2. In the Luma3DS configuration menu (hold SELECT while powering on), turn on **Enable game patching**.
+- **3DS with Luma3DS:** turn on **Enable game patching** in the Luma3DS menu (hold SELECT while powering on),
+  then extract the 3DS zip to the root of your SD card.
+- **Azahar / Citra-based emulators:** right-click the game, choose *Open Mods Location*, and copy the `romfs`
+  and `exefs` folders from the Azahar zip's `load/mods/0004000000120800/` there.
 
-**Azahar / Citra-based emulators**
-1. Right-click the game, then choose *Open Mods Location* (or open the emulator's user folder).
-2. Copy the contents of `dist/azahar/load/mods/0004000000120800/` there, so you get `.../load/mods/0004000000120800/romfs` and `.../exefs/code.ips`.
-
-The mod replaces the files from the v1.1 update, so keep the update installed.
-
-**As an update CIA (optional, build it yourself)**
-`python3 tools/cia.py` (after `tools/build.py`) turns your own decrypted v1.1 update CIA from `game/`
-into `dist/cia/IslandDays-EN-<version>-Update.cia`: an update with a higher version that contains the
-v1.1 files and the translation, so it needs no LayeredFS.
-1. Delete `luma/titles/0004000000120800` from the SD card if you used the LayeredFS version before.
-2. Install the CIA with FBI (custom firmware), or with File → Install CIA in Azahar. It replaces the official update.
-3. To go back, reinstall the official v1.1 update.
-
-The CIA is decrypted and fake-signed, like any homebrew-built CIA, so it needs custom firmware.
+Step-by-step instructions, FTP (FileZilla) settings, troubleshooting, and building an update CIA instead:
+**[docs/INSTALL.md](docs/INSTALL.md)**.
 
 ---
 
@@ -104,6 +92,7 @@ Other helpers:
 - `translation/opening.tsv`: timed lyrics burned into the opening movie as subtitles
 - `translation/restore.py` and `translation/restore/`: the restored cut content (patches to existing scripts, and rebuilt events)
 - `translation/VERSION`: translation version shown on the title screen
+- `docs/INSTALL.md`: installation guide, FTP settings and troubleshooting
 - `docs/STYLE.md`: style guide and glossary (how characters address each other, terms)
 - `docs/TRANSLATING.md`: how to make a translation into another language
 - `tools/`: extraction, building and patching tools. `tools/legacy/` holds the old scripts.
