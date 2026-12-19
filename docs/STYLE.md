@@ -10,8 +10,8 @@
 * The number is the physical line number in the Japanese `script_j` file (see `work/sheets/`).
 * Write plain ASCII: `"` and `'` become curly quotes automatically, `--` becomes `―`. Use `...` for ellipses
   (the font's `…` glyph is a Japanese mid-line ellipsis).
-* The builder word-wraps and splits long lines into extra pages automatically (max 68 characters per
-  page). Put `|` where you want to force a page break.
+* The builder word-wraps and splits long lines into extra pages automatically (3 lines per page).
+  Put `|` where you want to force a page break.
 * Choices (`[CHOICE]` in the sheets) must be **22 characters or less**.
 * Speaker names: `translation/names.txt` (max 9 characters).
 

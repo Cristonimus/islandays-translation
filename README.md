@@ -58,6 +58,16 @@ Get the files from [releases](https://github.com/Cristonimus/islandays-translati
 
 The mod replaces the files from the v1.1 update, so keep the update installed.
 
+**As an update CIA (optional, build it yourself)**
+`python3 tools/cia.py` (after `tools/build.py`) turns your own decrypted v1.1 update CIA from `game/`
+into `dist/cia/IslandDays-EN-<version>-Update.cia`: an update with a higher version that contains the
+v1.1 files and the translation, so it needs no LayeredFS.
+1. Delete `luma/titles/0004000000120800` from the SD card if you used the LayeredFS version before.
+2. Install the CIA with FBI (custom firmware), or with File → Install CIA in Azahar. It replaces the official update.
+3. To go back, reinstall the official v1.1 update.
+
+The CIA is decrypted and fake-signed, like any homebrew-built CIA, so it needs custom firmware.
+
 ---
 
 ## Building from source
@@ -71,6 +81,7 @@ python3 tools/extract.py    # unpack game/ into work/ (run once)
 python3 tools/sheets.py     # Japanese context sheets in work/sheets/ (for translators)
 python3 tools/build.py      # build/romfs + build/code.ips, and build/report.txt with warnings
 python3 tools/package.py    # dist/luma and dist/azahar
+python3 tools/cia.py        # optional: dist/cia/...-Update.cia
 ```
 
 The translated menu graphics are drawn by `tools/imagegen.py` from the game's own textures. The build
@@ -101,8 +112,9 @@ Other helpers:
 
 ## Technical notes
 - The game drops ASCII text, so English is stored as full-width characters, and the font is patched to draw them as normal proportional letters.
-- Text pages are limited to 68 characters (longer pages crash the game), and choices to 22 characters. The builder paginates automatically and warns about long choices.
+- The engine's text buffers were sized for short Japanese pages (68 characters; longer pages crashed the game). `code.ips` enlarges them and moves the dialogue buffer into free memory, so a page can use all three lines of the text box. Choices are limited to 22 characters. The builder paginates automatically and warns about long choices.
 - The opening movie (`sound/ID_OP.usm`, MPEG-1 in a CRI USM container) is re-encoded with the lyrics drawn in. Keyframes stay on the original frames, no frame is larger than the original's largest, and the average bitrate (1,100 kbps, about 14% above the original) was chosen by testing on real hardware. The audio is copied untouched. If `work/opening_source.mp4` exists (the official 1280×720 opening video), it's used as the picture source instead of the game's own, already compressed video. Its promo ending is cut and replaced by the game's final white frames.
+- The CIA build uses the same patches, minus the LayeredFS redirection. Instead, a hook on the game's file-open function tries `patch:/<path>` (the update's RomFS) before `rom:/<path>` for every file, and the update RomFS is mounted without its 32 KB table cache, which the mod's 598 files don't fit in.
 - `code.ips` loads the v1.1 files from the mod instead of the update data. Without this, emulators show a fatal error at boot when a mod is present. It also moves translated executable strings into free space, enlarges the name and choice buffers, and adds the "Cut content ON" line to the save slot box.
 
 ---

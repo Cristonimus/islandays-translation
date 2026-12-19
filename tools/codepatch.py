@@ -131,6 +131,7 @@ def apply(code, tr_dir, warn, reserve_code=0):
                     continue
                 ldr = (w & 0xF0000000) | 0x051F0000 | ((1 if d >= 0 else 0) << 23) | (rd << 12) | abs(d)
                 struct.pack_into('<I', code, io, ldr)
+            pool.add(lit + 4, end)   # the rest of the old slot is free for later (shorter) strings
         placed += 1
     left = sum(b - a for a, b in pool.free)
     print(f'code strings: {placed}/{len(rows)} placed, {left} bytes of free space left')

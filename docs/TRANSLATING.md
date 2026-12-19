@@ -252,8 +252,9 @@ Finally:
 
 The builder takes care of all of these. They're listed so the warnings make sense:
 
-* A text page holds at most 68 characters, with each line break counting as 1. Longer pages crash the
-  game, so the builder splits them. The text box is 308 px wide, 3 lines.
+* A text page holds 3 lines in a 308 px wide box. The original engine only allowed 68 characters per
+  page (longer pages crashed it). The patch enlarges its buffers, so the limit is now 200 characters,
+  more than 3 lines ever need. The builder splits longer text into pages.
 * Choice buffers hold 22 characters. The name plate holds 9 (the patch moves the choice buffer to
   make room).
 * The game ignores plain ASCII bytes in scripts, so the builder writes full-width characters, and

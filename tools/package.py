@@ -16,7 +16,8 @@ TID = '0004000000120800'
 def main():
     if not (BUILD / 'romfs').exists():
         sys.exit('run tools/build.py first')
-    shutil.rmtree(DIST, ignore_errors=True)
+    for sub in ('luma', 'azahar'):              # dist/cia (tools/cia.py) is kept
+        shutil.rmtree(DIST / sub, ignore_errors=True)
     luma = DIST / 'luma' / 'luma' / 'titles' / TID
     shutil.copytree(BUILD / 'romfs', luma / 'romfs')
     shutil.copy(BUILD / 'code.ips', luma / 'code.ips')

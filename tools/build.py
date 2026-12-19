@@ -27,7 +27,7 @@ TR = ROOT / 'translation'
 OUT = ROOT / 'build'
 
 # ---- engine limits (see docs/TRANSLATING.md) ----
-PAGE_UNITS = 68      # max characters per page, each line break counts as 1
+PAGE_UNITS = 200     # max characters per page, each line break counts as 1 (buffers hold 255; see PAGE_PATCHES)
 CHOICE_CHARS = 22    # max characters per choice
 NAME_CHARS = 9
 LINE_PX = 300        # text box is 308px; keep a margin
@@ -419,7 +419,8 @@ def build_common():
         'blyt/name_text.bclyt': set_pane(set_bufsize(f['blyt/name_text.bclyt'], {'TextBox_00': 40}), 'TextBox_00', width=98, tx=15.3),
         # backlog name boxes: widen to the right only (pane is centred at x=-157; keep the left edge at -192)
         'blyt/log_text.bclyt': set_pane(set_pane(set_pane(set_pane(
-            set_bufsize(f['blyt/log_text.bclyt'], {f'TextBox_0{i}': 40 for i in range(4)}),
+            set_bufsize(f['blyt/log_text.bclyt'], {**{f'TextBox_0{i}': 40 for i in range(4)},
+                                                   **{f'TextBox_0{i}': 512 for i in range(4, 8)}}),
             'TextBox_00', width=98, tx=-143.0), 'TextBox_01', width=98, tx=-143.0),
             'TextBox_02', width=98, tx=-143.0), 'TextBox_03', width=98, tx=-143.0),
         'blyt/story_sentaku_text.bclyt': set_bufsize(f['blyt/story_sentaku_text.bclyt'], {f'TextBox_0{i}': 120 for i in range(1, 5)}),
@@ -427,13 +428,18 @@ def build_common():
         'blyt/save_load_text.bclyt': save_load_text(f['blyt/save_load_text.bclyt']),
         # text buffers sized for short Japanese strings (bytes incl. terminator)
         'blyt/dialog_text.bclyt': set_bufsize(f['blyt/dialog_text.bclyt'], {'TextBox_00': 200}),
+        'blyt/window_text.bclyt': set_bufsize(f['blyt/window_text.bclyt'], {'TextBox_00': 512}),  # message window
         'blyt/omake_text.bclyt': set_bufsize(f['blyt/omake_text.bclyt'],
                                              {**{f'TextBox_0{i}': 60 for i in range(5)},
                                               **{f'TextBox_{i}': 120 for i in range(10, 20)}}),
         'blyt/battle_low_text_2.bclyt': set_bufsize(f['blyt/battle_low_text_2.bclyt'],
                                                     {'TextBox_03': 40, 'TextBox_12': 40, 'TextBox_13': 40, 'TextBox_16': 200}),
-        'blyt/info_text.bclyt': set_bufsize(f['blyt/info_text.bclyt'],
-                                            {**{f'TextBox_0{i}': 40 for i in range(4, 10)}, 'TextBox_10': 200, 'TextBox_26': 40}),
+        # info screen; TextBox_31/32 are the weapon page's traits ("Anti-air"): 2 characters wide in
+        # Japanese, so wider to the right (left edge kept at 74.45) and a bigger buffer
+        'blyt/info_text.bclyt': set_pane(set_pane(set_bufsize(f['blyt/info_text.bclyt'],
+                                            {**{f'TextBox_0{i}': 40 for i in range(4, 10)}, 'TextBox_10': 200, 'TextBox_26': 40,
+                                             'TextBox_31': 40, 'TextBox_32': 40}),
+                                            'TextBox_31', width=80.0, tx=114.45), 'TextBox_32', width=80.0, tx=114.45),
     }
     return rebuild(d, rep), font
 
@@ -509,11 +515,13 @@ def make_ips(orig, new):
     return bytes(out)
 
 
-def build_code():
+def build_code(cia=False):
+    """The patched v1.1 executable: an IPS patch for LayeredFS (Luma3DS, emulator mods), or with
+    cia=True the whole patched code for tools/cia.py, which reads the mod from its own update RomFS."""
     code = bytearray((WORK / 'patch' / 'code.bin').read_bytes())
     orig = bytes(code)
-    # send the update's patch:/ lookups to rom:/ so LayeredFS serves every file
-    for path in ('Script/script/%s/%s.txt', 'Script/script_j/%s/%s.txt', 'Layout/%s.arc', 'Layout/cg%03d.arc'):
+    # LayeredFS: send the update's patch:/ lookups to rom:/ so LayeredFS serves every file
+    for path in () if cia else ('Script/script/%s/%s.txt', 'Script/script_j/%s/%s.txt', 'Layout/%s.arc', 'Layout/cg%03d.arc'):
         old = ('patch:/' + path).encode('utf-16le') + b'\0\0'
         new = ('rom:/' + path).encode('utf-16le') + b'\0\0'
         new = new + b'\0' * (len(old) - len(new))
@@ -527,7 +535,16 @@ def build_code():
     # treats as fatal. Replace `bl MountPatch` with `mov r0,#0` (success).
     sig = bytes.fromhex('2c008fe2' '00408de5')  # add r0,pc,#44 ("patch:") ; str r4,[sp]
     k = code.find(sig)
-    if k < 0 or code.find(sig, k + 1) >= 0 or code[k + 11] != 0xEB:
+    if cia:
+        # The CIA is an update: the game mounts it as patch:, with a 32 KB work buffer that also caches
+        # the RomFS directory and file tables. The official update's tables fit; the mod's 598 files
+        # don't, and the mount fails (fatal error at boot). Mount it without the table cache.
+        o = 0x104b84 - 0x100000
+        if code[o:o + 4] != bytes.fromhex('0100a0e3'):
+            warn('code: unexpected MountPatch cache argument')
+        else:
+            code[o:o + 4] = bytes.fromhex('0000a0e3')   # mov r0,#1 -> #0 (useCache = false)
+    elif k < 0 or code.find(sig, k + 1) >= 0 or code[k + 11] != 0xEB:
         warn('code: MountPatch call not found uniquely')
     else:
         code[k + 8:k + 12] = bytes.fromhex('0000a0e3')  # mov r0,#0
@@ -544,21 +561,87 @@ def build_code():
         (0x21926c, 'e2811fc5', 'e2811fc7'),  # label read: add r1,r1,#788 -> #796
         # Backlog redraw (fn 0x18bd44) copies each speaker name (Shift-JIS) into a 12-byte stack
         # buffer at sp+160, right below the saved registers. Full-width "Makoto" (12 bytes + NUL)
-        # overwrote saved r4 and the backlog could no longer be closed. Grow the frame by 32 bytes.
-        (0x18bd48, 'e24dd0ac', 'e24dd0cc'),  # sub sp,sp,#172 -> #204
-        (0x18bec4, 'e28dd0ac', 'e28dd0cc'),  # add sp,sp,#172 -> #204 (epilogue 1)
-        (0x18c00c, 'e28dd0ac', 'e28dd0cc'),  # add sp,sp,#172 -> #204 (epilogue 2)
-    ):
+        # overwrote saved r4 and the backlog could no longer be closed. The frame grows from 172 to
+        # 716 bytes: sp+160..204 for the name, and sp+204..716 for the page text (see PAGE_PATCHES).
+        (0x18bd48, 'e24dd0ac', 'e24ddfb3'),  # sub sp,sp,#172 -> #716
+        (0x18bec4, 'e28dd0ac', 'e28ddfb3'),  # add sp,sp,#172 -> #716 (epilogue 1)
+        (0x18c00c, 'e28dd0ac', 'e28ddfb3'),  # add sp,sp,#172 -> #716 (epilogue 2)
+    ) + PAGE_PATCHES:
         o = va - 0x100000
         if code[o:o + 4] != bytes.fromhex(old)[::-1]:
             warn(f'code: unexpected instruction at {va:#x}')
             continue
         code[o:o + 4] = bytes.fromhex(new)[::-1]
+    o = TYPEWRITER_AT - 0x100000
+    if code[o:o + 4] != bytes.fromhex('010082e2'):  # add r0,r2,#1
+        warn('code: unexpected typewriter copy loop')
+    else:
+        block = TYPEWRITER + bytes.fromhex('00f020e3') * ((TYPEWRITER_LEN - len(TYPEWRITER)) // 4)
+        code[o:o + TYPEWRITER_LEN] = block
+        code[o + 0x50:o + 0x54] = arm_bl(TYPEWRITER_AT + 0x50, SET_PANE_TEXT)
+        code[o + 0x6c:o + 0x70] = struct.pack('<I', 0xEA000000 | (((0x18c15c - (TYPEWRITER_AT + 0x6c + 8)) >> 2) & 0xFFFFFF))
     import codepatch
-    at = codepatch.apply(code, TR, warn, reserve_code=len(SLOT_MARKER))
+    at = codepatch.apply(code, TR, warn, reserve_code=len(SLOT_MARKER) + (len(OPEN_HOOK) if cia else 0))
     slot_marker(code, at)
+    if cia:
+        open_hook(code, at + len(SLOT_MARKER))
     restore_events(code)
-    return make_ips(orig, bytes(code))
+    return bytes(code) if cia else make_ips(orig, bytes(code))
+
+
+# ---- longer text pages ----
+# The engine was built for short Japanese pages. A page goes through four buffers, all about 138-140
+# bytes (68 characters), and nothing checks the length:
+#  1. the page loader (fn 0x18d304) copies the Shift-JIS line into a 140-byte stack buffer;
+#  2. it converts it to UTF-16 into a buffer inside the script object at +0xDC6, which ends where
+#     the speaker name (+0xE50) begins;
+#  3. the typewriter (fn 0x18c094) copies the visible part into a 196-byte stack buffer;
+#  4. the backlog (fn 0x18bd44) converts each page again into a 144-byte stack buffer.
+# The stack buffers get bigger frames. The object buffer moves to PAGE_BUF, free memory after .bss
+# (.bss ends at 0x314a74; the startup code clears up to there, and the rest of the page is unused).
+# The text panes (window_text, log_text) get bigger buffers in build_common().
+PAGE_BUF = 0x314b00          # 512 bytes, up to 0x314d00; built as mov #0x310000 + orr #0x4b00
+PAGE_PATCHES = (
+    (0x18d314, 'e24dd08c', 'e24ddc02'),  # 1. loader: sub sp,sp,#140 -> #512
+    (0x18d420, 'e28dd08c', 'e28ddc02'),  #    add sp,sp,#140 -> #512
+    (0x18c0a4, 'e24dd0c4', 'e24ddc02'),  # 3. typewriter: sub sp,sp,#196 -> #512
+    (0x18c160, 'e28dd0c4', 'e28ddc02'),  #    add sp,sp,#196 -> #512
+    (0x18be84, 'e1a0200d', 'e28d20cc'),  # 4. backlog: page text at sp+204, not sp (loader dst)
+    (0x18be98, 'e1a0200d', 'e28d20cc'),  #    ... and the text given to the pane
+    (0x18bfcc, 'e1a0200d', 'e28d20cc'),
+    (0x18bfe0, 'e1a0200d', 'e28d20cc'),
+    # 2. object+0xDC6 -> PAGE_BUF
+    (0x18c144, 'e2852c0d', 'e3a02831'),  # typewriter, show whole page: add r2,r5,#3328 -> mov r2,#0x310000
+    (0x18c14c, 'e28220c6', 'e3822c4b'),  #                             add r2,r2,#198 -> orr r2,r2,#0x4b00
+    (0x18e640, 'e2852c0d', 'e3a02831'),  # redraw after the menu
+    (0x18e648, 'e28220c6', 'e3822c4b'),
+    (0x2167c4, 'e2842c0d', 'e3a02831'),  # settext: loader destination (kept in r9)
+    (0x2167cc, 'e28220c6', 'e3822c4b'),
+    (0x2167f4, 'e19110b4', 'e1d110b0'),  # settext: ldrh r1,[r1,r4] -> ldrh r1,[r1] (literal = PAGE_BUF)
+    (0x216810, 'e0841080', 'e0891080'),  # settext, counting characters for auto mode: base r4+0xDC6 -> r9
+    (0x216814, 'e2811c0d', 'e320f000'),
+    (0x21681c, 'e1d11cb6', 'e1d110b0'),
+    (0x21682c, 'e0841080', 'e0891080'),
+    (0x216830, 'e2811c0d', 'e320f000'),
+    (0x216838, 'e1d11cb6', 'e1d110b0'),
+    (0x21686c, 'e2842c0d', 'e3a02831'),  # textclear
+    (0x216870, 'e28220c6', 'e3822c4b'),
+    (0x216874, 'e18050b4', 'e1c050b0'),  # textclear: strh r5,[r0,r4] -> strh r5,[r0]
+    (0x216954, '00000dc6', '00314b00'),  # literal: offset 0xDC6 -> PAGE_BUF
+    (0x2195c8, 'e18030b4', 'e1c030b0'),  # script init: strh r3,[r0,r4] -> strh r3,[r0]
+    (0x219780, '00000dc6', '00314b00'),  # literal
+)
+# 3. the typewriter's copy loop read obj+0xDC4 with pre-indexed loads; rewritten to copy from PAGE_BUF
+# (0x18c184-0x18c20c, same registers and results; bl/b offsets are filled in by build_code)
+TYPEWRITER_AT, TYPEWRITER_LEN = 0x18c184, 0x8c
+TYPEWRITER = bytes.fromhex(
+    '010082e2' '000050e3' '0dc0a0e1' '0060a0e3' 'b40084e5' '080000da'   # r0 = n; r12 = sp; r6 = 0; if n<=0 skip
+    '3118a0e3' '4b1c81e3' '0020a0e3'                                    # r1 = PAGE_BUF; r2 = 0
+    'b26091e1' 'b2608ce1' '022082e2' '800052e1' 'faffffba'              # copy n halfwords to sp
+    'b46094e5'                                                          # r6 = n
+    '0c20a0e1' '50108fe2' '86008ce0' 'b030c0e1' 'b40095e5' '000000eb'   # cut at n, set pane text (bl)
+    '3108a0e3' '4b0c80e3' '860080e0' 'b000d0e1' '000050e3' 'b4708405'   # if PAGE_BUF[n] == 0: done
+    '000000ea')                                                         # b 0x18c15c
 
 
 # Slot marker: the save/load slot box shows "Cut content ON" for saves made with the restored-content
@@ -604,6 +687,33 @@ def slot_marker(code, at):
     code[at + 0x30:at + 0x34] = arm_bl(va + 0x30, SET_PANE_TEXT)
     for h in SLOT_MARKER_HOOKS:
         code[h - 0x100000:h - 0x100000 + 4] = arm_bl(h, va)
+
+
+# CIA build only: the game reads most files from fixed rom:/ paths (the base game) and only a
+# hard-coded list from patch:/ (the update). This hook on the SDK's file open (0x1c18c0, used by every
+# loader) tries patch:/<path> first for any rom:/<path>, and falls back to rom:/ if the update RomFS
+# doesn't have the file, so the update RomFS works like LayeredFS.
+OPEN_HOOK = bytes.fromhex(
+    'b0c0d1e172005ce3b2c0d1016f005c03b4c0d1016d005c03b6c0d1013a005c031900001a'  # path starts L"rom:"?
+    '37402de902dc4de260308fe20d40a0e10a50a0e3025055e2b2c0d3e0b2c0c4e0fbffff1a'  # copy L"patch"
+    '063081e21f5ea0e3b2c0d3e0b2c0c4e000005ce302505512faffff1ab050c4e1'          # + ":/..." (max 248)
+    '0d10a0e1000000eb020110e30200000a020c8de2070090e8000000eb'                  # try it, else original
+    '83df8de23080bde8f0412de9000000ea'                                          # return; orig entry
+    '700061007400630068000000')                                                 # L"patch"
+OPEN_FN = 0x1c18c0
+
+
+def open_hook(code, at):
+    va = 0x100000 + at
+    o = OPEN_FN - 0x100000
+    if code[o:o + 4] != bytes.fromhex('f0412de9'):  # push {r4-r8,lr}
+        warn('code: unexpected file open function')
+        return
+    code[at:at + len(OPEN_HOOK)] = OPEN_HOOK
+    for k in (0x6c, 0x80):                          # bl orig
+        code[at + k:at + k + 4] = arm_bl(va + k, va + 0x8c)
+    code[at + 0x90:at + 0x94] = struct.pack('<I', 0xEA000000 | (((OPEN_FN + 4 - (va + 0x90 + 8)) >> 2) & 0xFFFFFF))
+    code[o:o + 4] = struct.pack('<I', 0xEA000000 | (((va - (OPEN_FN + 8)) >> 2) & 0xFFFFFF))
 
 
 EVENT_TABLE = 0x1a4fdc      # story event table (140 records x 120 bytes; see docs/CUT_CONTENT.md)
